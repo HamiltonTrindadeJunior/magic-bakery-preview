@@ -499,7 +499,7 @@
               '<button type="button" class="qty-btn" data-qty="-1" data-idx="' + idx + '" aria-label="−">−</button>' +
               '<span class="qty-val">' + it.qty + '</span>' +
               '<button type="button" class="qty-btn" data-qty="1" data-idx="' + idx + '" aria-label="+">+</button>' +
-              '<button type="button" class="del-btn" data-del="' + idx + '" aria-label="Remover">✕</button>' +
+              '<button type="button" class="del-btn" data-del="' + idx + '" aria-label="' + escapeHtml(ui().cartRemoveAria) + '" title="' + escapeHtml(ui().cartRemoveAria) + '">✕</button>' +
             '</div>';
           list.appendChild(row);
         });
@@ -737,7 +737,7 @@
       var disabled = false;
       var ariaState = ui().calAvail;
       if (isSun) { cls += 'closed'; disabled = true; ariaState = ui().calClosed; }
-      else if (isPast) { cls += 'past'; disabled = true; ariaState = 'indisponível'; }
+      else if (isPast) { cls += 'past'; disabled = true; ariaState = ui().calUnavail; }
       else if (isFull) { cls += 'full'; disabled = true; ariaState = ui().calFull; }
       else if (isFew) { cls += 'few'; ariaState = ui().calFew; }
       else { cls += 'avail'; }
@@ -1206,6 +1206,9 @@
       btnLang.setAttribute('title', NEXT[lang].title);
       btnLang.setAttribute('aria-label', CODE[lang] + ' — ' + NEXT[lang].aria);
     }
+    document.querySelectorAll('.folio-thumb').forEach(function (th, i) {
+      th.setAttribute('aria-label', ui().photoLabel + ' ' + (i + 1));
+    });
     renderProductPrices();
     renderCatalog();
     renderCart();

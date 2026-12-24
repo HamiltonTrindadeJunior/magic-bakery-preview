@@ -144,7 +144,7 @@ nav a:hover{color:var(--cta)}
     </a>
   </div>
   <div class="hbar-row2">
-    <nav aria-label="Navegação principal">
+    <nav aria-label="Navegação principal" data-i18n-aria="navMainAria">
       <a href="#produtos" data-i18n="nav1">Bolos &amp; Doces</a>
       <a href="#portfolio" data-i18n="nav6">Portfólio</a>
       <a href="#pedido" data-i18n="navOrder">Pedido</a>
@@ -214,7 +214,7 @@ nav a:hover{color:var(--cta)}
 </div></div>
 
 <!-- 25. ORDER COUNTER & PROOF STRIP (base real = 30; sobe +1 por clique em CTA de pedido) -->
-<section class="kpi-strip" aria-label="Números da Magic Bakery">
+<section class="kpi-strip" aria-label="Números da Magic Bakery" data-i18n-aria="kpiAria">
   <div class="wrap kpi-grid">
     <div class="kpi-item">
       <strong class="kpi-num"><span class="kpi-live-dot" aria-hidden="true"></span><span id="kpiLiveCount">30+</span></strong>
@@ -581,7 +581,7 @@ nav a:hover{color:var(--cta)}
   <h2 class="reveal" data-i18n="igH2">Acompanhe as fornadas</h2>
   <p class="sub reveal" data-i18n="igSub">Bastidores, novidades e as fornadas saindo do forno — tudo no perfil da confeitaria.</p>
   <div class="ig-qr-card reveal">
-    <div class="oven-unit" role="group" aria-label="Moldura de forno artesanal exibindo o QR Code do Instagram @magiiic_bakery">
+    <div class="oven-unit" role="group" aria-label="Moldura de forno artesanal exibindo o QR Code do Instagram @magiiic_bakery" data-i18n-aria="ovenAria">
       <div class="oven-panel" aria-hidden="true">
         <div class="oven-knobs">
           <span class="oven-knob"></span>
@@ -681,23 +681,23 @@ nav a:hover{color:var(--cta)}
 
 <!-- Conversational Order Guide Widget -->
 <button type="button" class="chat-fab" id="chatFab" aria-expanded="false" aria-controls="chatPanel">🧁 <span data-i18n="openChatBtn">Guia rápido</span></button>
-<div class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-label="Guia Mágico de Encomenda">
+<div class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-label="Guia Mágico de Encomenda" data-i18n-aria="chatTitle">
   <div class="chat-head">
     <div><b data-i18n="chatTitle">Guia Mágico de Encomenda</b><small data-i18n="chatSub">5 perguntas rápidas · direto no WhatsApp</small></div>
     <button type="button" class="chat-close" id="chatClose" aria-label="Fechar guia" data-i18n-aria="chatClose">✕</button>
   </div>
   <div class="chat-body" id="chatBody"></div>
   <div class="chat-foot">
-    <input type="text" id="chatInput" placeholder="Digite aqui..." data-i18n-placeholder="chatInputPlaceholder" aria-label="Resposta"/>
+    <input type="text" id="chatInput" placeholder="Digite aqui..." data-i18n-placeholder="chatInputPlaceholder" aria-label="Resposta" data-i18n-aria="chatInputAria"/>
     <button type="button" class="btn btn-cta btn-sm" id="chatSend" data-i18n="chatSend">Enviar</button>
   </div>
 </div>
 
 <!-- Fullscreen Portfolio Lightbox -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de foto">
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de foto" data-i18n-aria="lbDialogAria">
   <div class="lb-top">
     <span class="lb-counter" id="lbCounter">1 / 8</span>
-    <button type="button" class="lb-close" id="lbClose" aria-label="Fechar">✕</button>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Fechar" data-i18n-aria="lbCloseAria">✕</button>
   </div>
   <div class="lb-stage">
     <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Foto anterior" data-i18n-aria="folioPrev">‹</button>
@@ -708,7 +708,7 @@ nav a:hover{color:var(--cta)}
 </div>
 
 <!-- Fullscreen Stories Viewer -->
-<div class="story-modal" id="storyModal" role="dialog" aria-modal="true" aria-label="Destaques da Magic Bakery">
+<div class="story-modal" id="storyModal" role="dialog" aria-modal="true" aria-label="Destaques da Magic Bakery" data-i18n-aria="storiesAria">
   <div class="story-frame">
     <div class="story-bars" id="storyBars"></div>
     <div class="story-head">
@@ -736,6 +736,6 @@ nav a:hover{color:var(--cta)}
 
 <!-- App bundle loaded with defer -->
 <!-- Minified App Bundle (data.js + i18n-orig.js + app.js) -->
-<script defer src="assets/app.min.js?v=9b113b98"></script>
+<script defer src="assets/app.min.js?v=edb27dec"></script>
 </body>
 </html>
