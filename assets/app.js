@@ -737,8 +737,8 @@
       var disabled = false;
       var ariaState = ui().calAvail;
       if (isSun) { cls += 'closed'; disabled = true; ariaState = ui().calClosed; }
-      else if (isPast) { cls += 'past'; disabled = true; ariaState = ui().calUnavail; }
       else if (isFull) { cls += 'full'; disabled = true; ariaState = ui().calFull; }
+      else if (isPast) { cls += 'past'; disabled = true; ariaState = ui().calUnavail; }
       else if (isFew) { cls += 'few'; ariaState = ui().calFew; }
       else { cls += 'avail'; }
       if (iso === selectedDate) cls += ' selected';
@@ -983,6 +983,9 @@
       if (e.key === 'Escape') closeStory();
       if (e.key === 'ArrowLeft' && storyPrev) storyPrev.click();
       if (e.key === 'ArrowRight' && storyNext) storyNext.click();
+    } else if (chatPanel && chatPanel.classList.contains('open') && e.key === 'Escape') {
+      chatPanel.classList.remove('open');
+      if (chatFab) { chatFab.setAttribute('aria-expanded', 'false'); chatFab.focus(); }
     }
   });
 
@@ -1187,6 +1190,7 @@
 
   function applyLang(lang) {
     currentLang = lang;
+    if (toastEl) { clearTimeout(toastTimer); toastEl.classList.remove('show'); }
     var dict = lang === 'en' ? EN : lang === 'es' ? ES : null;
     ensureEntries().forEach(function (e) {
       var v = lang === 'pt' ? (getUiVal('pt', e.key) || e.pt) : (getUiVal(lang, e.key) || (dict && dict[e.key]));
