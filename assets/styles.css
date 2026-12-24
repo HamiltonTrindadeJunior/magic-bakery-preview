@@ -28,12 +28,15 @@
 .bulb i{display:block;width:8px;height:11px;margin-top:2px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 8px var(--c);animation:twinkle 1.8s ease-in-out var(--d) infinite alternate}
 @keyframes twinkle{0%{opacity:.52;transform:scale(.92)}100%{opacity:1;transform:scale(1.06)}}
 
-/* Santa hats */
+/* Santa hats — full shape, zero clipping in header, hero logo, and About */
 .svg-defs{position:absolute;width:0;height:0;overflow:hidden}
-.santa-hat{position:absolute;pointer-events:none;filter:drop-shadow(0 3px 6px rgba(0,0,0,.18))}
-.hat-logo{width:26px;height:21px;top:-8px;left:22px;transform:rotate(-16deg)}
-.hat-hero{width:46px;height:36px;top:-16px;right:-6px;transform:rotate(14deg)}
-.hat-about{width:54px;height:42px;top:-18px;left:-10px;transform:rotate(-16deg);z-index:3}
+.santa-hat{position:absolute;pointer-events:none;overflow:visible;filter:drop-shadow(0 3px 6px rgba(0,0,0,.22));z-index:6}
+.hat-logo{width:30px;height:24px;top:-11px;left:22px;transform:rotate(-16deg)}
+.hat-hero{width:48px;height:38px;top:-20px;right:-10px;transform:rotate(18deg)}
+.hat-about{width:54px;height:42px;top:-20px;left:-12px;transform:rotate(-16deg);z-index:5}
+.logo{overflow:visible}
+.hero-logo-corner{position:absolute;top:24px;right:24px;width:78px;height:78px;border-radius:50%;background:var(--bg);border:3px solid var(--gold2);box-shadow:0 10px 26px rgba(92,51,23,.26);padding:2px;z-index:6;overflow:visible}
+.hero-logo-corner img{width:100%;height:100%;object-fit:contain;border-radius:50%;display:block}
 
 /* Rotating circular brand seal (sits cleanly inside hero photo corner, never overlaps footer CTA) */
 .brand-seal{position:absolute;bottom:12px;left:12px;width:88px;height:88px;pointer-events:none;z-index:3;border-radius:50%;background:rgba(255,248,231,.90);backdrop-filter:blur(6px);box-shadow:0 8px 22px rgba(62,36,16,.24)}
@@ -52,16 +55,18 @@ img.blur-up{transition:filter .35s ease}
 img.blur-up:not(.is-loaded){filter:blur(6px)}
 img.blur-up.is-loaded{filter:none}
 
-/* Header interactive pills */
-.theme,.music,.lang{display:flex;gap:4px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 4px 14px rgba(62,36,16,.10)}
-.theme button,.music button,.lang button,.cart-pill{border:0;background:transparent;border-radius:999px;min-width:44px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;color:var(--brown);transition:background .2s,color .2s,transform .2s;padding:0 10px}
-.theme button svg,.music button svg,.lang button svg{width:20px;height:20px;display:block}
+/* Header interactive pills — strictly locked geometry so clicking/focus never shifts neighbors */
+.theme,.music,.lang{display:flex;gap:4px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 4px 14px rgba(62,36,16,.10);flex-shrink:0;align-items:center}
+.theme button,.music button,.lang button,.cart-pill{border:0;background:transparent;border-radius:999px;min-width:44px;min-height:44px;height:44px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;color:var(--brown);transition:background .2s,color .2s;padding:0 10px;flex-shrink:0;transform:none!important}
+.theme button:active,.music button:active,.lang button:active,.cart-pill:active,.btn.hcta:active,.btn.hcta:hover{transform:none!important}
+.theme button svg,.music button svg,.lang button svg{width:20px;height:20px;display:block;flex-shrink:0}
 .theme button[aria-pressed="true"],.music .m-toggle[aria-pressed="true"]{background:var(--brown);color:#FFE9C4}
 [data-theme="dark"] .theme button[aria-pressed="true"],[data-theme="dark"] .music .m-toggle[aria-pressed="true"]{background:var(--gold);color:#2A1503}
-.lang button{font-size:.78rem;font-weight:900}
-.lang-code{letter-spacing:.04em}
-.cart-pill{background:var(--surface2);border:1.5px solid var(--line);font-weight:900;font-size:.86rem;position:relative;box-shadow:0 4px 12px rgba(62,36,16,.10)}
-.cart-pill:hover{transform:translateY(-1px);border-color:var(--gold)}
+.lang button{font-size:.78rem;font-weight:900;width:66px;min-width:66px}
+.lang-code{letter-spacing:.04em;display:inline-block;min-width:22px;text-align:center}
+.cart-pill{background:var(--surface2);border:1.5px solid var(--line);font-weight:900;font-size:.86rem;position:relative;box-shadow:0 4px 12px rgba(62,36,16,.10);min-width:68px;width:68px}
+.cart-pill:hover{border-color:var(--gold)}
+.btn.hcta{min-width:118px;text-align:center;flex-shrink:0}
 .cart-count{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--cta);color:#fff;font-size:.75rem;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
 .music{position:relative}
 .music .ic-pause,.music .ic-muted{display:none}
@@ -74,7 +79,9 @@ img.blur-up.is-loaded{filter:none}
 .vol-label{font-size:.75rem;font-weight:900;min-width:34px;text-align:center;color:var(--brown)}
 .vol-sym{font-size:1.15rem;font-weight:900}
 
-/* Sections & layout */
+/* Huge mobile paint/layout win: browser skips offscreen section layout until scrolled near */
+main > section:not(.kpi-strip){content-visibility:auto;contain-intrinsic-size:auto 620px}
+footer{content-visibility:auto;contain-intrinsic-size:auto 320px}
 section{padding:64px 0;position:relative;z-index:2}
 section.sec-alt{background:var(--bg2);border-block:1px solid var(--line)}
 section.sec-breathe{padding:56px 0}
@@ -356,7 +363,7 @@ section h2{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.85rem,3.4vw,2.
 .row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
 
 /* Footer */
-footer{position:relative;overflow:hidden;padding:44px 0 110px;border-top:1px solid var(--line);background:var(--bg2);color:var(--muted);font-size:.92rem}
+footer{position:relative;overflow:hidden;min-height:280px;padding:44px 0 110px;border-top:1px solid var(--line);background:var(--bg2);color:var(--muted);font-size:.92rem}
 .fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;text-align:center;position:relative;z-index:2}
 footer a{color:var(--brown);font-weight:800;text-underline-offset:3px}
 .credits{text-align:center;margin:24px 0 10px;font-size:.82rem;position:relative;z-index:2}
@@ -405,10 +412,9 @@ footer a{color:var(--brown);font-weight:800;text-underline-offset:3px}
 .pwa-banner{position:fixed;left:16px;bottom:78px;z-index:110;background:var(--surface);border:1.5px solid var(--gold);border-radius:18px;padding:12px 14px;box-shadow:var(--shadow);display:none;align-items:center;gap:10px;font-size:.84rem;font-weight:800;color:var(--brown)}
 .pwa-banner.show{display:flex}
 
-/* Reveal helper (GSAP enhances when available; CSS fallback guarantees visibility) */
-.reveal{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
-body.anim-ready .reveal:not(.in){opacity:0;transform:translateY(28px)}
-body.anim-ready .reveal.in{opacity:1;transform:none}
+/* Reveal animation — faithful port from magicbakery-clone/index.html */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
 
 /* Responsive */
 @media (max-width:980px){
@@ -432,9 +438,9 @@ body.anim-ready .reveal.in{opacity:1;transform:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto!important}
-  .bulb i,.brand-seal svg{animation:none!important}
+  .bulb i{animation:none!important}
   #snowCanvas,#fw{display:none!important}
-  body.anim-ready .reveal:not(.in){opacity:1!important;transform:none!important}
+  .reveal{opacity:1!important;transform:none!important;transition:none!important}
   .card,.step,.folio-thumb,.opt-chip,.btn{transition:none!important}
 }
 

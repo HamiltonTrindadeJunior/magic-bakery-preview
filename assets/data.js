@@ -127,8 +127,7 @@ window.MAGIC_DATA = {
     toppers: [
       { id: 'cerejas-ouro', addBRL: 15, label: { pt: 'Cerejas frescas', en: 'Fresh cherries', es: 'Cerezas frescas' } },
       { id: 'morangos', addBRL: 25, label: { pt: 'Morangos frescos', en: 'Fresh strawberries', es: 'Fresas frescas' } },
-      { id: 'brigadeiros', addBRL: 30, label: { pt: 'Brigadeiros gourmet', en: 'Gourmet brigadeiros', es: 'Brigadeiros gourmet' } },
-      { id: 'vela-magica', addBRL: 10, label: { pt: 'Vela mágica dourada', en: 'Golden magic candle', es: 'Vela mágica dorada' } }
+      { id: 'brigadeiros', addBRL: 30, label: { pt: 'Brigadeiros gourmet', en: 'Gourmet brigadeiros', es: 'Brigadeiros gourmet' } }
     ]
   },
 
