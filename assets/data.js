@@ -21,7 +21,7 @@ window.MAGIC_DATA = {
     {
       id: 'bolo-torta',
       category: 'cakes',
-      imgBase: 'assets/webp/brownie-pro',
+      imgBase: 'assets/webp/bolo-chocolate-pro',
       priceBRL: 18,
       unit: { pt: 'a partir de', en: 'from', es: 'desde' },
       name: {
@@ -125,7 +125,7 @@ window.MAGIC_DATA = {
       { id: 'frutas-vermelhas', addBRL: 30, label: { pt: 'Frutas vermelhas', en: 'Red berries', es: 'Frutos rojos' } }
     ],
     toppers: [
-      { id: 'cerejas-ouro', addBRL: 15, label: { pt: 'Cerejas & pérolas douradas', en: 'Cherries & gold pearls', es: 'Cerezas y perlas doradas' } },
+      { id: 'cerejas-ouro', addBRL: 15, label: { pt: 'Cerejas frescas', en: 'Fresh cherries', es: 'Cerezas frescas' } },
       { id: 'morangos', addBRL: 25, label: { pt: 'Morangos frescos', en: 'Fresh strawberries', es: 'Fresas frescas' } },
       { id: 'brigadeiros', addBRL: 30, label: { pt: 'Brigadeiros gourmet', en: 'Gourmet brigadeiros', es: 'Brigadeiros gourmet' } },
       { id: 'vela-magica', addBRL: 10, label: { pt: 'Vela mágica dourada', en: 'Golden magic candle', es: 'Vela mágica dorada' } }
@@ -182,7 +182,7 @@ window.MAGIC_DATA = {
       title: { pt: 'Aniversários', en: 'Birthdays', es: 'Cumpleaños' },
       slides: [
         { img: 'assets/webp/cheesecake-frutas-vermelhas-pro-800.webp', caption: { pt: 'Cheesecake de frutas vermelhas — leve e marcante', en: 'Red berry cheesecake — light and unforgettable', es: 'Cheesecake de frutos rojos — ligero e inolvidable' } },
-        { img: 'assets/webp/brownie-pro-800.webp', caption: { pt: 'Brownies intensos e úmidos para celebrar', en: 'Rich, fudgy brownies to celebrate', es: 'Brownies intensos y húmedos para celebrar' } },
+        { img: 'assets/webp/bolo-chocolate-pro-800.webp', caption: { pt: 'Bolo de chocolate artesanal para celebrar aniversários', en: 'Artisanal chocolate cake for birthday celebrations', es: 'Pastel de chocolate artesanal para celebrar cumpleaños' } },
         { img: 'assets/webp/cookies-gotas-pro-800.webp', caption: { pt: 'Cookies dourados recheados de gotas de chocolate', en: 'Golden cookies packed with chocolate chips', es: 'Cookies doradas llenas de chispas de chocolate' } }
       ]
     },
@@ -339,7 +339,7 @@ window.MAGIC_DATA = {
       stStep3T: '03 · A Cobertura',
       stStep3P: 'Ganache brilhante e buttercream espatulado à mão com acabamento de confeitaria fina.',
       stStep4T: '04 · O Topo',
-      stStep4P: 'Morangos frescos, cerejas e pérolas douradas — a assinatura mágica que rouba a cena.',
+      stStep4P: 'Morangos frescos e cerejas selecionadas — a assinatura mágica que rouba a cena.',
       idxListTitle: 'Índice do Cardápio',
       idxListSub: 'Passe o mouse para revelar cada doce — ou toque no celular.',
       idxViewLabel: 'Ver',
@@ -465,7 +465,7 @@ window.MAGIC_DATA = {
       stStep3T: '03 · The Frosting',
       stStep3P: 'Glossy ganache and hand-smoothed buttercream with fine patisserie finishing.',
       stStep4T: '04 · The Topper',
-      stStep4P: 'Fresh strawberries, cherries, and gold pearls — the magical signature centerpiece.',
+      stStep4P: 'Fresh strawberries and handpicked cherries — the magical signature centerpiece.',
       idxListTitle: 'Menu Index',
       idxListSub: 'Hover to preview each creation — or tap on mobile.',
       idxViewLabel: 'View',
@@ -591,7 +591,7 @@ window.MAGIC_DATA = {
       stStep3T: '03 · La Cobertura',
       stStep3P: 'Ganache brillante y buttercream espatulado a mano con acabado de alta pastelería.',
       stStep4T: '04 · La Decoración',
-      stStep4P: 'Fresas frescas, cerezas y perlas doradas — la firma mágica que enamora la mesa.',
+      stStep4P: 'Fresas frescas y cerezas seleccionadas — la firma mágica que enamora la mesa.',
       idxListTitle: 'Índice del Menú',
       idxListSub: 'Pasa el cursor para revelar cada dulce — o toca en el móvil.',
       idxViewLabel: 'Ver',

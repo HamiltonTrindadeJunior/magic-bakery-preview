@@ -152,11 +152,34 @@
     sync();
   })();
 
-  /* ---------- Progressive Blur-Up Images ---------- */
+  /* ---------- Progressive Blur-Up Images (guaranteed sharp even for cached <picture>) ---------- */
+  function revealImg(img) { img.classList.add('is-loaded'); }
   document.querySelectorAll('img.blur-up').forEach(function (img) {
-    if (img.complete && img.naturalWidth > 0) img.classList.add('is-loaded');
-    else img.addEventListener('load', function () { img.classList.add('is-loaded'); }, { once: true });
+    if (img.complete) revealImg(img);
+    else {
+      img.addEventListener('load', function () { revealImg(img); }, { once: true });
+      img.addEventListener('error', function () { revealImg(img); }, { once: true });
+    }
   });
+  // Safety sweep: ensure no visible image ever remains blurred
+  if ('IntersectionObserver' in window) {
+    var blurIo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          var im = e.target;
+          if (im.complete) revealImg(im);
+          else im.addEventListener('load', function () { revealImg(im); }, { once: true });
+          blurIo.unobserve(im);
+        }
+      });
+    }, { rootMargin: '200px 0px' });
+    document.querySelectorAll('img.blur-up:not(.is-loaded)').forEach(function (im) { blurIo.observe(im); });
+  }
+  setTimeout(function () {
+    document.querySelectorAll('img.blur-up:not(.is-loaded)').forEach(function (im) {
+      if (im.complete) revealImg(im);
+    });
+  }, 1500);
 
   /* ---------- Lazy Video in About section (saves 3.4MB on initial load) ---------- */
   var aboutVideo = document.getElementById('aboutVideo');
@@ -335,15 +358,36 @@
       window.gsap.registerPlugin(window.ScrollTrigger);
       if (lenis) lenis.on('scroll', window.ScrollTrigger.update);
 
-      // Reveal sections cleanly with proprietary CustomEase ("bakery-out")
+      // Staggered category/card rise reveal with proprietary CustomEase ("bakery-out")
       var bEase = (window.CustomEase && window.CustomEase.get('bakery-out')) ? 'bakery-out' : 'power3.out';
-      document.querySelectorAll('.reveal').forEach(function (el) {
-        window.gsap.fromTo(el,
-          { y: 26, opacity: 0 },
+      var staggerGroups = document.querySelectorAll('.cards, .steps, .reviews, .gal, .folio-thumbs, .stories-row, .idx-list, .kpi-grid');
+      var groupedEls = new Set();
+      staggerGroups.forEach(function (grp) {
+        var items = Array.prototype.slice.call(grp.children).filter(function (c) {
+          return c.classList.contains('reveal') || c.matches('.card,.step,.review,.folio-thumb,.idx-row,.kpi-item,.story-ring-btn,a');
+        });
+        if (!items.length) return;
+        items.forEach(function (it) { groupedEls.add(it); });
+        window.gsap.fromTo(items,
+          { y: 42, opacity: 0 },
           {
-            y: 0, opacity: 1, duration: 0.72, ease: bEase,
+            y: 0, opacity: 1, duration: 0.72, stagger: 0.11, ease: bEase,
+            clearProps: 'transform',
+            scrollTrigger: { trigger: grp, start: 'top 86%', once: true },
+            onComplete: function () { items.forEach(function (it) { it.classList.add('in'); it.style.opacity = ''; }); }
+          }
+        );
+      });
+      // Remaining standalone .reveal blocks
+      document.querySelectorAll('.reveal').forEach(function (el) {
+        if (groupedEls.has(el)) return;
+        window.gsap.fromTo(el,
+          { y: 34, opacity: 0 },
+          {
+            y: 0, opacity: 1, duration: 0.7, ease: bEase,
+            clearProps: 'transform',
             scrollTrigger: { trigger: el, start: 'top 88%', once: true },
-            onComplete: function () { el.classList.add('in'); el.style.opacity = ''; el.style.transform = ''; }
+            onComplete: function () { el.classList.add('in'); el.style.opacity = ''; }
           }
         );
       });
@@ -1060,12 +1104,12 @@
         flLight.position.set(0, topY + 0.72, 0);
         dynamicGroup.add(flLight);
       } else {
-        // Default: cherries & golden pearls
-        for (var ci = 0; ci < 8; ci++) {
-          var cang = (ci / 8) * Math.PI * 2;
-          var item = new THREE.Mesh(new THREE.SphereGeometry(ci % 2 === 0 ? 0.125 : 0.085, 14, 12), ci % 2 === 0 ? berryMat : goldMat);
-          item.position.set(Math.cos(cang) * topR, topY + 0.06, Math.sin(cang) * topR);
-          dynamicGroup.add(item);
+        // Default: fresh cherries ring + center cherry
+        for (var ci = 0; ci < 7; ci++) {
+          var cang = (ci / 7) * Math.PI * 2;
+          var chMesh = new THREE.Mesh(new THREE.SphereGeometry(0.125, 14, 12), berryMat);
+          chMesh.position.set(Math.cos(cang) * topR, topY + 0.06, Math.sin(cang) * topR);
+          dynamicGroup.add(chMesh);
         }
         var centerCherry = new THREE.Mesh(new THREE.SphereGeometry(0.145, 16, 12), berryMat);
         centerCherry.position.set(0, topY + 0.1, 0);
@@ -1664,8 +1708,16 @@
     });
   }
 
-  /* ---------- Initial Hydration ---------- */
-  applyLang('pt');
+  /* ---------- Initial Hydration (chunked micro-tasks so main thread never blocks!) ---------- */
+  var hydrateTasks = [renderCart, renderConfiguratorUI, renderStoryRings, renderCatalog, renderCalendar, fillBudgetTypes];
+  function runHydrateQueue(i) {
+    if (i >= hydrateTasks.length) return;
+    setTimeout(function () {
+      try { hydrateTasks[i](); } catch (e) {}
+      runHydrateQueue(i + 1);
+    }, i === 0 ? 40 : 50);
+  }
+  runHydrateQueue(0);
   var motionStarted = false;
   window.__initMotionNow = function () {
     if (motionStarted) return;

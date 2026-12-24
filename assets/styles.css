@@ -19,13 +19,14 @@
 /* Snowflakes / Christmas gentle ambient canvas */
 #snowCanvas{position:fixed;inset:0;pointer-events:none;z-index:4;opacity:.62}
 
-/* Header Christmas lights string */
-.lights{position:relative;display:flex;justify-content:space-around;padding:0 8px 6px;height:18px;overflow:hidden;pointer-events:none}
-.lights::before{content:"";position:absolute;left:0;right:0;top:2px;height:2px;background:linear-gradient(90deg,transparent,rgba(92,51,23,.28),transparent)}
-[data-theme="dark"] .lights::before{background:linear-gradient(90deg,transparent,rgba(255,220,170,.24),transparent)}
-.bulb{position:relative;width:10px;height:12px;margin-top:2px;display:inline-flex;justify-content:center}
-.bulb i{display:block;width:8px;height:11px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 8px var(--c);animation:twinkle 1.8s ease-in-out var(--d) infinite alternate}
-@keyframes twinkle{0%{opacity:.5;transform:scale(.92)}100%{opacity:1;transform:scale(1.06)}}
+/* Header Christmas lights string — hangs strictly from bottom edge of header */
+.lights{position:absolute;left:0;right:0;top:100%;height:20px;display:flex;justify-content:space-around;padding:0 10px;overflow:visible;pointer-events:none;z-index:49}
+.lights::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,rgba(92,51,23,.38),transparent)}
+[data-theme="dark"] .lights::before{background:linear-gradient(90deg,transparent,rgba(255,220,170,.32),transparent)}
+.bulb{position:relative;width:10px;height:14px;margin-top:0;display:inline-flex;justify-content:center;align-items:flex-start}
+.bulb::before{content:"";position:absolute;top:0;width:4px;height:3px;border-radius:1px;background:#3a2210}
+.bulb i{display:block;width:8px;height:11px;margin-top:2px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 8px var(--c);animation:twinkle 1.8s ease-in-out var(--d) infinite alternate}
+@keyframes twinkle{0%{opacity:.52;transform:scale(.92)}100%{opacity:1;transform:scale(1.06)}}
 
 /* Santa hats */
 .svg-defs{position:absolute;width:0;height:0;overflow:hidden}
@@ -46,9 +47,10 @@
 /* Reading progress */
 .progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,var(--gold),var(--cta),var(--pink))}
 
-/* Blurred progressive images (blur-up) */
-img.blur-up{filter:blur(10px);transform:scale(1.03);transition:filter .5s ease,transform .5s ease}
-img.blur-up.is-loaded{filter:blur(0);transform:scale(1)}
+/* Blurred progressive images (blur-up) — crisp transition, zero stuck blur */
+img.blur-up{transition:filter .35s ease}
+img.blur-up:not(.is-loaded){filter:blur(6px)}
+img.blur-up.is-loaded{filter:none}
 
 /* Header interactive pills */
 .theme,.music,.lang{display:flex;gap:4px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 4px 14px rgba(62,36,16,.10)}
@@ -87,25 +89,31 @@ section h2{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.85rem,3.4vw,2.
 .season-head h3{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.4rem,2.4vw,1.95rem);color:var(--brown);margin:0 0 6px}
 .season-head p{color:var(--muted);margin:0}
 
-/* Product cards (clone-inspired crisp polish + uniform depth) */
-.cards{display:grid;gap:26px}
-.cards-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}
+/* Product cards (compact, balanced proportions, identical heights & button baselines) */
+.cards{display:grid;gap:22px;align-items:stretch}
+.cards-2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:960px;margin:0 auto}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;height:100%;transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}
 .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.card .ph{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--surface2);transition:transform .5s ease}
+.card picture{display:block;width:100%;overflow:hidden;background:var(--surface2);aspect-ratio:16/10}
+.card .ph{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--surface2);transition:transform .5s ease}
 .card:hover .ph{transform:scale(1.04)}
-.card .pad{padding:22px;display:flex;flex-direction:column;flex:1;gap:8px}
+.card .pad{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;gap:8px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:var(--pinksoft);color:var(--brown);font-size:.76rem;font-weight:900;width:fit-content;border:1px solid rgba(196,145,60,.22)}
+.tag{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:var(--pinksoft);color:var(--brown);font-size:.75rem;font-weight:900;width:fit-content;border:1px solid rgba(196,145,60,.22)}
 .tag-ltd{background:var(--brown);color:#FFF8E7;border-color:transparent}
 [data-theme="dark"] .tag{color:#FFD6DE}
 [data-theme="dark"] .tag-ltd{background:var(--gold);color:#2A1503}
-.card h3{font-family:"Fraunces",Georgia,serif;font-size:1.42rem;color:var(--brown);margin:2px 0 0;line-height:1.2}
-.card p{color:var(--muted);margin:0;font-size:.96rem}
-.card .price-note{font-weight:900;color:var(--brown2);font-size:1.12rem;margin-top:auto;padding-top:6px}
+.card h3{font-family:"Fraunces",Georgia,serif;font-size:1.32rem;color:var(--brown);margin:2px 0 0;line-height:1.18}
+.card p{color:var(--muted);margin:0;font-size:.94rem;line-height:1.52}
+.card .price-note{font-weight:900;color:var(--brown2);font-size:1.08rem;margin-top:auto;padding-top:10px}
 [data-theme="dark"] .card .price-note{color:var(--gold2)}
-.card-btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.card-btn-row .btn{flex:1 1 auto}
+.card-btn-row{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}
+.card-btn-row .btn{width:100%;min-height:44px;padding:9px 16px;font-size:.86rem;border-radius:999px;justify-content:center}
+/* Dedicated Instagram button matching card button proportions & identity */
+.btn-ig{background:var(--surface2);color:var(--brown);border:1.5px solid var(--gold);box-shadow:0 4px 12px rgba(92,51,23,.08);font-weight:900;transition:transform .2s,border-color .2s,background .2s,color .2s}
+.btn-ig:hover{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af);color:#fff;border-color:transparent}
+[data-theme="dark"] .btn-ig{background:rgba(255,220,170,.08);color:#FFF3DC;border-color:var(--gold2)}
+[data-theme="dark"] .btn-ig:hover{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af);color:#fff;border-color:transparent}
 
 /* Hero stage controls */
 .stage-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:10px;position:relative;z-index:4;padding:8px 12px;border-radius:18px;background:color-mix(in srgb,var(--surface) 88%,transparent);border:1px solid var(--line);backdrop-filter:blur(8px)}
@@ -144,9 +152,10 @@ section h2{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.85rem,3.4vw,2.
 .cfg-actions .btn{flex:1 1 180px}
 .cfg-fine{font-size:.78rem;color:var(--muted);margin:0}
 
-/* Gifting */
+/* Gifting — crop anchored bottom-left so the Magic Bakery sticker shows completely */
 .gift{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.gift img{width:100%;max-height:480px;object-fit:cover;border-radius:26px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.gift picture{display:block;width:100%;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--surface2)}
+.gift img{width:100%;aspect-ratio:4/5;max-height:540px;object-fit:cover;object-position:38% 96%;display:block}
 .gift .kicker,.gift h2{text-align:left}
 .trustband{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px}
 .trustband span{background:var(--surface);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-weight:900;font-size:.86rem;color:var(--brown)}
@@ -320,6 +329,7 @@ section h2{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.85rem,3.4vw,2.
 .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .gal a{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);aspect-ratio:4/5;display:block;text-decoration:none}
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.gal .gal-emb img{object-position:38% 96%}
 .gal a:hover img{transform:scale(1.06)}
 .gal span{position:absolute;inset:auto 0 0 0;padding:24px 14px 14px;background:linear-gradient(transparent,rgba(29,17,8,.88));color:#FFF8E7;font-weight:800;font-size:.88rem}
 
