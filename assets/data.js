@@ -13,7 +13,7 @@ window.MAGIC_DATA = {
   currency: {
     pt: { code: 'BRL', locale: 'pt-BR', symbol: 'R$', rate: 1, note: '' },
     en: { code: 'USD', locale: 'en-US', symbol: 'US$', rate: 0.175, note: 'Approx. USD conversion — final payment confirmed in BRL (R$) on WhatsApp.' },
-    es: { code: 'EUR', locale: 'es-ES', symbol: '€', rate: 0.16, note: 'Conversión aproximada a EUR — el pago final se confirma en BRL (R$) por WhatsApp.' }
+    es: { code: 'USD', locale: 'es-419', symbol: 'US$', rate: 0.175, note: 'Conversión aproximada a USD — el pago final se confirma en BRL (R$) por WhatsApp.' }
   },
 
   /* Catálogo de encomenda (baseado nos produtos e preços oficiais aprovados pela Nicole) */
@@ -476,19 +476,19 @@ window.MAGIC_DATA = {
       stStep4T: '04 · La Decoración',
       stStep4P: 'Fresas frescas y cerezas seleccionadas — la firma mágica que enamora la mesa.',
       idxListTitle: 'Índice del Menú',
-      idxListSub: 'Pasa el cursor para revelar cada dulce — o toca en el móvil.',
+      idxListSub: 'Pasa el cursor para revelar cada dulce — o toca en el celular.',
       idxViewLabel: 'Ver',
       vtexKicker: 'Directo de la cocina',
       vtexTitle: 'Cada detalle nace de manos que aman la pastelería',
       vtexSub: 'Sin línea industrial: horneadas cortas, mantequilla tibia y chocolate derritiéndose.',
       vtexCta: 'Conoce la historia de Nicky',
-      vtexAria: 'Detrás de cámaras en la cocina',
+      vtexAria: 'Entre bastidores de la cocina',
       curView: 'Ver',
       curZoom: 'Ampliar',
       curOrder: 'Pedir',
       igOpenBtn: 'Abrir en Instagram',
       igQrAlt: 'Código QR al Instagram @magiiic_bakery',
-      igQrHint: 'Apunta la cámara de tu móvil para abrir el perfil'
+      igQrHint: 'Apunta la cámara de tu celular para abrir el perfil'
     }
   }
 };

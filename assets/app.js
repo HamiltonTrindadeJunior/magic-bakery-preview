@@ -27,6 +27,9 @@
     var c = D.currency[currentLang] || D.currency.pt;
     var val = brl * c.rate;
     try {
+      if (currentLang === 'es') {
+        return c.symbol + ' ' + new Intl.NumberFormat(c.locale, { minimumFractionDigits: 0, maximumFractionDigits: 0 }).format(Math.round(val));
+      }
       return new Intl.NumberFormat(c.locale, { style: 'currency', currency: c.code, minimumFractionDigits: c.code === 'BRL' ? 2 : 0, maximumFractionDigits: c.code === 'BRL' ? 2 : 0 }).format(val);
     } catch (e) {
       return c.symbol + ' ' + val.toFixed(2);

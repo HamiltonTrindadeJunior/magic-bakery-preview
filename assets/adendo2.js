@@ -43,7 +43,7 @@
 
   function paintCount(val, pulse) {
     if (!kpiEl) return;
-    var l = lang() === 'en' ? 'en-US' : lang() === 'es' ? 'es-ES' : 'pt-BR';
+    var l = lang() === 'en' ? 'en-US' : lang() === 'es' ? 'es-419' : 'pt-BR';
     try { kpiEl.textContent = new Intl.NumberFormat(l).format(val) + '+'; }
     catch (e) { kpiEl.textContent = val + '+'; }
     if (pulse && !prefersReduced) {
