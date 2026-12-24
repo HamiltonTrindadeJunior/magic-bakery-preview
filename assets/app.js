@@ -93,7 +93,6 @@
     var btnUp = document.getElementById('btnVolUp');
     var label = document.getElementById('volLabel');
     var panel = document.getElementById('musicPanel');
-    var btnSticky = document.getElementById('btnMusicSticky');
     if (!audio || !box || !btn) return;
     audio.volume = 0.1;
     var loaded = false, fadeTimer = null;
@@ -113,10 +112,6 @@
       box.classList.toggle('muted', audio.muted || audio.volume === 0);
       btn.setAttribute('aria-pressed', String(playing));
       btn.setAttribute('aria-expanded', String(playing));
-      if (btnSticky) {
-        btnSticky.classList.toggle('playing', playing);
-        btnSticky.setAttribute('aria-pressed', String(playing));
-      }
       if (btnMute) btnMute.setAttribute('aria-pressed', String(audio.muted));
       if (label) label.textContent = Math.round(audio.volume * 100) + '%';
     }
@@ -136,7 +131,6 @@
       }
     }
     btn.addEventListener('click', toggle);
-    if (btnSticky) btnSticky.addEventListener('click', toggle);
     if (btnMute) btnMute.addEventListener('click', function () { audio.muted = !audio.muted; sync(); armFade(); });
     function step(d) {
       audio.volume = Math.min(1, Math.max(0, Math.round((audio.volume + d) * 10) / 10));
@@ -459,11 +453,9 @@
   function renderCart() {
     var list = document.getElementById('cartList');
     var countEl = document.getElementById('headerCartCount');
-    var stickyCountEl = document.getElementById('stickyCartCount');
     var totalQty = cart.reduce(function (s, i) { return s + i.qty; }, 0);
     if (countEl) countEl.textContent = String(totalQty);
-    if (stickyCountEl) stickyCountEl.textContent = String(totalQty);
-    document.querySelectorAll('.cart-pill, #stickyCartLink').forEach(function (el) {
+    document.querySelectorAll('.cart-pill').forEach(function (el) {
       el.setAttribute('aria-label', totalQty + ' — ' + ui().cartBadgeAria);
     });
 
