@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<meta name="theme-color" content="#5C3317"/>
+<title data-i18n="docTitle">Magic Bakery — Confeitaria Artesanal por Encomenda em Curitiba</title>
+<meta name="description" data-i18n-content="metaDesc" content="Confeitaria Mágica por Nicole Müller. Bolos, tortas, doces, chocolates e panetones trufados artesanais sob encomenda em Curitiba e RMC. Encomendas abertas pelo WhatsApp."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://magicbakery.com.br/"/>
+<link rel="alternate" hreflang="pt-BR" href="https://magicbakery.com.br/"/>
+<link rel="alternate" hreflang="en" href="https://magicbakery.com.br/?lang=en"/>
+<link rel="alternate" hreflang="es" href="https://magicbakery.com.br/?lang=es"/>
+<link rel="alternate" hreflang="x-default" href="https://magicbakery.com.br/"/>
+
+<!-- Open Graph / Twitter Cards -->
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="pt_BR"/>
+<meta property="og:locale:alternate" content="en_US"/>
+<meta property="og:locale:alternate" content="es_ES"/>
+<meta property="og:site_name" content="Magic Bakery"/>
+<meta property="og:url" content="https://magicbakery.com.br/"/>
+<meta property="og:title" content="Magic Bakery — Confeitaria Artesanal por Encomenda em Curitiba"/>
+<meta property="og:description" content="Bolos, tortas, doces, chocolates e panetones trufados artesanais feitos à mão por Nicole Müller em Curitiba e RMC."/>
+<meta property="og:image" content="https://magicbakery.com.br/assets/og-magic-bakery.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Magic Bakery — Confeitaria Artesanal por Encomenda em Curitiba"/>
+<meta name="twitter:description" content="Bolos, tortas, doces, chocolates e panetones trufados artesanais feitos à mão por Nicole Müller em Curitiba e RMC."/>
+<meta name="twitter:image" content="https://magicbakery.com.br/assets/og-magic-bakery.jpg"/>
+
+<!-- Favicon & PWA -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%22.9em%22%20font-size%3D%2290%22%3E%F0%9F%8D%B0%3C%2Ftext%3E%3C%2Fsvg%3E"/>
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"/>
+<link rel="manifest" href="manifest.json"/>
+
+<!-- Font preconnect & subsetted non-blocking font load with font-display: swap -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,700;0,800;0,900;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap&text=Magic%20BkeryF%C3%A7sunomdPlHzt!f%C3%ADpN%C3%A2%C3%A0%C3%A3'vh%C3%A1%E2%80%A2%C2%A1" onload="this.onload=null;this.rel='stylesheet'"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,700;0,800;0,900;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap&text=Magic%20BkeryF%C3%A7sunomdPlHzt!f%C3%ADpN%C3%A2%C3%A0%C3%A3'vh%C3%A1%E2%80%A2%C2%A1"/></noscript>
+
+<!-- Preload LCP Hero image (AVIF preferred, WebP fallback) -->
+<link rel="preload" as="image" type="image/avif" href="assets/avif/bolo-chocolate-pro-800.avif" imagesrcset="assets/avif/bolo-chocolate-pro-480.avif 480w, assets/avif/bolo-chocolate-pro-800.avif 800w, assets/avif/bolo-chocolate-pro-1100.avif 1100w" imagesizes="(max-width:980px) 92vw, 480px" fetchpriority="high"/>
+
+<!-- Pre-paint theme -->
+<script>try{var t=localStorage.getItem('mb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+
+<!-- Critical + Full Minified CSS (inlined: 0 render-blocking requests, 0 CLS) -->
+<style>:root,[data-theme="light"]{--bg:#FFF8E7;--bg2:#FFF1D6;--surface:#FFFFFF;--surface2:#FFF6E3;--ink:#3E2410;--brown:#5C3317;--brown2:#7A4A21;--muted:#6D5239;--gold:#A87522;--gold2:#E8B85A;--pink:#FFB6C1;--pinksoft:#FFE3E8;--cta:#C74D00;--cta2:#E06D00;--cta-ink:#FFFFFF;--line:rgba(92,51,23,.16);--shadow:0 18px 44px rgba(92,51,23,.16);--shadow-sm:0 10px 24px rgba(92,51,23,.10);--wa:#178443;--wa-dark:#126835;color-scheme:light}
+[data-theme="dark"]{--bg:#1D1108;--bg2:#2A180C;--surface:#2E1B0E;--surface2:#38220F;--ink:#FFF3DC;--brown:#F5D9AE;--brown2:#EBC98F;--muted:#DEC7A8;--gold:#E8B85A;--gold2:#F2CE84;--pink:#FFB6C1;--pinksoft:#4A2530;--cta:#F48C06;--cta2:#FFAA2E;--cta-ink:#241202;--line:rgba(255,220,170,.18);--shadow:0 18px 44px rgba(0,0,0,.5);--shadow-sm:0 10px 24px rgba(0,0,0,.35);--wa:#25D366;--wa-dark:#1DA851;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;font-size:16px;overflow-x:clip;max-width:100%}
+body{margin:0;font-family:"Nunito",system-ui,-apple-system,sans-serif;background:radial-gradient(circle at 12% 0%,rgba(232,184,90,.16),transparent 42%),radial-gradient(circle at 90% 10%,rgba(255,182,193,.16),transparent 38%),var(--bg);color:var(--ink);line-height:1.62;overflow-x:clip;max-width:100%}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1220px,92vw);margin:0 auto}
+header{position:sticky;top:0;z-index:50;min-height:84px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:10px;padding:8px 0;min-height:66px;flex-wrap:wrap}
+.lights{position:relative;display:flex;justify-content:space-around;padding:0 8px 6px;height:18px;overflow:hidden;pointer-events:none}
+.theme,.music,.lang{display:flex;gap:4px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 4px 14px rgba(62,36,16,.10)}
+.theme button,.music button,.lang button,.cart-pill{border:0;background:transparent;border-radius:999px;min-width:44px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;color:var(--brown);padding:0 10px;text-decoration:none}
+.theme button svg,.music button svg,.lang button svg{width:20px;height:20px;display:block}
+.music-panel{display:none}
+.skip-link{position:fixed;top:-100px;left:16px;z-index:200}
+.santa-hat{position:absolute;width:0;height:0;pointer-events:none}
+.brand-seal{position:absolute;bottom:12px;left:12px;width:88px;height:88px;pointer-events:none;z-index:3;border-radius:50%;background:rgba(255,248,231,.90)}
+.story-modal,.lightbox,.chat-panel,.pwa-banner{display:none}
+.toast{position:fixed;left:50%;top:84px;opacity:0;pointer-events:none}
+.svg-defs{position:absolute;width:0;height:0;overflow:hidden}
+#snowCanvas{position:fixed;inset:0;pointer-events:none;z-index:4;opacity:.62}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:90}
+.hero-logo-corner{position:absolute;top:24px;right:24px;width:78px;height:78px;border-radius:50%;background:var(--bg);border:3px solid var(--gold2);box-shadow:0 10px 26px rgba(92,51,23,.26);padding:2px;z-index:3}
+.hero-logo-corner img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+.hero-stage-cta{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.hero-stage-cta span{font-size:.84rem;font-weight:900;color:var(--brown)}
+@font-face{font-family:'NunitoFallback';src:local('Segoe UI'),local('Roboto'),local('Arial');size-adjust:99%;ascent-override:101%;descent-override:35%;line-gap-override:0%}
+@font-face{font-family:'FrauncesFallback';src:local('Georgia');size-adjust:102%;ascent-override:96%;descent-override:24%;line-gap-override:0%}
+body{font-family:"Nunito","NunitoFallback",system-ui,-apple-system,sans-serif}
+.hero h1{font-family:"Fraunces","FrauncesFallback",Georgia,serif;min-height:3.3em}
+.script{min-height:1.1em}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;position:relative;flex:none}
+.logo img{width:50px;height:50px;object-fit:contain;border-radius:50%}
+.logo-text{display:flex;flex-direction:column}
+.logo-name{font-family:"Fraunces",Georgia,serif;font-size:1.12rem;color:var(--brown);line-height:1;white-space:nowrap}
+.logo-sub{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:800;white-space:nowrap}
+nav{margin-left:auto;display:none;gap:11px;font-weight:800;font-size:.82rem}
+nav a{text-decoration:none;color:var(--brown);white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{color:var(--cta)}
+.header-tools{display:flex;align-items:center;gap:6px;margin-left:auto;flex-wrap:wrap}
+@media(max-width:1420px){.logo-sub{display:none}}
+@media(min-width:1220px){nav{display:flex}.header-tools{margin-left:0}}
+@media(max-width:680px){.logo-sub{display:none}.btn.hcta{display:none!important}.header-tools{margin-left:0;gap:5px}.hbar{gap:8px;justify-content:space-between}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 22px;border-radius:999px;font-weight:900;font-size:.94rem;text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,filter .2s;white-space:nowrap;max-width:100%}
+@media(max-width:680px){.btn{white-space:normal;text-align:center}}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.btn-sm{min-height:42px;padding:9px 15px;font-size:.86rem}
+.btn-cta{background:linear-gradient(135deg,var(--cta),var(--cta2));color:var(--cta-ink);box-shadow:0 10px 22px rgba(199,77,0,.24)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 20px rgba(23,132,67,.24)}
+[data-theme="dark"] .btn-wa{color:#0d2e19}
+.btn-ghost{background:var(--surface);color:var(--brown);border:1.5px solid var(--line);box-shadow:var(--shadow-sm)}
+.hero{padding:40px 0 58px;position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+.hero-grid>*{min-width:0}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:var(--pinksoft);color:var(--brown);border:1px solid rgba(168,117,34,.28);font-size:.84rem;font-weight:900;margin-bottom:10px}
+.script{font-family:"Great Vibes",cursive;font-size:clamp(2.8rem,5.4vw,4.4rem);color:var(--gold);line-height:1.05;margin:0 0 6px}
+.hero h1{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.95rem,3.6vw,3.15rem);color:var(--brown);line-height:1.13;letter-spacing:-.02em;margin:0 0 14px}
+.hero h1 em{font-style:italic;color:var(--cta)}
+.lead{font-size:1.05rem;color:var(--muted);max-width:58ch;margin:0 0 22px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.trust{display:flex;flex-wrap:wrap;gap:10px}
+.trust span{background:var(--surface);border:1px solid var(--line);padding:6px 13px;border-radius:999px;font-size:.82rem;font-weight:900;color:var(--brown2)}
+.hero-stage{position:relative;border-radius:30px;padding:16px;background:radial-gradient(circle at 50% 42%,rgba(232,184,90,.28),rgba(255,182,193,.18) 48%,transparent 75%),var(--surface2);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.hero-photo-wrap{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--bg2)}
+.hero-photo-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-logo-corner{position:absolute;top:24px;right:24px;width:78px;height:78px;border-radius:50%;background:var(--bg);border:3px solid var(--gold2);box-shadow:0 10px 26px rgba(92,51,23,.26);padding:2px;z-index:3}
+.hero-logo-corner img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+.hero-stage-cta{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.hero-stage-cta span{font-size:.84rem;font-weight:900;color:var(--brown)}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr}.hero{padding:26px 0 42px}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip-link{position:fixed;top:-100px;left:16px;z-index:200;background:var(--brown);color:#fff8e7;padding:12px 18px;border-radius:12px;font-weight:900;text-decoration:none;box-shadow:var(--shadow);transition:top .2s}.skip-link:focus{top:12px}:focus-visible{outline:3px solid var(--cta);outline-offset:3px;border-radius:8px}[data-theme=dark] :focus-visible{outline-color:var(--gold2)}.custom-cursor-dot,.custom-cursor-ring{display:none;pointer-events:none;position:fixed;top:0;left:0;z-index:9999;border-radius:50%;transform:translate(-50%,-50%)}@media(hover:hover)and (pointer:fine){body.has-cursor .custom-cursor-dot{display:block;width:8px;height:8px;background:var(--cta);transition:transform .08s linear,opacity .2s}body.has-cursor .custom-cursor-ring{display:block;width:34px;height:34px;border:1.5px solid var(--gold);background:#e8b85a14;transition:width .2s ease,height .2s ease,background .2s ease,border-color .2s ease}body.has-cursor.cursor-hover .custom-cursor-ring{width:52px;height:52px;border-color:var(--cta);background:#e85d041a}}#snowCanvas{position:fixed;inset:0;pointer-events:none;z-index:4;opacity:.62}.lights{position:relative;display:flex;justify-content:space-around;padding:0 8px 6px;height:18px;overflow:hidden;pointer-events:none}.lights:before{content:"";position:absolute;left:0;right:0;top:2px;height:2px;background:linear-gradient(90deg,transparent,rgba(92,51,23,.28),transparent)}[data-theme=dark] .lights:before{background:linear-gradient(90deg,transparent,rgba(255,220,170,.24),transparent)}.bulb{position:relative;width:10px;height:12px;margin-top:2px;display:inline-flex;justify-content:center}.bulb i{display:block;width:8px;height:11px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 8px var(--c);animation:twinkle 1.8s ease-in-out var(--d) infinite alternate}@keyframes twinkle{0%{opacity:.5;transform:scale(.92)}to{opacity:1;transform:scale(1.06)}}.svg-defs{position:absolute;width:0;height:0;overflow:hidden}.santa-hat{position:absolute;pointer-events:none;filter:drop-shadow(0 3px 6px rgba(0,0,0,.18))}.hat-logo{width:26px;height:21px;top:-8px;left:22px;transform:rotate(-16deg)}.hat-hero{width:46px;height:36px;top:-16px;right:-6px;transform:rotate(14deg)}.hat-about{width:54px;height:42px;top:-18px;left:-10px;transform:rotate(-16deg);z-index:3}.brand-seal{position:absolute;bottom:12px;left:12px;width:88px;height:88px;pointer-events:none;z-index:3;border-radius:50%;background:#fff8e7e6;backdrop-filter:blur(6px);box-shadow:0 8px 22px #3e24103d}[data-theme=dark] .brand-seal{background:#1d1108db}.brand-seal svg{width:100%;height:100%;animation:sealSpin 18s linear infinite}.brand-seal text{fill:var(--brown);font-size:10.5px;font-weight:900;letter-spacing:2.4px;text-transform:uppercase}[data-theme=dark] .brand-seal text{fill:var(--gold2)}.brand-seal-core{position:absolute;inset:0;display:grid;place-items:center;font-size:1.4rem}@keyframes sealSpin{0%{transform:rotate(0)}to{transform:rotate(360deg)}}.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,var(--gold),var(--cta),var(--pink))}img.blur-up{filter:blur(10px);transform:scale(1.03);transition:filter .5s ease,transform .5s ease}img.blur-up.is-loaded{filter:blur(0);transform:scale(1)}.theme,.music,.lang{display:flex;gap:4px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 4px 14px #3e24101a}.theme button,.music button,.lang button,.cart-pill{border:0;background:transparent;border-radius:999px;min-width:44px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;color:var(--brown);transition:background .2s,color .2s,transform .2s;padding:0 10px}.theme button svg,.music button svg,.lang button svg{width:20px;height:20px;display:block}.theme button[aria-pressed=true],.music .m-toggle[aria-pressed=true]{background:var(--brown);color:#ffe9c4}[data-theme=dark] .theme button[aria-pressed=true],[data-theme=dark] .music .m-toggle[aria-pressed=true]{background:var(--gold);color:#2a1503}.lang button{font-size:.78rem;font-weight:900}.lang-code{letter-spacing:.04em}.cart-pill{background:var(--surface2);border:1.5px solid var(--line);font-weight:900;font-size:.86rem;position:relative;box-shadow:0 4px 12px #3e24101a}.cart-pill:hover{transform:translateY(-1px);border-color:var(--gold)}.cart-count{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--cta);color:#fff;font-size:.75rem;font-weight:900;display:inline-flex;align-items:center;justify-content:center}.music{position:relative}.music .ic-pause,.music .ic-muted,.music.playing .ic-note,.music.muted .ic-sound{display:none}.music.playing .ic-pause,.music.muted .ic-muted{display:block}.music-panel{position:absolute;right:0;top:calc(100% + 8px);display:none;align-items:center;gap:2px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:4px 8px;box-shadow:var(--shadow);z-index:80;transition:opacity .35s,transform .35s}.music.open .music-panel{display:flex}.music.faded .music-panel{opacity:.25;transform:translateY(-2px)}.music-panel:hover,.music-panel:focus-within{opacity:1;transform:none}.vol-label{font-size:.75rem;font-weight:900;min-width:34px;text-align:center;color:var(--brown)}.vol-sym{font-size:1.15rem;font-weight:900}section{padding:64px 0;position:relative;z-index:2}section.sec-alt{background:var(--bg2);border-block:1px solid var(--line)}section.sec-breathe{padding:56px 0}section.sec-tight{padding:48px 0}.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:900;color:var(--brown2);text-align:center;margin:0 0 8px}[data-theme=dark] .kicker{color:var(--gold)}section h2{font-family:Fraunces,Georgia,serif;font-size:clamp(1.85rem,3.4vw,2.65rem);text-align:center;color:var(--brown);margin:0 0 10px;line-height:1.14}.sub{text-align:center;max-width:68ch;margin:0 auto 28px;color:var(--muted);font-size:1.02rem}.deadline{width:fit-content;max-width:100%;margin:0 auto 30px;padding:10px 18px;border-radius:999px;background:var(--pinksoft);color:var(--brown);border:1.5px dashed var(--gold);font-weight:900;font-size:.9rem;text-align:center}[data-theme=dark] .deadline{color:var(--gold2)}.season-head{text-align:center;margin:48px 0 24px}.season-head h3{font-family:Fraunces,Georgia,serif;font-size:clamp(1.4rem,2.4vw,1.95rem);color:var(--brown);margin:0 0 6px}.season-head p{color:var(--muted);margin:0}.cards{display:grid;gap:26px}.cards-2{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:var(--surface);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.card .ph{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--surface2);transition:transform .5s ease}.card:hover .ph{transform:scale(1.04)}.card .pad{padding:22px;display:flex;flex-direction:column;flex:1;gap:8px}.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:var(--pinksoft);color:var(--brown);font-size:.76rem;font-weight:900;width:fit-content;border:1px solid rgba(196,145,60,.22)}.tag-ltd{background:var(--brown);color:#fff8e7;border-color:transparent}[data-theme=dark] .tag{color:#ffd6de}[data-theme=dark] .tag-ltd{background:var(--gold);color:#2a1503}.card h3{font-family:Fraunces,Georgia,serif;font-size:1.42rem;color:var(--brown);margin:2px 0 0;line-height:1.2}.card p{color:var(--muted);margin:0;font-size:.96rem}.card .price-note{font-weight:900;color:var(--brown2);font-size:1.12rem;margin-top:auto;padding-top:6px}[data-theme=dark] .card .price-note{color:var(--gold2)}.card-btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.card-btn-row .btn{flex:1 1 auto}.stage-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:10px;position:relative;z-index:4;padding:8px 12px;border-radius:18px;background:color-mix(in srgb,var(--surface) 88%,transparent);border:1px solid var(--line);backdrop-filter:blur(8px)}.stage-swatches{display:inline-flex;align-items:center;gap:6px}.swatch-btn{width:28px;height:28px;min-height:28px;border-radius:50%;border:2px solid rgba(92,51,23,.25);cursor:pointer;transition:transform .2s,box-shadow .2s;padding:0}.swatch-btn[aria-pressed=true]{transform:scale(1.14);box-shadow:0 0 0 3px var(--gold2);border-color:#fff}.stage-tier-btns{display:inline-flex;gap:4px}.mini-btn{min-height:32px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);color:var(--brown);font-size:.78rem;font-weight:900;cursor:pointer;transition:background .2s,color .2s}.mini-btn[aria-pressed=true],.mini-btn:hover{background:var(--brown);color:#fff8e7}[data-theme=dark] .mini-btn[aria-pressed=true],[data-theme=dark] .mini-btn:hover{background:var(--gold);color:#2a1503}.stage-hint{font-size:.78rem;font-weight:800;color:var(--muted);text-align:center;margin-top:6px}.gl-fallback{max-width:240px;width:65%;height:auto;margin:auto;border-radius:50%;box-shadow:var(--shadow)}.configurator-card{background:var(--surface);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow);padding:28px;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}.cfg-preview{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle at 50% 42%,rgba(232,184,90,.24),rgba(255,182,193,.16) 45%,transparent 75%),var(--surface2);min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:14px}#cfgCanvasMount{width:100%;height:330px;display:flex;align-items:center;justify-content:center}#cfgCanvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}#cfgCanvas:active{cursor:grabbing}.cfg-zoom-bar{display:flex;align-items:center;gap:6px;margin-top:8px}.cfg-options{display:grid;gap:16px}.cfg-group label.cfg-label,.cfg-group .cfg-label{display:block;font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:var(--brown2);margin-bottom:8px}[data-theme=dark] .cfg-group .cfg-label{color:var(--gold)}.chip-grid{display:flex;flex-wrap:wrap;gap:8px}.opt-chip{min-height:42px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface2);color:var(--brown);font-size:.86rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:all .2s}.opt-chip:hover{border-color:var(--gold);transform:translateY(-1px)}.opt-chip[aria-pressed=true]{background:var(--brown);color:#fff8e7;border-color:var(--brown);box-shadow:0 6px 14px #5c331733}[data-theme=dark] .opt-chip[aria-pressed=true]{background:var(--gold);color:#2a1503;border-color:var(--gold)}.opt-dot{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.2);flex-shrink:0}.cfg-summary{margin-top:8px;padding:18px;border-radius:20px;background:var(--bg2);border:1.5px solid var(--line);display:grid;gap:10px}.cfg-price-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.cfg-price-row span{font-size:.9rem;font-weight:800;color:var(--muted)}.cfg-price-val{font-family:Fraunces,Georgia,serif;font-size:2rem;font-weight:700;color:var(--brown);line-height:1}[data-theme=dark] .cfg-price-val{color:var(--gold2)}.cfg-actions{display:flex;flex-wrap:wrap;gap:10px}.cfg-actions .btn{flex:1 1 180px}.cfg-fine{font-size:.78rem;color:var(--muted);margin:0}.gift{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.gift img{width:100%;max-height:480px;object-fit:cover;border-radius:26px;box-shadow:var(--shadow);border:1px solid var(--line)}.gift .kicker,.gift h2{text-align:left}.trustband{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px}.trustband span{background:var(--surface);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-weight:900;font-size:.86rem;color:var(--brown)}.stories-row{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:0 auto 30px}.story-ring-btn{background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:4px;min-width:86px;color:var(--brown);transition:transform .2s}.story-ring-btn:hover{transform:translateY(-3px)}.story-ring{width:82px;height:82px;padding:3px;border-radius:50%;background:conic-gradient(var(--cta),var(--gold2),var(--pink),var(--cta));box-shadow:var(--shadow-sm)}.story-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--bg)}.story-ring-btn span{font-size:.84rem;font-weight:900}.story-modal{position:fixed;inset:0;z-index:160;background:#0c0603f2;display:none;align-items:center;justify-content:center;padding:16px}.story-modal.open{display:flex}.story-frame{position:relative;width:min(420px,94vw);height:min(740px,88vh);border-radius:24px;overflow:hidden;background:#1a0f08;box-shadow:0 24px 60px #000000b3;display:flex;flex-direction:column}.story-bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:5px;z-index:5}.story-bar{flex:1;height:4px;border-radius:999px;background:#ffffff52;overflow:hidden}.story-bar i{display:block;height:100%;width:0;background:#fff}.story-head{position:absolute;top:26px;left:14px;right:14px;display:flex;align-items:center;justify-content:space-between;z-index:5;color:#fff;font-weight:900;text-shadow:0 2px 6px rgba(0,0,0,.6)}.story-close{width:40px;height:40px;min-height:40px;border-radius:50%;background:#00000073;color:#fff;border:1px solid rgba(255,255,255,.25);cursor:pointer;font-size:1.15rem}.story-media{flex:1;position:relative;display:flex;align-items:center;justify-content:center;background:#000}.story-media img,.story-media video{width:100%;height:100%;object-fit:cover}.story-cap{position:absolute;inset:auto 0 0;padding:48px 18px 20px;background:linear-gradient(transparent,#000000e0);color:#fff8e7;text-align:center;z-index:4;display:grid;gap:12px}.story-cap p{margin:0;font-weight:800;font-size:.98rem}.story-tap{position:absolute;top:70px;bottom:110px;width:40%;z-index:3;background:transparent;border:0;cursor:pointer}.story-tap-prev{left:0}.story-tap-next{right:0}.car{position:relative;max-width:960px;margin:0 auto}.car-stage{position:relative}.car-view{overflow:hidden;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface2);touch-action:pan-y}.car-track{display:flex;transition:transform .48s cubic-bezier(.22,1,.36,1)}.car-slide{flex:0 0 100%;margin:0;position:relative;cursor:zoom-in}.car-slide img{width:100%;height:clamp(280px,54vw,520px);object-fit:cover;display:block}.car-slide figcaption{position:absolute;inset:auto 0 0;padding:34px 18px 16px;background:linear-gradient(transparent,#1d1108e6);color:#fff8e7;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.95rem}.car-zoom-badge{font-size:.76rem;padding:4px 10px;border-radius:999px;background:#fff8e733;backdrop-filter:blur(6px);white-space:nowrap}.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:#fff8e7eb;color:#3e2410;border:1px solid rgba(92,51,23,.2);box-shadow:0 8px 20px #0003;cursor:pointer;display:grid;place-items:center;z-index:4;transition:transform .2s,background .2s}.car-btn:hover{background:#fff;transform:translateY(-50%) scale(1.06)}.car-btn svg{width:22px;height:22px}.car-prev{left:14px}.car-next{right:14px}.car-dots{display:flex;justify-content:center;gap:4px;margin-top:12px;flex-wrap:wrap}.car-dot{position:relative;width:32px;height:32px;min-height:32px;border-radius:50%;border:0;background:transparent;cursor:pointer;padding:0;display:grid;place-items:center}.car-dot:after{content:"";width:12px;height:12px;border-radius:50%;background:var(--line);transition:transform .2s,background .2s}.car-dot.on:after{background:var(--cta);transform:scale(1.25)}.folio-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:960px;margin:22px auto 0}.folio-thumb{padding:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;aspect-ratio:1/1;background:var(--surface);cursor:zoom-in;position:relative;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}.folio-thumb:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.folio-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.folio-thumb:hover img{transform:scale(1.06)}.lightbox{position:fixed;inset:0;z-index:170;background:#0c0603f0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lb-top{position:fixed;top:14px;left:18px;right:18px;display:flex;align-items:center;justify-content:space-between;color:#fff8e7;font-weight:900;z-index:3}.lb-counter{padding:6px 14px;border-radius:999px;background:#ffffff24;font-size:.9rem}.lb-close{width:46px;height:46px;border-radius:50%;background:#ffffff29;color:#fff;border:1px solid rgba(255,255,255,.25);cursor:pointer;font-size:1.35rem}.lb-stage{position:relative;width:min(1040px,94vw);display:flex;align-items:center;justify-content:center;touch-action:pan-y}.lb-stage img{max-height:74vh;max-width:100%;border-radius:18px;box-shadow:0 24px 64px #000000a6;object-fit:contain}.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:#fff8e733;color:#fff;border:1px solid rgba(255,255,255,.28);font-size:1.7rem;cursor:pointer;backdrop-filter:blur(6px)}.lb-nav:hover{background:#fff8e75c}.lb-prev{left:8px}.lb-next{right:8px}.lb-cap{margin-top:14px;color:#fff3dc;font-weight:800;text-align:center;max-width:720px;font-size:1rem}.order-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}.panel{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow-sm)}.panel h3{font-family:Fraunces,Georgia,serif;font-size:1.35rem;color:var(--brown);margin:0 0 14px}.mini-catalog{display:grid;gap:12px}.cat-item{display:grid;grid-template-columns:72px 1fr;gap:10px 14px;align-items:center;padding:14px;border-radius:18px;background:var(--surface2);border:1px solid var(--line);transition:border-color .2s}.cat-item .add-btn{grid-column:1 / -1;width:100%}.cat-item:hover{border-color:var(--gold)}.cat-item img{width:72px;height:72px;border-radius:14px;object-fit:cover}.cat-item b{display:block;color:var(--brown);font-size:.96rem;line-height:1.25}.cat-item small{display:block;color:var(--muted);font-size:.82rem;line-height:1.35;margin-top:2px}.cat-price{font-weight:900;color:var(--brown2);font-size:.92rem;margin-top:3px;display:block}[data-theme=dark] .cat-price{color:var(--gold2)}.cart-list{display:grid;gap:10px;margin-bottom:14px}.cart-empty{padding:18px;text-align:center;border:1.5px dashed var(--line);border-radius:16px;color:var(--muted);font-weight:700;font-size:.92rem}.cart-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:14px;background:var(--surface2);border:1px solid var(--line)}.cart-row-info{min-width:0;flex:1}.cart-row-info b{display:block;font-size:.9rem;color:var(--brown)}.cart-row-info small{display:block;color:var(--muted);font-size:.78rem}.qty-ctrl{display:inline-flex;align-items:center;gap:4px}.qty-btn{width:34px;height:34px;min-height:34px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--brown);font-weight:900;cursor:pointer}.qty-btn:hover{background:var(--gold);color:#2a1503}.qty-val{min-width:22px;text-align:center;font-weight:900;font-size:.9rem}.del-btn{min-height:34px;width:34px;border-radius:50%;border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:1rem}.del-btn:hover{color:#c92a2a;background:#c92a2a1a}.field{display:grid;gap:5px;margin-bottom:12px}.field label{font-size:.82rem;font-weight:900;color:var(--brown)}.field input,.field select,.field textarea{width:100%;padding:11px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:.95rem;min-height:46px}.field textarea{min-height:84px;resize:vertical}.field input[aria-invalid=true],.field select[aria-invalid=true]{border-color:#c92a2a}.field-err{color:#b42318;font-size:.8rem;font-weight:800;min-height:0}[data-theme=dark] .field-err{color:#ff9b9b}.cep-row{display:flex;gap:8px}.cep-row input{flex:1}.cep-result{font-size:.84rem;font-weight:800;padding:8px 12px;border-radius:12px;margin-top:6px;display:none}.cep-result.show{display:block}.cep-result.ok{background:#1fa85521;color:#116332;border:1px solid rgba(31,168,85,.35)}[data-theme=dark] .cep-result.ok{color:#6be69d}.cep-result.err{background:#c92a2a1f;color:#9f1d1d;border:1px solid rgba(201,42,42,.3)}[data-theme=dark] .cep-result.err{color:#ff9b9b}.check-line{display:flex;align-items:center;gap:8px;font-size:.86rem;font-weight:800;color:var(--brown2);margin:6px 0 12px;cursor:pointer}.check-line input{width:20px;height:20px;accent-color:var(--cta)}.cal-box{margin:14px 0;padding:14px;border-radius:18px;background:var(--surface2);border:1px solid var(--line)}.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.cal-head strong{color:var(--brown);font-size:.98rem;text-transform:capitalize}.cal-nav-btn{width:38px;height:38px;min-height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--brown);cursor:pointer;font-weight:900;font-size:1.1rem}.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.cal-wd{font-size:.72rem;font-weight:900;color:var(--muted);padding:4px 0}.cal-day{min-height:38px;border-radius:10px;border:1px solid transparent;font-size:.84rem;font-weight:800;cursor:pointer;background:var(--surface);color:var(--brown);transition:all .15s;padding:0}.cal-day.avail:hover{border-color:var(--gold);background:var(--pinksoft)}.cal-day.few{background:#fff3cd;color:#6e4500;border-color:#f0c95a}[data-theme=dark] .cal-day.few{background:#4a350a;color:#ffd97a;border-color:#9c721a}.cal-day.full{background:#c92a2a1f;color:#9f1d1d;text-decoration:line-through;cursor:not-allowed;opacity:.75}[data-theme=dark] .cal-day.full{color:#ff9b9b}.cal-day.closed,.cal-day.past{background:transparent;color:var(--muted);opacity:.42;cursor:not-allowed}.cal-day.selected{background:var(--cta)!important;color:#fff!important;border-color:var(--cta)!important;box-shadow:0 4px 10px #e85d044d}.cal-legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;font-size:.74rem;font-weight:800;color:var(--muted)}.cal-legend span{display:inline-flex;align-items:center;gap:5px}.cal-legend i{width:10px;height:10px;border-radius:3px;display:inline-block}.lg-av{background:var(--surface);border:1px solid var(--gold)}.lg-few{background:#f0c95a}.lg-full{background:#d94848}.lg-cl{background:var(--muted);opacity:.45}.totals-box{border-top:1px dashed var(--line);padding-top:12px;margin:12px 0;display:grid;gap:6px}.tot-line{display:flex;justify-content:space-between;font-size:.92rem;color:var(--muted);font-weight:800}.tot-line.grand{font-size:1.18rem;color:var(--brown);font-weight:900;padding-top:6px;border-top:1px solid var(--line)}[data-theme=dark] .tot-line.grand{color:var(--gold2)}.curr-note{font-size:.76rem;color:var(--muted);margin:2px 0 0;font-style:italic}.order-btns{display:grid;gap:8px;margin-top:12px}.order-sub-btns{display:flex;gap:8px}.order-sub-btns .btn{flex:1}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.step{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow-sm);transition:transform .25s}.step:hover{transform:translateY(-4px)}.step .n{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#2a1503;font-family:Fraunces,serif;font-weight:700;font-size:1.3rem;display:grid;place-items:center;margin-bottom:14px}.step h3{font-family:Fraunces,serif;color:var(--brown);margin:0 0 6px;font-size:1.25rem}.step p{color:var(--muted);margin:0;font-size:.95rem}.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.review{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:12px}.stars{color:#d48800;font-size:1.15rem;letter-spacing:.12em}[data-theme=dark] .stars{color:#ffca4b}.review blockquote{margin:0;font-style:italic;color:var(--ink);flex:1}.who b{display:block;color:var(--brown)}.who span{font-size:.82rem;color:var(--muted)}.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:38px;align-items:center}.about-photo{position:relative;border-radius:26px;overflow:visible}.about-photo video{width:100%;max-height:520px;object-fit:cover;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow);background:#1b0f08}.about .kicker,.about h2{text-align:left}.strong-brown{color:var(--brown)}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.chip{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--surface);border:1.5px solid var(--line);text-decoration:none;font-weight:800;font-size:.88rem;color:var(--brown);box-shadow:var(--shadow-sm);transition:transform .2s,border-color .2s}.chip:hover{transform:translateY(-2px);border-color:var(--gold)}.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.gal a{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);aspect-ratio:4/5;display:block;text-decoration:none}.gal img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.gal a:hover img{transform:scale(1.06)}.gal span{position:absolute;inset:auto 0 0;padding:24px 14px 14px;background:linear-gradient(transparent,#1d1108e0);color:#fff8e7;font-weight:800;font-size:.88rem}.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}.faq details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 20px;box-shadow:var(--shadow-sm)}.faq summary{font-weight:900;color:var(--brown);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:1.02rem;min-height:36px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:1.4rem;color:var(--gold);line-height:1}.faq details[open] summary:after{content:"\2212"}.faq p{margin:10px 0 0;color:var(--muted)}.faq a{color:var(--cta);font-weight:800}.budget-card{max-width:780px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-status{font-weight:800;font-size:.9rem;margin-top:10px;text-align:center;color:#116332}[data-theme=dark] .form-status{color:#6be69d}.final{background:linear-gradient(135deg,var(--surface),var(--pinksoft));border:1px solid var(--line);border-radius:30px;padding:48px 28px;text-align:center;box-shadow:var(--shadow)}.script-final{font-family:Great Vibes,cursive;font-size:2.3rem;color:var(--gold);margin:0 0 4px}.final p:not(.script-final){max-width:600px;margin:10px auto 22px;color:var(--muted)}.row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}footer{position:relative;overflow:hidden;padding:44px 0 110px;border-top:1px solid var(--line);background:var(--bg2);color:var(--muted);font-size:.92rem}.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;text-align:center;position:relative;z-index:2}footer a{color:var(--brown);font-weight:800;text-underline-offset:3px}.credits{text-align:center;margin:24px 0 10px;font-size:.82rem;position:relative;z-index:2}.credits .sep{margin:0 6px;opacity:.6}.greeting{text-align:center;font-weight:900;color:var(--brown);margin:8px 0 4px;position:relative;z-index:2}.verse{text-align:center;font-style:italic;color:var(--brown2);margin:0;position:relative;z-index:2}[data-theme=dark] .verse{color:var(--gold)}#fw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}.sticky{position:fixed;left:50%;bottom:12px;transform:translate(-50%);z-index:70;display:flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:var(--shadow);max-width:96vw}.sticky-music{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface2);color:var(--brown);display:grid;place-items:center;cursor:pointer;flex-shrink:0}.sticky-music svg{width:20px;height:20px}.sticky-music .ic-pause{display:none}.sticky-music.playing{background:var(--brown);color:#ffe9c4}[data-theme=dark] .sticky-music.playing{background:var(--gold);color:#2a1503}.sticky-music.playing .ic-note{display:none}.sticky-music.playing .ic-pause{display:block}.sticky .btn{padding:10px 14px;font-size:.86rem}.sticky-emoji{margin-right:4px}.chat-fab{position:fixed;right:18px;bottom:78px;z-index:75;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:var(--brown);color:#fff8e7;border:2px solid var(--gold2);box-shadow:var(--shadow);font-weight:900;font-size:.88rem;cursor:pointer;transition:transform .2s}.chat-fab:hover{transform:translateY(-2px)}[data-theme=dark] .chat-fab{background:var(--gold);color:#2a1503;border-color:#fff3dc}.chat-panel{position:fixed;right:18px;bottom:136px;z-index:120;width:min(360px,92vw);max-height:min(540px,72vh);background:var(--surface);border:1.5px solid var(--line);border-radius:24px;box-shadow:var(--shadow);display:none;flex-direction:column;overflow:hidden}.chat-panel.open{display:flex}.chat-head{background:var(--brown);color:#fff8e7;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}[data-theme=dark] .chat-head{background:#3a2210;border-bottom:1px solid var(--line)}.chat-head b{display:block;font-size:.95rem}.chat-head small{opacity:.85;font-size:.76rem}.chat-close{width:36px;height:36px;min-height:36px;border-radius:50%;border:0;background:#ffffff29;color:#fff;cursor:pointer}.chat-body{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}.bubble{max-width:86%;padding:10px 14px;border-radius:16px;font-size:.88rem;line-height:1.4;font-weight:700}.bubble.bot{background:var(--surface);border:1px solid var(--line);color:var(--ink);align-self:flex-start;border-bottom-left-radius:4px}.bubble.user{background:var(--cta);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}.chat-quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.chat-chip{min-height:36px;padding:6px 12px;border-radius:999px;border:1.5px solid var(--gold);background:var(--surface);color:var(--brown);font-size:.8rem;font-weight:800;cursor:pointer}.chat-chip:hover,.chat-chip.picked{background:var(--gold);color:#2a1503}.chat-foot{padding:10px;border-top:1px solid var(--line);background:var(--surface);display:flex;gap:8px;align-items:center}.chat-foot input{flex:1;min-height:40px;padding:8px 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:.88rem}.toast{position:fixed;left:50%;top:84px;transform:translate(-50%) translateY(-12px);z-index:180;background:var(--brown);color:#fff8e7;padding:12px 20px;border-radius:999px;font-weight:900;font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;text-align:center;max-width:90vw}.toast.show{opacity:1;transform:translate(-50%) translateY(0)}.pwa-banner{position:fixed;left:16px;bottom:78px;z-index:110;background:var(--surface);border:1.5px solid var(--gold);border-radius:18px;padding:12px 14px;box-shadow:var(--shadow);display:none;align-items:center;gap:10px;font-size:.84rem;font-weight:800;color:var(--brown)}.pwa-banner.show{display:flex}.reveal{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}body.anim-ready .reveal:not(.in){opacity:0;transform:translateY(28px)}body.anim-ready .reveal.in{opacity:1;transform:none}@media(max-width:980px){.configurator-card,.order-layout,.gift,.about,.steps,.reviews,.fgrid{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.folio-thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:680px){.cards-2,.form-grid{grid-template-columns:1fr}.folio-thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:1fr}.cat-item{grid-template-columns:60px 1fr}.cat-item .add-btn{grid-column:1 / -1;width:100%}.sticky{left:8px;right:8px;transform:none;width:auto;max-width:none;justify-content:space-between;gap:5px;padding:5px 8px}.sticky .btn{padding:8px 10px;font-size:.78rem;white-space:nowrap;min-height:40px}.sticky-music{width:40px;height:40px;min-height:40px}.sticky-emoji{margin-right:2px}.chat-fab{bottom:70px;right:10px;padding:10px 14px;font-size:.82rem}.brand-seal{width:76px;height:76px;bottom:10px;left:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.bulb i,.brand-seal svg{animation:none!important}#snowCanvas,#fw{display:none!important}body.anim-ready .reveal:not(.in){opacity:1!important;transform:none!important}.card,.step,.folio-thumb,.opt-chip,.btn{transition:none!important}}:root{--ease-bakery-out:cubic-bezier(.18,.92,.24,1);--ease-bakery-inout:cubic-bezier(.65,0,.2,1);--ease-bakery-pop:cubic-bezier(.2,1.28,.36,1)}.hero h1{font-family:Fraunces,FrauncesFallback,Georgia,serif;font-size:clamp(2.25rem,5.9vw,4.55rem)!important;line-height:.93!important;letter-spacing:-.038em!important;font-weight:700}section h2{font-family:Fraunces,FrauncesFallback,Georgia,serif;font-size:clamp(2rem,4.8vw,3.7rem)!important;line-height:.96!important;letter-spacing:-.032em!important}.kicker{font-size:.72rem;letter-spacing:.18em}.cursor-follower{display:none}@media(hover:hover)and (pointer:fine){body.has-follower .cursor-follower{position:fixed;top:0;left:0;z-index:9998;pointer-events:none;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;border:1.5px solid var(--gold);background:#e8b85a24;color:#fff8e7;font-size:.72rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;transform:translate(-50%,-50%) scale(1);transition:width .28s var(--ease-bakery-out),height .28s var(--ease-bakery-out),background .24s var(--ease-bakery-out),border-color .24s var(--ease-bakery-out),opacity .2s;opacity:.9;white-space:nowrap;backdrop-filter:blur(4px)}body.has-follower.cf-active .cursor-follower{width:84px;height:84px;border-color:var(--cta);background:#5c3317e6;box-shadow:0 12px 28px #00000047;opacity:1}[data-theme=dark] body.has-follower.cf-active .cursor-follower{background:#e8b85af2;color:#2a1503;border-color:#fff3dc}.cursor-follower span{opacity:0;transform:scale(.75);transition:opacity .2s var(--ease-bakery-out),transform .24s var(--ease-bakery-out)}body.has-follower.cf-active .cursor-follower span{opacity:1;transform:scale(1)}}.custom-cursor-dot,.custom-cursor-ring{display:none!important}.kpi-strip{padding:26px 0;background:var(--surface);border-block:1px solid var(--line);position:relative;z-index:2}.kpi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;text-align:center}.kpi-item{padding:10px 14px;display:flex;flex-direction:column;align-items:center;gap:4px}.kpi-num{font-family:Fraunces,Georgia,serif;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1;letter-spacing:-.03em;color:var(--brown);font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:8px}[data-theme=dark] .kpi-num{color:var(--gold2)}.kpi-live-dot{width:9px;height:9px;border-radius:50%;background:#1fa855;box-shadow:0 0 #1fa855a6;animation:livePulse 2s infinite;flex-shrink:0}@keyframes livePulse{0%{box-shadow:0 0 #1fa855a6}70%{box-shadow:0 0 0 10px #1fa85500}to{box-shadow:0 0 #1fa85500}}.kpi-num.tick{animation:kpiPop .45s var(--ease-bakery-pop)}@keyframes kpiPop{0%{transform:translateY(0)}40%{transform:translateY(-4px);color:var(--cta)}to{transform:translateY(0)}}.kpi-label{font-size:.82rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.marquee-band{overflow:hidden;border-bottom:1px solid var(--line);background:var(--brown);color:#fff3dc;padding:14px 0;position:relative;z-index:2;user-select:none}[data-theme=dark] .marquee-band{background:#120a04;color:var(--gold2)}.marquee-inner{display:flex;width:max-content;will-change:transform}.marquee-track{display:flex;align-items:center;white-space:nowrap;font-family:Fraunces,Georgia,serif;font-size:clamp(1.1rem,2vw,1.5rem);font-weight:600;letter-spacing:.04em;animation:marqueeRun 26s linear infinite}.marquee-track span{padding-right:28px}@keyframes marqueeRun{0%{transform:translate(0)}to{transform:translate(-50%)}}.storytelling-sec{position:relative;padding:64px 0;background:linear-gradient(180deg,var(--bg),var(--bg2));border-bottom:1px solid var(--line)}.st-pin-grid{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:24px;align-items:center;margin-top:34px}.st-col{display:grid;gap:28px}.st-card{padding:20px 22px;border-radius:22px;background:var(--surface);border:1.5px solid var(--line);box-shadow:var(--shadow-sm);opacity:.48;transform:translateY(8px);transition:opacity .45s var(--ease-bakery-out),transform .45s var(--ease-bakery-out),border-color .35s,box-shadow .35s}.st-card.active{opacity:1;transform:translateY(0);border-color:var(--gold);box-shadow:var(--shadow)}.st-card h3{font-family:Fraunces,Georgia,serif;font-size:1.3rem;color:var(--brown);margin:0 0 6px}.st-card p{margin:0;color:var(--muted);font-size:.92rem}.st-cake-stage{position:relative;height:360px;display:flex;align-items:center;justify-content:center;perspective:1100px}.st-cake-stack{position:relative;width:240px;height:280px;transform-style:preserve-3d;transform:rotateX(16deg) rotateY(-12deg);transition:transform .5s var(--ease-bakery-out)}.st-layer{position:absolute;left:50%;transform:translate(-50%);border-radius:999px/34px;box-shadow:0 16px 34px #2a150342;transition:transform .6s var(--ease-bakery-out),opacity .5s var(--ease-bakery-out);display:grid;place-items:center}.st-plate{bottom:6px;width:248px;height:42px;background:linear-gradient(180deg,#f6e2b3,#c4913c);border:2px solid #e8b85a;z-index:1}.st-base{bottom:28px;width:206px;height:82px;border-radius:28px/22px;background:linear-gradient(180deg,#6b3b1a,#45230d);border-top:10px solid #8a5026;z-index:2;opacity:0;transform:translate(-50%,-95px)}.st-filling{bottom:96px;width:196px;height:36px;border-radius:999px/18px;background:linear-gradient(180deg,#f7b6c4,#dd6d8c);border-top:6px solid #ffd5df;z-index:3;opacity:0;transform:translate(-50%,-125px)}.st-frosting{bottom:118px;width:184px;height:78px;border-radius:26px/20px;background:linear-gradient(180deg,#fff6e6,#e9cfab);border-top:14px solid #3a1a0a;z-index:4;opacity:0;transform:translate(-50%,-155px)}.st-topper{bottom:186px;width:140px;height:66px;background:transparent;box-shadow:none;z-index:5;font-size:2.4rem;letter-spacing:-6px;opacity:0;transform:translate(-50%,-170px) scale(.8)}.st-layer.assembled{opacity:1;transform:translate(-50%) scale(1)}.idx-wrap{margin-top:48px;position:relative}.idx-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:14px}.idx-head h3{font-family:Fraunces,Georgia,serif;font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--brown);margin:0;letter-spacing:-.025em}.idx-head p{margin:0;color:var(--muted);font-size:.9rem;font-weight:700}.idx-list{border-top:1.5px solid var(--line)}.idx-row{display:grid;grid-template-columns:56px 1fr auto auto;gap:16px;align-items:center;padding:20px 10px;border-bottom:1.5px solid var(--line);text-decoration:none;color:inherit;position:relative;transition:padding-left .32s var(--ease-bakery-out),background .25s var(--ease-bakery-out)}.idx-row:hover{padding-left:22px;background:color-mix(in srgb,var(--pinksoft) 36%,transparent)}.idx-num{font-family:Fraunces,Georgia,serif;font-size:1.15rem;color:var(--gold);font-weight:700}.idx-name{font-family:Fraunces,Georgia,serif;font-size:clamp(1.3rem,2.6vw,2.05rem);color:var(--brown);letter-spacing:-.025em;line-height:1.05}.idx-price{font-weight:900;color:var(--brown2);font-size:.95rem;white-space:nowrap}[data-theme=dark] .idx-price{color:var(--gold2)}.idx-arrow{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:900;transition:transform .3s var(--ease-bakery-out),background .25s,color .25s}.idx-row:hover .idx-arrow{background:var(--cta);color:#fff;border-color:var(--cta);transform:rotate(-45deg)}.idx-float-preview{position:fixed;top:0;left:0;width:230px;height:175px;border-radius:18px;overflow:hidden;pointer-events:none;z-index:85;opacity:0;transform:translate(-50%,-50%) scale(.84);box-shadow:0 22px 54px #1d110861;border:2px solid var(--gold2);transition:opacity .28s var(--ease-bakery-out),transform .28s var(--ease-bakery-out)}.idx-float-preview.show{opacity:1;transform:translate(-50%,-50%) scale(1)}.idx-float-preview img{width:100%;height:100%;object-fit:cover;display:block}@media(hover:none),(pointer:coarse){.idx-float-preview{display:none!important}}.video-texture-band{position:relative;min-height:360px;display:flex;align-items:center;overflow:hidden;background:#1a0e06;color:#fff8e7;border-block:1px solid var(--line)}.video-texture-band video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52;pointer-events:none}.video-texture-overlay{position:absolute;inset:0;background:radial-gradient(circle at 30% 50%,#1d11088c,#1d1108d6);pointer-events:none}.video-texture-content{position:relative;z-index:2;max-width:740px;padding:64px 0}.video-texture-content .kicker{text-align:left;color:var(--gold2)}.video-texture-content h2{text-align:left;color:#fff8e7;margin-bottom:14px}.video-texture-content p{color:#fff3dce6;font-size:1.06rem;max-width:56ch;margin:0 0 24px}.hand-note{position:absolute;top:14px;left:16px;z-index:4;display:inline-flex;align-items:center;gap:4px;font-family:Great Vibes,cursive;font-size:clamp(1.4rem,2.4vw,2rem);color:#fff8e7;text-shadow:0 3px 12px rgba(29,17,8,.88),0 1px 3px rgba(0,0,0,.7);transform:rotate(-6deg);pointer-events:none;line-height:1}.hand-note svg{width:34px;height:24px;color:var(--gold2);filter:drop-shadow(0 2px 4px rgba(0,0,0,.55));transform:rotate(14deg) translateY(8px)}.folio-thumb .hand-note-mini{position:absolute;top:6px;left:8px;z-index:3;font-family:Great Vibes,cursive;font-size:1.05rem;color:#fff8e7;text-shadow:0 2px 8px rgba(0,0,0,.85);transform:rotate(-6deg);pointer-events:none;line-height:1}.folio-thumb .shader-cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .25s ease}.folio-thumb.shader-on .shader-cv{opacity:1}@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.34s;animation-timing-function:cubic-bezier(.18,.92,.24,1)}@media(max-width:980px){.st-pin-grid{grid-template-columns:1fr}.st-cake-stage{height:290px;order:-1}.kpi-grid{grid-template-columns:1fr;gap:8px}.idx-row{grid-template-columns:36px 1fr auto;gap:10px}.idx-arrow{display:none}}@media(prefers-reduced-motion:reduce){.marquee-track,.kpi-live-dot,.kpi-num.tick{animation:none!important}.cursor-follower,.shader-cv{display:none!important}.st-card,.st-layer{opacity:1!important;transform:translate(-50%)!important;transition:none!important}.st-card{transform:none!important}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+</style>
+
+<!-- Structured Data JSON-LD -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Bakery","LocalBusiness"],"name":"Magic Bakery","alternateName":"Magic Bakery — Confeitaria Artesanal por Nicole Müller","description":"Confeitaria artesanal sob encomenda em Curitiba e RMC: bolos, tortas, doces, chocolates, Chocolate de Dubai e panetones trufados.","url":"https://magicbakery.com.br/","image":"https://magicbakery.com.br/assets/og-magic-bakery.jpg","logo":"https://magicbakery.com.br/assets/icons/icon-512.png","telephone":"+55-41-9593-0627","email":"nicolewm2001@gmail.com","priceRange":"$$","servesCuisine":["Brazilian confectionery","Artisanal cakes","Chocolates","Truffle Panettone"],"address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Curitiba"},{"@type":"AdministrativeArea","name":"Região Metropolitana de Curitiba"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"19:00"}],"sameAs":["https://www.instagram.com/magiiic_bakery","https://www.instagram.com/niiicky01"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Cardápio Magic Bakery","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Product","name":"Bolos & Tortas Artesanais"},"priceCurrency":"BRL","price":"18.00"},{"@type":"Offer","itemOffered":{"@type":"Product","name":"Doces & Chocolates (80 g)"},"priceCurrency":"BRL","price":"110.00"},{"@type":"Offer","itemOffered":{"@type":"Product","name":"Panetone Trufado com Gotas"},"priceCurrency":"BRL","price":"85.00"},{"@type":"Offer","itemOffered":{"@type":"Product","name":"Panetone Trufado com Cobertura"},"priceCurrency":"BRL","price":"85.00"}]}}</script>
+</head>
+<body>
+<a class="skip-link" href="#topo" data-i18n="skipLink">Ir para o conteúdo principal</a>
+<div class="progress" id="prog" aria-hidden="true"></div>
+<canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+<!-- Santa hat reusable symbol -->
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><symbol id="santa-hat" viewBox="0 0 64 50"><path d="M15 37C17 21 25 8.5 39 7.2 48.5 6.4 55.5 12 57.3 20.8c.8 4-.6 7.4-3.4 9.7L50 37Z" fill="#C1272D"/><circle cx="55" cy="26" r="7" fill="#FFF8EC"/><rect x="8" y="34.5" width="47" height="11.5" rx="5.75" fill="#FFF8EC" stroke="rgba(92,51,23,.14)"/></symbol></defs></svg>
+
+<header><div class="wrap hbar">
+  <a class="logo" href="#topo">
+    <img src="assets/webp/logo-magic-160.webp" width="50" height="50" alt="Logo da Magic Bakery — círculo com fouet e o nome Magic Bakery em letra manuscrita" data-i18n-alt="logoAlt"/>
+    <svg class="santa-hat hat-logo" viewBox="0 0 64 50" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg>
+    <span class="logo-text"><b class="logo-name">Magic Bakery</b><span class="logo-sub" data-i18n="logoSub">por Nicole Müller</span></span>
+  </a>
+  <nav aria-label="Navegação principal">
+    <a href="#produtos" data-i18n="nav1">Bolos &amp; Doces</a>
+    <a href="#configurador" data-i18n="navConfig">Monte seu Bolo</a>
+    <a href="#portfolio" data-i18n="nav6">Portfólio</a>
+    <a href="#pedido" data-i18n="navOrder">Pedido</a>
+    <a href="#avaliacoes" data-i18n="nav4">Avaliações</a>
+    <a href="#sobre" data-i18n="nav5">Sobre a Nicole</a>
+  </nav>
+  <div class="header-tools">
+    <div class="theme" role="group" aria-label="Alternar tema claro e escuro" data-i18n-aria="themeGroup">
+      <button id="btnLight" type="button" aria-pressed="true" title="Modo claro" aria-label="Ativar modo claro" data-i18n-title="themeLightTitle" data-i18n-aria="themeLightAria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg></button>
+      <button id="btnDark" type="button" aria-pressed="false" title="Modo escuro" aria-label="Ativar modo escuro" data-i18n-title="themeDarkTitle" data-i18n-aria="themeDarkAria"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.6 14.2A8.8 8.8 0 0 1 9.8 3.4a.6.6 0 0 0-.8-.8 10.5 10.5 0 1 0 12.4 12.4.6.6 0 0 0-.8-.8z"/></svg></button>
+    </div>
+    <div class="lang">
+      <button id="btnLang" type="button" title="Traduzir para o inglês" aria-label="PT-BR — Traduzir a página para o inglês"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg><span class="lang-code" id="langCode">PT-BR</span></button>
+    </div>
+    <div class="music" id="musicBox">
+      <button class="m-toggle" id="btnMusic" type="button" aria-pressed="false" aria-expanded="false" aria-controls="musicPanel" title="Música de fundo" aria-label="Música de fundo" data-i18n-title="musicTitle" data-i18n-aria="musicTitle">
+        <svg class="ic-note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1.2"/><rect x="14" y="4" width="4" height="16" rx="1.2"/></svg>
+      </button>
+      <div class="music-panel" id="musicPanel" role="group" aria-label="Controles da música de fundo" data-i18n-aria="musicPanel">
+        <button id="btnMute" type="button" aria-pressed="false" title="Silenciar" aria-label="Silenciar" data-i18n-title="muteTitle" data-i18n-aria="muteTitle">
+          <svg class="ic-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>
+          <svg class="ic-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><line x1="16" y1="9" x2="22" y2="15"/><line x1="22" y1="9" x2="16" y2="15"/></svg>
+        </button>
+        <button id="btnVolDown" type="button" title="Diminuir volume" aria-label="Diminuir volume" data-i18n-title="volDown" data-i18n-aria="volDown"><span class="vol-sym" aria-hidden="true">−</span></button>
+        <span class="vol-label" id="volLabel" aria-hidden="true">10%</span>
+        <button id="btnVolUp" type="button" title="Aumentar volume" aria-label="Aumentar volume" data-i18n-title="volUp" data-i18n-aria="volUp"><span class="vol-sym" aria-hidden="true">+</span></button>
+      </div>
+    </div>
+    <a class="cart-pill" href="#pedido" aria-label="0 — Abrir meu pedido">🛍️ <span class="cart-count" id="headerCartCount">0</span></a>
+    <a class="btn btn-cta btn-sm hcta" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20fazer%20uma%20encomenda%20na%20Magic%20Bakery%20%F0%9F%A7%81" target="_blank" rel="noopener noreferrer" data-i18n="headerCta" data-i18n-href="waGeneric">Encomendar</a>
+  </div>
+  <audio id="bgMusic" loop preload="none">
+    <source data-src="assets/musica-fundo.ogg" type="audio/ogg"/>
+    <source data-src="assets/musica-fundo.mp3" type="audio/mpeg"/>
+  </audio>
+</div><div class="lights" id="lights" aria-hidden="true"></div></header>
+
+<main id="topo">
+<!-- HERO -->
+<div class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="badge" data-i18n="heroBadge">✨ Sejam muito bem-vindos!</span>
+    <p class="script">Magic Bakery</p>
+    <h1 data-i18n="heroH1" data-split="true">Bolos, tortas, doces e chocolates feitos à mão: a confeitaria mágica <em>na sua mesa</em></h1>
+    <p class="lead" data-i18n="heroLead">Um espaço mágico onde bolos, tortas, doces, chocolates e muitas outras delícias ganham vida. Cada receita leva uma pitada de magia, carinho, amor e muita criatividade — feitas à mão, uma a uma, pela confeiteira Nicole Müller, em Curitiba e RMC.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-cta" href="#configurador" data-i18n="heroPrimaryCta">Montar meu bolo</a>
+      <a class="btn btn-ghost" href="#produtos" data-i18n="heroSecondaryCta">Ver os produtos ↓</a>
+    </div>
+    <div class="trust">
+      <span data-i18n="trust1">Feito artesanalmente</span>
+      <span data-i18n="trust2">Sob encomenda</span>
+      <span data-i18n="trust3">Curitiba e RMC</span>
+    </div>
+  </div>
+  <div class="hero-stage">
+    <div class="hero-photo-wrap">
+      <picture><source type="image/avif" srcset="assets/avif/bolo-chocolate-pro-480.avif 480w, assets/avif/bolo-chocolate-pro-800.avif 800w, assets/avif/bolo-chocolate-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 480px"/><source type="image/webp" srcset="assets/webp/bolo-chocolate-pro-480.webp 480w, assets/webp/bolo-chocolate-pro-800.webp 800w, assets/webp/bolo-chocolate-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 480px"/><img src="assets/webp/bolo-chocolate-pro-800.webp" srcset="assets/webp/bolo-chocolate-pro-480.webp 480w, assets/webp/bolo-chocolate-pro-800.webp 800w, assets/webp/bolo-chocolate-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 480px" alt="Bolo de chocolate artesanal da Magic Bakery" data-i18n-alt="gal8Alt" width="800" height="1069" loading="eager" decoding="sync" fetchpriority="high"/></picture>
+      <div class="brand-seal" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="sealPath" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/></defs><text><textPath href="#sealPath" data-i18n="sealText">MAGIC BAKERY • CURITIBA • FEITO À MÃO • </textPath></text></svg>
+        <div class="brand-seal-core">🍰</div>
+      </div>
+    </div>
+    <span class="hero-logo-corner" aria-hidden="true">
+      <picture><source type="image/avif" srcset="assets/avif/logo-magic.avif"/><source type="image/webp" srcset="assets/webp/logo-magic.webp"/><img src="assets/webp/logo-magic.webp" width="74" height="74" alt="" decoding="async"/></picture>
+      <svg class="santa-hat hat-hero" viewBox="0 0 64 50" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg>
+    </span>
+    <div class="hero-stage-cta">
+      <span data-i18n="cfgTitle">Monte seu Bolo Mágico</span>
+      <a class="btn btn-cta btn-sm" href="#configurador" data-i18n="cakeCustomizeCta">Personalizar bolo e ver preço ↓</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- 25. STRIPE-STYLE LIVE COUNTER & PROOF STRIP (first scroll after hero) -->
+<section class="kpi-strip" aria-label="Números da Magic Bakery">
+  <div class="wrap kpi-grid">
+    <div class="kpi-item">
+      <strong class="kpi-num"><span class="kpi-live-dot" aria-hidden="true"></span><span id="kpiLiveCount">1.258+</span></strong>
+      <span class="kpi-label" data-i18n="kpiDelivered">bolos e doces entregues</span>
+    </div>
+    <div class="kpi-item">
+      <strong class="kpi-num">100%</strong>
+      <span class="kpi-label" data-i18n="kpiHandmade">artesanal e fresco</span>
+    </div>
+    <div class="kpi-item">
+      <strong class="kpi-num">5.0 ★</strong>
+      <span class="kpi-label" data-i18n="kpiRating">avaliações de clientes</span>
+    </div>
+  </div>
+</section>
+
+<!-- 22. VELOCITY-REACTIVE MARQUEE -->
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-inner" id="marqueeInner">
+    <div class="marquee-track">
+      <span data-i18n="marqueeItems">MAGIC BAKERY • CURITIBA &amp; RMC • FEITO À MÃO • CHOCOLATE DE DUBAI • PANETONES TRUFADOS • </span>
+      <span data-i18n="marqueeItems">MAGIC BAKERY • CURITIBA &amp; RMC • FEITO À MÃO • CHOCOLATE DE DUBAI • PANETONES TRUFADOS • </span>
+      <span data-i18n="marqueeItems">MAGIC BAKERY • CURITIBA &amp; RMC • FEITO À MÃO • CHOCOLATE DE DUBAI • PANETONES TRUFADOS • </span>
+      <span data-i18n="marqueeItems">MAGIC BAKERY • CURITIBA &amp; RMC • FEITO À MÃO • CHOCOLATE DE DUBAI • PANETONES TRUFADOS • </span>
+    </div>
+  </div>
+</div>
+
+<!-- 18. APPLE-STYLE SCROLL STORYTELLING (Layer-by-layer assembly) -->
+<section id="storytelling" class="storytelling-sec">
+  <div class="wrap">
+    <p class="kicker" data-i18n="storyKicker">Engenharia do sabor</p>
+    <h2 data-i18n="storyTitle" data-split="true">Camada por camada, feito para encantar</h2>
+    <div class="st-pin-grid">
+      <div class="st-col">
+        <article class="st-card active">
+          <h3 data-i18n="stStep1T">01 · A Base</h3>
+          <p data-i18n="stStep1P">Massa fofinha batida na hora com ingredientes selecionados — leve, úmida e aromática.</p>
+        </article>
+        <article class="st-card">
+          <h3 data-i18n="stStep2T">02 · O Recheio</h3>
+          <p data-i18n="stStep2P">Recheio generoso de brigadeiro, pistache crocante, doce de leite ou frutas vermelhas.</p>
+        </article>
+      </div>
+      <div class="st-cake-stage" aria-hidden="true">
+        <div class="st-cake-stack" id="stCakeStack">
+          <div class="st-layer st-plate"></div>
+          <div class="st-layer st-base assembled" id="stBase"></div>
+          <div class="st-layer st-filling" id="stFilling"></div>
+          <div class="st-layer st-frosting" id="stFrosting"></div>
+          <div class="st-layer st-topper" id="stTopper">🍓✨🍒</div>
+        </div>
+      </div>
+      <div class="st-col">
+        <article class="st-card">
+          <h3 data-i18n="stStep3T">03 · A Cobertura</h3>
+          <p data-i18n="stStep3P">Ganache brilhante e buttercream espatulado à mão com acabamento de confeitaria fina.</p>
+        </article>
+        <article class="st-card">
+          <h3 data-i18n="stStep4T">04 · O Topo</h3>
+          <p data-i18n="stStep4P">Morangos frescos, cerejas e pérolas douradas — a assinatura mágica que rouba a cena.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3D CAKE CONFIGURATOR WITH LIVE PRICE -->
+<section id="configurador" class="sec-alt"><div class="wrap">
+  <p class="kicker reveal" data-i18n="cfgKicker">Configurador 3D ao vivo</p>
+  <h2 class="reveal" data-i18n="cfgTitle" data-split="true">Monte seu Bolo Mágico</h2>
+  <p class="sub reveal" data-i18n="cfgSub">Gire em 3D, escolha cada detalhe e veja o valor estimado na hora. Depois, é só enviar direto para o pedido no WhatsApp.</p>
+  <div class="configurator-card reveal">
+    <div class="cfg-preview">
+      <div id="cfgCanvasMount">
+        <canvas id="cfgCanvas" aria-label="Bolo 3D interativo da Magic Bakery — arraste para girar"></canvas>
+      </div>
+      <div class="cfg-zoom-bar">
+        <button type="button" class="mini-btn" id="cfgZoomOut" aria-label="Zoom out">−</button>
+        <button type="button" class="mini-btn" id="cfgZoomIn" aria-label="Zoom in">+</button>
+        <button type="button" class="mini-btn" id="cfgResetView" data-i18n="cakeReset">Centralizar</button>
+      </div>
+      <p class="stage-hint" data-i18n="stageHint">Arraste para girar · Role ou use +/− para zoom</p>
+    </div>
+    <div class="cfg-options">
+      <div class="cfg-group"><span class="cfg-label" data-i18n="cfgCoating">Cobertura</span><div class="chip-grid" id="cfgCoatingChips"></div></div>
+      <div class="cfg-group"><span class="cfg-label" data-i18n="cfgTiers">Andares</span><div class="chip-grid" id="cfgTierChips"></div></div>
+      <div class="cfg-group"><span class="cfg-label" data-i18n="cfgSize">Tamanho</span><div class="chip-grid" id="cfgSizeChips"></div></div>
+      <div class="cfg-group"><span class="cfg-label" data-i18n="cfgBatter">Massa</span><div class="chip-grid" id="cfgBatterChips"></div></div>
+      <div class="cfg-group"><span class="cfg-label" data-i18n="cfgFilling">Recheio</span><div class="chip-grid" id="cfgFillingChips"></div></div>
+      <div class="cfg-group"><span class="cfg-label" data-i18n="cfgTopper">Topo</span><div class="chip-grid" id="cfgTopperChips"></div></div>
+      <div class="cfg-summary">
+        <div class="cfg-price-row">
+          <span data-i18n="cfgTotalLabel">Valor estimado</span>
+          <strong class="cfg-price-val" id="cfgLivePrice">R$ 285,00</strong>
+        </div>
+        <div class="cfg-actions">
+          <button type="button" class="btn btn-cta" id="cfgOrderBtn" data-i18n="cfgOrderBtn">Encomendar este bolo</button>
+          <button type="button" class="btn btn-ghost" id="cfgAddCartBtn" data-i18n="cfgAddCartBtn">Adicionar ao carrinho</button>
+        </div>
+        <p class="cfg-fine" data-i18n="cfgNote">Estimativa base — decoração artística complexa é confirmada pela Nicky no WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- PRODUCTS (original approved copy & prices preserved verbatim) -->
+<section id="produtos"><div class="wrap">
+  <p class="kicker reveal" data-i18n="prodKicker">Confeitaria artesanal · Nossos queridinhos</p>
+  <h2 class="reveal" data-i18n="prodH2" data-split="true">Direto da cozinha mágica da Nicky</h2>
+  <p class="sub reveal" data-i18n="prodSub">Bolos, tortas, doces e chocolates feitos à mão, com uma pitada de magia, carinho e criatividade. Produção limitada por fornada — conte a sua ideia e garanta a sua encomenda.</p>
+  <p class="deadline reveal" data-i18n="deadline">⏰ Encomendas de fim de ano até 30/12 — garanta a sua</p>
+  <div class="cards cards-2">
+    <article class="card reveal">
+      <picture><source type="image/avif" srcset="assets/avif/brownie-pro-480.avif 480w, assets/avif/brownie-pro-800.avif 800w, assets/avif/brownie-pro-1100.avif 1100w" sizes="(max-width:680px) 92vw, 580px"/><source type="image/webp" srcset="assets/webp/brownie-pro-480.webp 480w, assets/webp/brownie-pro-800.webp 800w, assets/webp/brownie-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px"/><img src="assets/webp/brownie-pro-800.webp" srcset="assets/webp/brownie-pro-480.webp 480w, assets/webp/brownie-pro-800.webp 800w, assets/webp/brownie-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px" alt="Fatias de brownie artesanal de chocolate em prato azul, em foto profissional da Magic Bakery" data-i18n-alt="card3Alt" class="ph blur-up" width="800" height="600" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAwBgCdASoYABIAPu1gqU4ppSOiMBgMATAdiWwAnTKDIhZVxf8Aw7lL9G5KHOJMKDuuoy/Gs4RVWLQAAM4nZYOkOCP97uOFAj8zDshjB7lcna3ixjvq8kw+bIFFQwRQrAyv7h5dvYHZ5Igv42DAqUDt6NvfHVv07Z2M/VA5e9vixck0VuRYu9iD4/kJXg0DgA8GYrmBCdt3hH+TDibrNg5AzIvf2bhnRGDjOi6OLAAAAA==') center/cover no-repeat"/></picture>
+      <div class="pad"><span class="tag" data-i18n="card3Tag">Sob encomenda</span>
+        <h3 data-i18n="card3H3">Bolos &amp; Tortas Artesanais</h3>
+        <p data-i18n="card3P">Aniversário, festa ou só vontade de um doce inesquecível? Você conta a ideia — a Nicky transforma em bolo ou torta artesanal, com magia e criatividade.</p>
+        <p class="price-note" data-i18n="card3Price">A partir de R$ 18</p>
+        <div class="card-btn-row">
+          <button type="button" class="btn btn-cta btn-sm" data-quick-add="bolo-torta">+ <span data-i18n="addToOrder">Adicionar ao pedido</span></button>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20encomendar%20um%20bolo%2Ftorta%20artesanal.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener noreferrer" data-i18n="card3BtnWa" data-i18n-href="waCard3">Encomendar pelo WhatsApp</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer" data-i18n="card3BtnIg">Encomendar pelo Instagram</a>
+        </div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <picture><source type="image/avif" srcset="assets/avif/chocolate-dubai-pro-480.avif 480w, assets/avif/chocolate-dubai-pro-800.avif 800w, assets/avif/chocolate-dubai-pro-1100.avif 1100w" sizes="(max-width:680px) 92vw, 580px"/><source type="image/webp" srcset="assets/webp/chocolate-dubai-pro-480.webp 480w, assets/webp/chocolate-dubai-pro-800.webp 800w, assets/webp/chocolate-dubai-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px"/><img src="assets/webp/chocolate-dubai-pro-800.webp" srcset="assets/webp/chocolate-dubai-pro-480.webp 480w, assets/webp/chocolate-dubai-pro-800.webp 800w, assets/webp/chocolate-dubai-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px" alt="Barra de Chocolate de Dubai artesanal com pó dourado sobre prato branco, em foto profissional da Magic Bakery" data-i18n-alt="card4Alt" class="ph blur-up" width="800" height="1070" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBgCdASoYACAAPuVep02pJSOiN/VYASAciWYAnTKEgNhUw+dPKvfNuk2YfMKZdH6v4i45XGSs6T/UAP7xDKLeMMZxIDyXQfz2asFZ+87/n8iCr0Jn96LpS/rr5sf5wKULbh/eI52WfL0S++DKKSxq7RtEBgf1XtFdtVxxZTf/pDZOzu5Dv2Akyk90pMtq6fGmNuYpzUEa5fqdZzWVzlKu+4HTyibwAAA=') center/cover no-repeat"/></picture>
+      <div class="pad"><span class="tag" data-i18n="card4Tag">Para festas e encomendas</span>
+        <h3 data-i18n="card4H3">Doces &amp; Chocolates</h3>
+        <p data-i18n="card4P">Docinhos de festa e chocolates para adoçar a mesa, presentear e celebrar. Monte a sua encomenda com a Nicky, do tamanho da sua vontade.</p>
+        <p class="price-note" data-i18n="card4Price">A partir de R$ 110 · 80 g</p>
+        <div class="card-btn-row">
+          <button type="button" class="btn btn-cta btn-sm" data-quick-add="doces-chocolates">+ <span data-i18n="addToOrder">Adicionar ao pedido</span></button>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20encomendar%20doces%20e%20chocolates%20artesanais.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener noreferrer" data-i18n="card4BtnWa" data-i18n-href="waCard4">Encomendar pelo WhatsApp</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer" data-i18n="card4BtnIg">Encomendar pelo Instagram</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="season-head reveal">
+    <h3 data-i18n="seasonH3">🎄 Destaque da estação — Panetones Trufados</h3>
+    <p data-i18n="seasonSub">Os queridinhos de fim de ano, em produção limitada por fornada.</p>
+  </div>
+  <div class="cards cards-2">
+    <article class="card reveal">
+      <picture><source type="image/avif" srcset="assets/avif/panetone-gotas-pro-480.avif 480w, assets/avif/panetone-gotas-pro-800.avif 800w, assets/avif/panetone-gotas-pro-1100.avif 1100w" sizes="(max-width:680px) 92vw, 580px"/><source type="image/webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px"/><img src="assets/webp/panetone-gotas-pro-800.webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px" alt="Dois panetones trufados artesanais com gotas de chocolate, dourados, sobre tábua de madeira em foto profissional" data-i18n-alt="card1Alt" class="ph blur-up" width="800" height="1000" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBgCdASoYAB4APu1srVEppaQiqAqpMB2JagCdMoR09zKB2Pt5XlQyCwJccSMKlu4QkLKtA+eQM8AA/u/QLOx2BRhTOXRNlp41dsDr3glGSNjy1B7wgvSls7uzYoRP6/LwL4T8/oD9hvR0AAdOanTHD4p/2LmvsyIkpUCzALskgzVI3lOegMvmsShmp5GOs7Gr+QyqiUp5UP/s1MFwAA==') center/cover no-repeat"/></picture>
+      <div class="pad"><span class="tags"><span class="tag" data-i18n="card1Tag">Clássico da casa</span><span class="tag tag-ltd" data-i18n="card1Tag2">🎄 Edição de Natal · Produção limitada</span></span>
+        <h3 data-i18n="card1H3">Panetone Trufado com Gotas</h3>
+        <p data-i18n="card1P">Massa macia e dourada, generosa em gotas de chocolate. O presente de Natal que abraça — e o café da tarde que vira festa.</p>
+        <p class="price-note" data-i18n="priceFrom">A partir de R$ 85</p>
+        <div class="card-btn-row">
+          <button type="button" class="btn btn-cta btn-sm" data-quick-add="panetone-gotas">+ <span data-i18n="addToOrder">Adicionar ao pedido</span></button>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20o%20Panetone%20Trufado%20com%20Gotas.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener noreferrer" data-i18n="cardBtnWa" data-i18n-href="waCard1">Encomendar pelo WhatsApp</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer" data-i18n="cardBtnIg">Encomendar pelo Instagram</a>
+        </div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <picture><source type="image/avif" srcset="assets/avif/panetone-cobertura-pro-480.avif 480w, assets/avif/panetone-cobertura-pro-800.avif 800w, assets/avif/panetone-cobertura-pro-1100.avif 1100w" sizes="(max-width:680px) 92vw, 580px"/><source type="image/webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px"/><img src="assets/webp/panetone-cobertura-pro-800.webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 580px" alt="Dois panetones trufados artesanais cobertos com chocolate brilhante e gotas de chocolate por cima, sobre tábua de madeira em foto profissional" data-i18n-alt="card2Alt" class="ph blur-up" width="800" height="1000" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBQCdASoYAB4APu1ur1IppiQiqAgBMB2JYgCdMsvFABENg47/+pn9PUQkNRU8wiRLu5v4sHKAANuixLDnG16S2sFA/gKzBvZnemYn/+VIqkQEIGwNq9gEKQ6JtebGp2Abo3XaoOx+sxbq/WrraM7O3BnH4F4TWqm575ULF6JOKNZV2hKJ3sm/Sh+iHhHerapgAA==') center/cover no-repeat"/></picture>
+      <div class="pad"><span class="tags"><span class="tag" data-i18n="card2Tag1">⭐ Favorito da casa</span><span class="tag tag-ltd" data-i18n="card2Tag2">🎄 Edição de Natal · Produção limitada</span></span>
+        <h3 data-i18n="card2H3">Panetone Trufado com Cobertura</h3>
+        <p data-i18n="card2P">Cobertura brilhante de chocolate e gotas por cima do panetone trufado artesanal. É o que some primeiro da mesa.</p>
+        <p class="price-note" data-i18n="priceFrom">A partir de R$ 85</p>
+        <div class="card-btn-row">
+          <button type="button" class="btn btn-cta btn-sm" data-quick-add="panetone-cobertura">+ <span data-i18n="addToOrder">Adicionar ao pedido</span></button>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20o%20Panetone%20Trufado%20com%20Cobertura.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener noreferrer" data-i18n="cardBtnWa" data-i18n-href="waCard2">Encomendar pelo WhatsApp</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer" data-i18n="cardBtnIg">Encomendar pelo Instagram</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <!-- 21. Obys-style Index Menu List with Floating Tilted Image Preview -->
+  <div class="idx-wrap reveal">
+    <div class="idx-head">
+      <h3 data-i18n="idxListTitle">Índice do Cardápio</h3>
+      <p data-i18n="idxListSub">Passe o mouse para revelar cada doce — ou toque no celular.</p>
+    </div>
+    <div class="idx-list">
+      <a class="idx-row" href="#pedido" data-preview="assets/avif/brownie-pro-480.avif">
+        <span class="idx-num">01</span>
+        <span class="idx-name" data-i18n="card3H3">Bolos &amp; Tortas Artesanais</span>
+        <span class="idx-price" data-i18n="card3Price">A partir de R$ 18</span>
+        <span class="idx-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="idx-row" href="#pedido" data-preview="assets/avif/chocolate-dubai-pro-480.avif">
+        <span class="idx-num">02</span>
+        <span class="idx-name" data-i18n="card4H3">Doces &amp; Chocolates</span>
+        <span class="idx-price" data-i18n="card4Price">A partir de R$ 110 · 80 g</span>
+        <span class="idx-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="idx-row" href="#pedido" data-preview="assets/avif/panetone-gotas-pro-480.avif">
+        <span class="idx-num">03</span>
+        <span class="idx-name" data-i18n="card1H3">Panetone Trufado com Gotas</span>
+        <span class="idx-price" data-i18n="priceFrom">A partir de R$ 85</span>
+        <span class="idx-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="idx-row" href="#pedido" data-preview="assets/avif/panetone-cobertura-pro-480.avif">
+        <span class="idx-num">04</span>
+        <span class="idx-name" data-i18n="card2H3">Panetone Trufado com Cobertura</span>
+        <span class="idx-price" data-i18n="priceFrom">A partir de R$ 85</span>
+        <span class="idx-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+  <div class="idx-float-preview" id="idxFloatPreview" aria-hidden="true"><img src="assets/avif/brownie-pro-480.avif" alt="" width="230" height="175"/></div>
+</div></section>
+
+<!-- 19. AMBIENT VIDEO-TEXTURE BAND -->
+<section class="video-texture-band" aria-label="Bastidores da cozinha">
+  <video id="vtexVideo" muted loop playsinline preload="none" poster="assets/webp/panetone-cobertura-pro-800.webp" aria-hidden="true">
+    <source data-src="assets/video-cozinha.mp4" type="video/mp4"/>
+  </video>
+  <div class="video-texture-overlay" aria-hidden="true"></div>
+  <div class="wrap video-texture-content">
+    <p class="kicker" data-i18n="vtexKicker">Direto da cozinha</p>
+    <h2 data-i18n="vtexTitle">Cada detalhe nasce da mão de quem ama confeitar</h2>
+    <p data-i18n="vtexSub">Sem linha de produção: fornadas curtas, cheiro de manteiga e chocolate derretendo na sua data.</p>
+    <a class="btn btn-cta" href="#sobre" data-i18n="vtexCta">Conhecer a história da Nicky</a>
+  </div>
+</section>
+<!-- GIFTING -->
+<section id="presentear" class="sec-alt"><div class="wrap gift">
+  <picture><source type="image/avif" srcset="assets/avif/panetone-embalado-pro-480.avif 480w, assets/avif/panetone-embalado-pro-800.avif 800w, assets/avif/panetone-embalado-pro-1000.avif 1000w" sizes="(max-width:980px) 92vw, 560px"/><source type="image/webp" srcset="assets/webp/panetone-embalado-pro-480.webp 480w, assets/webp/panetone-embalado-pro-800.webp 800w, assets/webp/panetone-embalado-pro-1000.webp 1000w" sizes="(max-width:980px) 92vw, 560px"/><img src="assets/webp/panetone-embalado-pro-800.webp" srcset="assets/webp/panetone-embalado-pro-480.webp 480w, assets/webp/panetone-embalado-pro-800.webp 800w, assets/webp/panetone-embalado-pro-1000.webp 1000w" sizes="(max-width:980px) 92vw, 560px" alt="Panetones trufados da Magic Bakery embalados para presente em papel celofane natalino com Papai Noel e adesivo da Magic Bakery" data-i18n-alt="giftAlt" class="reveal blur-up" width="800" height="1073" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwBQCdASoYACAAPu1eqE6ppKOiMBgMATAdiWQArDLjf1AM/53/guTPmfoO2ZCgPuAhxAIb/XwA/ox7Ck8kjNTbFFNYrP7IqhvJSfw99/x6x4OTOH42cDul+LHwOnICM3Zf7dDQV4fiIY4F+NfYb8YV/HwtK7WBdriYL8/ZClHf1JsOhAYyyMHZ6bXdCZEIzLQv0QAA') center/cover no-repeat"/></picture>
+  <div class="reveal">
+    <p class="kicker" data-i18n="giftKicker">Para presentear</p>
+    <h2 data-i18n="giftH2">Pronto para presentear, feito à mão com afeto</h2>
+    <p class="muted" data-i18n="giftP">Bolos, doces, chocolates e panetones saem da Magic Bakery embalados com capricho e o adesivo da casa, prontos para entregar e arrancar sorrisos — o presente que desaparece da mesa antes da sobremesa.</p>
+    <div class="trustband"><span data-i18n="giftTrust1">✓ Feito sob encomenda</span><span data-i18n="giftTrust2">✓ Fresquinho no dia da entrega</span><span data-i18n="giftTrust3">✓ Embalagem presenteável</span></div>
+    <a class="btn btn-cta" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20presentear%20com%20doces%20da%20Magic%20Bakery%20%F0%9F%8E%81" target="_blank" rel="noopener noreferrer" data-i18n="giftCta" data-i18n-href="waGift">🎁 Presentear com a Magic Bakery</a>
+  </div>
+</div></section>
+
+<!-- PORTFOLIO WITH STORIES HIGHLIGHTS & FULLSCREEN LIGHTBOX -->
+<section id="portfolio"><div class="wrap">
+  <p class="kicker reveal" data-i18n="folioKicker">Portfólio · Fotos reais</p>
+  <h2 class="reveal" data-i18n="folioH2" data-split="true">Portfólio de delícias</h2>
+  <p class="sub reveal" data-i18n="folioSub">Os queridinhos da casa em fotos reais: panetones trufados, chocolate de Dubai, bolos, docinhos e as encomendas prontinhas para presentear.</p>
+
+  <!-- Stories Row -->
+  <div class="stories-row reveal" id="storiesRow" role="region" aria-label="Destaques da Magic Bakery" data-i18n-aria="storiesAria"></div>
+
+  <!-- Carousel -->
+  <div class="car reveal" id="folioCar" role="group" aria-label="Carrossel de fotos do portfólio" data-i18n-aria="folioAria">
+    <div class="car-stage">
+      <div class="car-view">
+        <div class="car-track">
+          <figure class="car-slide"><span class="hand-note" data-hand-idx="0" aria-hidden="true"><span class="hn-txt">receita de família</span><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 6c10 1 20 5 28 14m0 0-8-1m8 1 1-8"/></svg></span><picture><source type="image/avif" srcset="assets/avif/panetone-gotas-pro-480.avif 480w, assets/avif/panetone-gotas-pro-800.avif 800w, assets/avif/panetone-gotas-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/panetone-gotas-pro-800.webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Panetone trufado com gotas de chocolate da Magic Bakery" data-i18n-alt="gal1Alt" class="blur-up" width="800" height="1000" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBgCdASoYAB4APu1srVEppaQiqAqpMB2JagCdMoR09zKB2Pt5XlQyCwJccSMKlu4QkLKtA+eQM8AA/u/QLOx2BRhTOXRNlp41dsDr3glGSNjy1B7wgvSls7uzYoRP6/LwL4T8/oD9hvR0AAdOanTHD4p/2LmvsyIkpUCzALskgzVI3lOegMvmsShmp5GOs7Gr+QyqiUp5UP/s1MFwAA==') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap1">Panetone Trufado com Gotas — o clássico da casa</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+          <figure class="car-slide"><span class="hand-note" data-hand-idx="1" aria-hidden="true"><span class="hn-txt">o preferido da Nicole</span><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 6c10 1 20 5 28 14m0 0-8-1m8 1 1-8"/></svg></span><picture><source type="image/avif" srcset="assets/avif/panetone-cobertura-pro-480.avif 480w, assets/avif/panetone-cobertura-pro-800.avif 800w, assets/avif/panetone-cobertura-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/panetone-cobertura-pro-800.webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Panetone trufado com cobertura de chocolate da Magic Bakery" data-i18n-alt="gal2Alt" class="blur-up" width="800" height="1000" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBQCdASoYAB4APu1ur1IppiQiqAgBMB2JYgCdMsvFABENg47/+pn9PUQkNRU8wiRLu5v4sHKAANuixLDnG16S2sFA/gKzBvZnemYn/+VIqkQEIGwNq9gEKQ6JtebGp2Abo3XaoOx+sxbq/WrraM7O3BnH4F4TWqm575ULF6JOKNZV2hKJ3sm/Sh+iHhHerapgAA==') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap2">Panetone Trufado com Cobertura — o favorito da casa</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+          <figure class="car-slide"><span class="hand-note" data-hand-idx="2" aria-hidden="true"><span class="hn-txt">crocância real</span><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 6c10 1 20 5 28 14m0 0-8-1m8 1 1-8"/></svg></span><picture><source type="image/avif" srcset="assets/avif/chocolate-dubai-cortado-pro-480.avif 480w, assets/avif/chocolate-dubai-cortado-pro-800.avif 800w, assets/avif/chocolate-dubai-cortado-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/chocolate-dubai-cortado-pro-480.webp 480w, assets/webp/chocolate-dubai-cortado-pro-800.webp 800w, assets/webp/chocolate-dubai-cortado-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/chocolate-dubai-cortado-pro-800.webp" srcset="assets/webp/chocolate-dubai-cortado-pro-480.webp 480w, assets/webp/chocolate-dubai-cortado-pro-800.webp 800w, assets/webp/chocolate-dubai-cortado-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Chocolate de Dubai partido ao meio, mostrando o recheio crocante de pistache" data-i18n-alt="gal3Alt" class="blur-up" width="800" height="1070" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABwBQCdASoYACAAPu1irE+ppSQiMBgIATAdiWIAnTKEeygUSZgESnnFFX778vczgK6tAuUAAPatK1nEwJyymFlMiQdzx/P2N8CghI38oWfeEnltPvxCBan7e3M1JIh9ryxaX6R9UZjc5zNNPoBN2p6L4v8Cox3ElwFxdATvXF2XVN5dU3IoWssVVfwUrokhtXKL8+Il5JJ7+9ECYZsDr4XqSpAjf4M+OiAAAA==') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap3">Por dentro do Chocolate de Dubai: recheio crocante de pistache</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+          <figure class="car-slide"><picture><source type="image/avif" srcset="assets/avif/cheesecake-frutas-vermelhas-pro-480.avif 480w, assets/avif/cheesecake-frutas-vermelhas-pro-800.avif 800w, assets/avif/cheesecake-frutas-vermelhas-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/cheesecake-frutas-vermelhas-pro-480.webp 480w, assets/webp/cheesecake-frutas-vermelhas-pro-800.webp 800w, assets/webp/cheesecake-frutas-vermelhas-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/cheesecake-frutas-vermelhas-pro-800.webp" srcset="assets/webp/cheesecake-frutas-vermelhas-pro-480.webp 480w, assets/webp/cheesecake-frutas-vermelhas-pro-800.webp 800w, assets/webp/cheesecake-frutas-vermelhas-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Cheesecake de frutas vermelhas da Magic Bakery" data-i18n-alt="gal4Alt" class="blur-up" width="800" height="1070" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoYACAAPu1eqk4ppKQiMBgMATAdiWwAnTKEZAAP8xpYniHaRU7ng/ofshCAAP5maq3SnyA2zIZhWFlyqGK/vdzOSlt5in90OjpOufkS1Y9mnSWT1pf54YFxcccrbHgmGC/s2TPQjMcROivope7X+Euwvo9pbQEYzhcd72I93gXoKcPSbJ3MaWIUjwFb5ZtVvqXZbyRqJOwhf5He7D+0BL4RKcAAAA==') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap4">Cheesecake de frutas vermelhas</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+          <figure class="car-slide"><span class="hand-note" data-hand-idx="4" aria-hidden="true"><span class="hn-txt">saem primeiro!</span><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 6c10 1 20 5 28 14m0 0-8-1m8 1 1-8"/></svg></span><picture><source type="image/avif" srcset="assets/avif/docinhos-pro-480.avif 480w, assets/avif/docinhos-pro-800.avif 800w, assets/avif/docinhos-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/docinhos-pro-480.webp 480w, assets/webp/docinhos-pro-800.webp 800w, assets/webp/docinhos-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/docinhos-pro-800.webp" srcset="assets/webp/docinhos-pro-480.webp 480w, assets/webp/docinhos-pro-800.webp 800w, assets/webp/docinhos-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Docinhos gourmet da Magic Bakery" data-i18n-alt="gal5Alt" class="blur-up" width="800" height="1070" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADwBQCdASoYACAAPu1krE4ppaSiKA1RMB2JbACdMtpGq/G83YkNA7eDnCzIgLyYOVp5iqTMOJ3qgAD+waGby6cm5DaEOiz6KXYRYSj2bmpDNJcKsDQn+qhBynMKi8NVxCblaMAMDo/G23FvF8fhMliRpBWxv9Fks2NbXE1rY+ZTQuAXrlAq05REdwmfi6A7QAqJusIeiZtDxb/TRCd5XV1mt7c5VeXQk8YCkqWAAAA=') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap5">Docinhos gourmet</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+          <figure class="car-slide"><picture><source type="image/avif" srcset="assets/avif/bolacha-chocolate-pro-480.avif 480w, assets/avif/bolacha-chocolate-pro-800.avif 800w, assets/avif/bolacha-chocolate-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/bolacha-chocolate-pro-480.webp 480w, assets/webp/bolacha-chocolate-pro-800.webp 800w, assets/webp/bolacha-chocolate-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/bolacha-chocolate-pro-800.webp" srcset="assets/webp/bolacha-chocolate-pro-480.webp 480w, assets/webp/bolacha-chocolate-pro-800.webp 800w, assets/webp/bolacha-chocolate-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Biscoitos caseiros de chocolate da Magic Bakery" data-i18n-alt="gal6Alt" class="blur-up" width="800" height="1070" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQBQCdASoYACAAPu1yrVGppyQiqAqpMB2JbACdMtU/UBTj72OwedoG9jsvjWjZRkMA56/yMoCAAP7qgL2meoYIixTqFLWfzbdIw8UZ2+M7NXkxDTQmOvkImZYkx66m1Kmez0jsrZ18dqngHdlhnr++CLwhJ9KsKh8/5ErWH+C0dKE11R+jqgAA') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap6">Biscoitos caseiros de chocolate</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+          <figure class="car-slide"><picture><source type="image/avif" srcset="assets/avif/cookies-gotas-pro-480.avif 480w, assets/avif/cookies-gotas-pro-800.avif 800w, assets/avif/cookies-gotas-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/cookies-gotas-pro-480.webp 480w, assets/webp/cookies-gotas-pro-800.webp 800w, assets/webp/cookies-gotas-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/cookies-gotas-pro-800.webp" srcset="assets/webp/cookies-gotas-pro-480.webp 480w, assets/webp/cookies-gotas-pro-800.webp 800w, assets/webp/cookies-gotas-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Cookies com gotas de chocolate da Magic Bakery" data-i18n-alt="gal7Alt" class="blur-up" width="800" height="1000" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBgCdASoYAB4APu1aqE2ppKQiN/VYATAdiWgAnTKDHmAnJuZUy+oH3T9xkWRAAksVg6J3tDeTPRW8AMxQwsdl1xoqTG2Gf6dXrR7A/IdeziTrR7oxFgdY1dy/8mc4ZrLbdUs5KPXc/BBBHRbg5Tl4y2CceqCQzCg6jOtYlxqcSxjxEti7V0Gs4YKILg8OXuoIe6Gyjmgnl4JlhOcUGsqM8bwAAA==') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap7">Cookies com gotas de chocolate</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+          <figure class="car-slide"><span class="hand-note" data-hand-idx="7" aria-hidden="true"><span class="hn-txt">feito à mão</span><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 6c10 1 20 5 28 14m0 0-8-1m8 1 1-8"/></svg></span><picture><source type="image/avif" srcset="assets/avif/bolo-chocolate-pro-480.avif 480w, assets/avif/bolo-chocolate-pro-800.avif 800w, assets/avif/bolo-chocolate-pro-1100.avif 1100w" sizes="(max-width:980px) 92vw, 960px"/><source type="image/webp" srcset="assets/webp/bolo-chocolate-pro-480.webp 480w, assets/webp/bolo-chocolate-pro-800.webp 800w, assets/webp/bolo-chocolate-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px"/><img src="assets/webp/bolo-chocolate-pro-800.webp" srcset="assets/webp/bolo-chocolate-pro-480.webp 480w, assets/webp/bolo-chocolate-pro-800.webp 800w, assets/webp/bolo-chocolate-pro-1100.webp 1100w" sizes="(max-width:980px) 92vw, 960px" alt="Bolo de chocolate da Magic Bakery" data-i18n-alt="gal8Alt" class="blur-up" width="800" height="1069" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAQBgCdASoYACAAPu1urFEppqQiqAqpMB2JZgCdMoR9Dxm39lAIHCQ1rtMEqAzPlVDnpY9UpUNeNnAAyTosocCf+SzC3/P6WqlWfBbNU+M9Vq8p5tVvUFHjG7hSpBY4fhquF+kxX3G+h3bPT16mXX2LXR3mSK6lusK0mwTi1FGLKHO5sRFo1/UdL6hVi9ZNfR4v0MbyUoHkG6NgMawRywvR6ngogmRRYJOXLINs4AA=') center/cover no-repeat"/></picture><figcaption><span class="cap-text" data-i18n="folioCap8">Bolo de chocolate</span><span class="car-zoom-badge" data-i18n="lbOpenHint">Clique para ampliar</span></figcaption></figure>
+        </div>
+      </div>
+      <button class="car-btn car-prev" id="folioPrev" type="button" aria-label="Foto anterior" data-i18n-aria="folioPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5 8 12l6.5 7"/></svg></button>
+      <button class="car-btn car-next" id="folioNext" type="button" aria-label="Próxima foto" data-i18n-aria="folioNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5 16 12l-6.5 7"/></svg></button>
+    </div>
+    <div class="car-dots" id="folioDots"></div>
+  </div>
+  <div class="folio-thumbs reveal">
+    <button type="button" class="folio-thumb" aria-label="Foto 1"><picture><source type="image/avif" srcset="assets/avif/panetone-gotas-pro-480.avif 480w, assets/avif/panetone-gotas-pro-800.avif 800w, assets/avif/panetone-gotas-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/panetone-gotas-pro-800.webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="300" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBgCdASoYAB4APu1srVEppaQiqAqpMB2JagCdMoR09zKB2Pt5XlQyCwJccSMKlu4QkLKtA+eQM8AA/u/QLOx2BRhTOXRNlp41dsDr3glGSNjy1B7wgvSls7uzYoRP6/LwL4T8/oD9hvR0AAdOanTHD4p/2LmvsyIkpUCzALskgzVI3lOegMvmsShmp5GOs7Gr+QyqiUp5UP/s1MFwAA==') center/cover no-repeat"/></picture></button>
+    <button type="button" class="folio-thumb" aria-label="Foto 2"><picture><source type="image/avif" srcset="assets/avif/panetone-cobertura-pro-480.avif 480w, assets/avif/panetone-cobertura-pro-800.avif 800w, assets/avif/panetone-cobertura-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/panetone-cobertura-pro-800.webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="300" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBQCdASoYAB4APu1ur1IppiQiqAgBMB2JYgCdMsvFABENg47/+pn9PUQkNRU8wiRLu5v4sHKAANuixLDnG16S2sFA/gKzBvZnemYn/+VIqkQEIGwNq9gEKQ6JtebGp2Abo3XaoOx+sxbq/WrraM7O3BnH4F4TWqm575ULF6JOKNZV2hKJ3sm/Sh+iHhHerapgAA==') center/cover no-repeat"/></picture></button>
+    <button type="button" class="folio-thumb" aria-label="Foto 3"><picture><source type="image/avif" srcset="assets/avif/chocolate-dubai-cortado-pro-480.avif 480w, assets/avif/chocolate-dubai-cortado-pro-800.avif 800w, assets/avif/chocolate-dubai-cortado-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/chocolate-dubai-cortado-pro-480.webp 480w, assets/webp/chocolate-dubai-cortado-pro-800.webp 800w, assets/webp/chocolate-dubai-cortado-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/chocolate-dubai-cortado-pro-800.webp" srcset="assets/webp/chocolate-dubai-cortado-pro-480.webp 480w, assets/webp/chocolate-dubai-cortado-pro-800.webp 800w, assets/webp/chocolate-dubai-cortado-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="321" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABwBQCdASoYACAAPu1irE+ppSQiMBgIATAdiWIAnTKEeygUSZgESnnFFX778vczgK6tAuUAAPatK1nEwJyymFlMiQdzx/P2N8CghI38oWfeEnltPvxCBan7e3M1JIh9ryxaX6R9UZjc5zNNPoBN2p6L4v8Cox3ElwFxdATvXF2XVN5dU3IoWssVVfwUrokhtXKL8+Il5JJ7+9ECYZsDr4XqSpAjf4M+OiAAAA==') center/cover no-repeat"/></picture></button>
+    <button type="button" class="folio-thumb" aria-label="Foto 4"><picture><source type="image/avif" srcset="assets/avif/cheesecake-frutas-vermelhas-pro-480.avif 480w, assets/avif/cheesecake-frutas-vermelhas-pro-800.avif 800w, assets/avif/cheesecake-frutas-vermelhas-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/cheesecake-frutas-vermelhas-pro-480.webp 480w, assets/webp/cheesecake-frutas-vermelhas-pro-800.webp 800w, assets/webp/cheesecake-frutas-vermelhas-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/cheesecake-frutas-vermelhas-pro-800.webp" srcset="assets/webp/cheesecake-frutas-vermelhas-pro-480.webp 480w, assets/webp/cheesecake-frutas-vermelhas-pro-800.webp 800w, assets/webp/cheesecake-frutas-vermelhas-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="321" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoYACAAPu1eqk4ppKQiMBgMATAdiWwAnTKEZAAP8xpYniHaRU7ng/ofshCAAP5maq3SnyA2zIZhWFlyqGK/vdzOSlt5in90OjpOufkS1Y9mnSWT1pf54YFxcccrbHgmGC/s2TPQjMcROivope7X+Euwvo9pbQEYzhcd72I93gXoKcPSbJ3MaWIUjwFb5ZtVvqXZbyRqJOwhf5He7D+0BL4RKcAAAA==') center/cover no-repeat"/></picture></button>
+    <button type="button" class="folio-thumb" aria-label="Foto 5"><picture><source type="image/avif" srcset="assets/avif/docinhos-pro-480.avif 480w, assets/avif/docinhos-pro-800.avif 800w, assets/avif/docinhos-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/docinhos-pro-480.webp 480w, assets/webp/docinhos-pro-800.webp 800w, assets/webp/docinhos-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/docinhos-pro-800.webp" srcset="assets/webp/docinhos-pro-480.webp 480w, assets/webp/docinhos-pro-800.webp 800w, assets/webp/docinhos-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="321" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADwBQCdASoYACAAPu1krE4ppaSiKA1RMB2JbACdMtpGq/G83YkNA7eDnCzIgLyYOVp5iqTMOJ3qgAD+waGby6cm5DaEOiz6KXYRYSj2bmpDNJcKsDQn+qhBynMKi8NVxCblaMAMDo/G23FvF8fhMliRpBWxv9Fks2NbXE1rY+ZTQuAXrlAq05REdwmfi6A7QAqJusIeiZtDxb/TRCd5XV1mt7c5VeXQk8YCkqWAAAA=') center/cover no-repeat"/></picture></button>
+    <button type="button" class="folio-thumb" aria-label="Foto 6"><picture><source type="image/avif" srcset="assets/avif/bolacha-chocolate-pro-480.avif 480w, assets/avif/bolacha-chocolate-pro-800.avif 800w, assets/avif/bolacha-chocolate-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/bolacha-chocolate-pro-480.webp 480w, assets/webp/bolacha-chocolate-pro-800.webp 800w, assets/webp/bolacha-chocolate-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/bolacha-chocolate-pro-800.webp" srcset="assets/webp/bolacha-chocolate-pro-480.webp 480w, assets/webp/bolacha-chocolate-pro-800.webp 800w, assets/webp/bolacha-chocolate-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="321" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQBQCdASoYACAAPu1yrVGppyQiqAqpMB2JbACdMtU/UBTj72OwedoG9jsvjWjZRkMA56/yMoCAAP7qgL2meoYIixTqFLWfzbdIw8UZ2+M7NXkxDTQmOvkImZYkx66m1Kmez0jsrZ18dqngHdlhnr++CLwhJ9KsKh8/5ErWH+C0dKE11R+jqgAA') center/cover no-repeat"/></picture></button>
+    <button type="button" class="folio-thumb" aria-label="Foto 7"><picture><source type="image/avif" srcset="assets/avif/cookies-gotas-pro-480.avif 480w, assets/avif/cookies-gotas-pro-800.avif 800w, assets/avif/cookies-gotas-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/cookies-gotas-pro-480.webp 480w, assets/webp/cookies-gotas-pro-800.webp 800w, assets/webp/cookies-gotas-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/cookies-gotas-pro-800.webp" srcset="assets/webp/cookies-gotas-pro-480.webp 480w, assets/webp/cookies-gotas-pro-800.webp 800w, assets/webp/cookies-gotas-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="300" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBgCdASoYAB4APu1aqE2ppKQiN/VYATAdiWgAnTKDHmAnJuZUy+oH3T9xkWRAAksVg6J3tDeTPRW8AMxQwsdl1xoqTG2Gf6dXrR7A/IdeziTrR7oxFgdY1dy/8mc4ZrLbdUs5KPXc/BBBHRbg5Tl4y2CceqCQzCg6jOtYlxqcSxjxEti7V0Gs4YKILg8OXuoIe6Gyjmgnl4JlhOcUGsqM8bwAAA==') center/cover no-repeat"/></picture></button>
+    <button type="button" class="folio-thumb" aria-label="Foto 8"><picture><source type="image/avif" srcset="assets/avif/bolo-chocolate-pro-480.avif 480w, assets/avif/bolo-chocolate-pro-800.avif 800w, assets/avif/bolo-chocolate-pro-1100.avif 1100w" sizes="240px"/><source type="image/webp" srcset="assets/webp/bolo-chocolate-pro-480.webp 480w, assets/webp/bolo-chocolate-pro-800.webp 800w, assets/webp/bolo-chocolate-pro-1100.webp 1100w" sizes="240px"/><img src="assets/webp/bolo-chocolate-pro-800.webp" srcset="assets/webp/bolo-chocolate-pro-480.webp 480w, assets/webp/bolo-chocolate-pro-800.webp 800w, assets/webp/bolo-chocolate-pro-1100.webp 1100w" sizes="240px" alt="" class="blur-up" width="240" height="321" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAQBgCdASoYACAAPu1urFEppqQiqAqpMB2JZgCdMoR9Dxm39lAIHCQ1rtMEqAzPlVDnpY9UpUNeNnAAyTosocCf+SzC3/P6WqlWfBbNU+M9Vq8p5tVvUFHjG7hSpBY4fhquF+kxX3G+h3bPT16mXX2LXR3mSK6lusK0mwTi1FGLKHO5sRFo1/UdL6hVi9ZNfR4v0MbyUoHkG6NgMawRywvR6ngogmRRYJOXLINs4AA=') center/cover no-repeat"/></picture></button>
+  </div>
+</div></section>
+
+<!-- FULL ON-PAGE ORDER FLOW + CEP + AVAILABILITY CALENDAR -->
+<section id="pedido" class="sec-alt"><div class="wrap">
+  <p class="kicker reveal" data-i18n="ordKicker">Encomenda sem sair da página</p>
+  <h2 class="reveal" data-i18n="ordTitle" data-split="true">Monte seu Pedido &amp; Confira a Entrega</h2>
+  <p class="sub reveal" data-i18n="ordSub">Adicione seus doces favoritos, consulte a taxa de entrega pelo CEP, escolha uma data disponível e envie tudo formatado no WhatsApp.</p>
+  <div class="order-layout reveal">
+    <div class="panel">
+      <h3 data-i18n="ordCatalog">Catálogo rápido</h3>
+      <div class="mini-catalog" id="miniCatalog"></div>
+
+      <h3 style="margin-top:24px" data-i18n="ordDateTitle">Data desejada de entrega / retirada</h3>
+      <div class="cal-box">
+        <div class="cal-head">
+          <button type="button" class="cal-nav-btn" id="calPrev" aria-label="Mês anterior" data-i18n-aria="calPrev">‹</button>
+          <strong id="calMonthTitle">dezembro de 2026</strong>
+          <button type="button" class="cal-nav-btn" id="calNext" aria-label="Próximo mês" data-i18n-aria="calNext">›</button>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+        <div class="cal-legend">
+          <span><i class="lg-av"></i><span data-i18n="calAvail">Disponível</span></span>
+          <span><i class="lg-few"></i><span data-i18n="calFew">Poucos horários</span></span>
+          <span><i class="lg-full"></i><span data-i18n="calFull">Lotado</span></span>
+          <span><i class="lg-cl"></i><span data-i18n="calClosed">Domingo (fechado)</span></span>
+        </div>
+        <p style="margin:10px 0 0;font-size:.86rem;font-weight:900;color:var(--brown)" id="calSelectedLabel">Data escolhida: Nenhuma data selecionada</p>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3 data-i18n="ordCart">Seu pedido</h3>
+      <div class="cart-list" id="cartList"></div>
+
+      <div class="field">
+        <label for="cepInput" data-i18n="ordCepTitle">Consulta de entrega por CEP</label>
+        <div class="cep-row">
+          <input id="cepInput" type="text" inputmode="numeric" maxlength="9" placeholder="Ex: 80010-000" data-i18n-placeholder="ordCepPlaceholder"/>
+          <button type="button" class="btn btn-ghost btn-sm" id="cepBtn" data-i18n="ordCepBtn">Consultar</button>
+        </div>
+        <div class="cep-result" id="cepResult" role="status" aria-live="polite"></div>
+      </div>
+      <label class="check-line"><input type="checkbox" id="pickupCheck"/><span data-i18n="ordPickupLabel">Prefiro retirar (grátis)</span></label>
+
+      <div class="field">
+        <label for="ordName" data-i18n="ordNameLabel">Seu nome</label>
+        <input id="ordName" type="text" autocomplete="name" placeholder="Como podemos te chamar?" data-i18n-placeholder="ordNamePlaceholder"/>
+      </div>
+      <div class="field">
+        <label for="ordNotes" data-i18n="ordNotesLabel">Observações (tema, alergias, dedicatória...)</label>
+        <textarea id="ordNotes" placeholder='Ex: tema dourado, sem nozes, escrever "Feliz Aniversário Ana"' data-i18n-placeholder="ordNotesPlaceholder"></textarea>
+      </div>
+
+      <div class="totals-box">
+        <div class="tot-line"><span data-i18n="ordSubtotal">Subtotal</span><span id="totSubtotal">R$ 0,00</span></div>
+        <div class="tot-line"><span data-i18n="ordDelivery">Entrega</span><span id="totDelivery">—</span></div>
+        <div class="tot-line grand"><span data-i18n="ordTotal">Total estimado</span><span id="totGrand">R$ 0,00</span></div>
+        <p class="curr-note" id="currNote" style="display:none"></p>
+      </div>
+
+      <div class="order-btns">
+        <button type="button" class="btn btn-wa" id="btnSendOrderWa">💬 <span data-i18n="ordSendWa">Enviar pedido pelo WhatsApp</span></button>
+        <div class="order-sub-btns">
+          <button type="button" class="btn btn-ghost btn-sm" id="btnCopyOrder">📋 <span data-i18n="ordCopyBtn">Copiar mensagem</span></button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btnClearOrder" data-i18n="ordClear">Limpar pedido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- HOW IT WORKS -->
+<section id="como-funciona"><div class="wrap">
+  <p class="kicker reveal" data-i18n="stepsKicker">Simples assim</p>
+  <h2 class="reveal" data-i18n="stepsH2">Como encomendar</h2>
+  <p class="sub reveal" data-i18n="stepsSub">Atendimento on-line, somente com hora marcada — cada doce é feito para você, na sua data.</p>
+  <div class="steps">
+    <div class="step reveal"><div class="n">1</div><h3 data-i18n="step1H">Você chama no WhatsApp</h3><p data-i18n="step1P">Escolha o produto, a quantidade e a data. A Nicky responde com valores, disponibilidade e as opções para o seu pedido.</p></div>
+    <div class="step reveal"><div class="n">2</div><h3 data-i18n="step2H">Ela confirma e produz</h3><p data-i18n="step2P">Pedido confirmado, sua encomenda entra na fornada — feita à mão, fresquinha, pertinho da data combinada.</p></div>
+    <div class="step reveal"><div class="n">3</div><h3 data-i18n="step3H">Você recebe e celebra</h3><p data-i18n="step3P">Retirada ou entrega combinada para Curitiba e RMC. Aí é só abrir, servir e colher os elogios.</p></div>
+  </div>
+</div></section>
+
+<!-- REVIEWS (exact 3 demo reviews preserved verbatim) -->
+<section id="avaliacoes" class="sec-alt"><div class="wrap">
+  <p class="kicker reveal" data-i18n="revKicker">Avaliações</p>
+  <h2 class="reveal" data-i18n="revH2">Quem provou, recomenda</h2>
+  <p class="sub reveal" data-i18n="revSub">Clientes de verdade, encomendas de verdade — e um padrão que se repete: quem prova, volta para encomendar de novo.</p>
+  <div class="reviews">
+    <article class="review reveal">
+      <div class="stars" role="img" aria-label="5 de 5 estrelas" data-i18n-aria="stars5">★★★★★</div>
+      <blockquote data-i18n="rev1Q">A cobertura é generosa de verdade, daquelas que escorre quando corta. Comprei pra ceia da família e acabou no mesmo dia. Já encomendei outro.</blockquote>
+      <div class="who"><b>Mariana C.</b><span data-i18n="rev1Who">18 de dezembro de 2026 · Panetone Trufado com Cobertura</span></div>
+    </article>
+    <article class="review reveal">
+      <div class="stars" role="img" aria-label="5 de 5 estrelas" data-i18n-aria="stars5">★★★★★</div>
+      <blockquote data-i18n="rev3Q">Encomendei o bolo do aniversário da minha filha e ficou perfeito: lindo por fora e delicioso por dentro. A Nicole capricha em cada detalhe.</blockquote>
+      <div class="who"><b>Juliana P.</b><span data-i18n="rev3Who">10 de dezembro de 2026 · Bolo de aniversário sob encomenda</span></div>
+    </article>
+    <article class="review reveal">
+      <div class="stars" role="img" aria-label="5 de 5 estrelas" data-i18n-aria="stars5">★★★★★</div>
+      <blockquote data-i18n="rev5Q">Os docinhos da festa da minha filha foram os primeiros a acabar. Todo mundo perguntou de onde eram. Atendimento super atencioso do começo ao fim.</blockquote>
+      <div class="who"><b>Camila R.</b><span data-i18n="rev5Who">28 de novembro de 2026 · Doces para festa sob encomenda</span></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- ABOUT (lazy video saves 3.4MB on initial load) -->
+<section id="sobre"><div class="wrap about">
+  <div class="reveal about-photo">
+    <video id="aboutVideo" muted loop playsinline preload="none" poster="assets/webp/panetone-cobertura-pro-800.webp" aria-label="Vídeo da Nicky preparando um doce artesanal" data-i18n-aria="aboutVideoAlt"><source data-src="assets/video-cozinha.mp4" type="video/mp4"/></video>
+    <svg class="santa-hat hat-about" viewBox="0 0 64 50" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg>
+  </div>
+  <div class="reveal">
+    <p class="kicker" data-i18n="aboutKicker">Quem faz</p>
+    <h2 data-i18n="aboutH2">A Magic Bakery e a sua confeiteira, a Nicky</h2>
+    <p class="muted" data-i18n="aboutP1">Sejam muito bem-vindos à Magic Bakery! Um espaço mágico onde bolos, tortas, doces, chocolates e muitas outras delícias ganham vida — cada receita leva uma pitada de magia, carinho, amor e muita criatividade, para transformar esta confeitaria em um lugar inesquecível. Eu sou a Nicky, a confeiteira da casa: formada em Gastronomia, amo o universo da confeitaria e quero aprender cada vez mais sobre doces, sabores e criações mágicas. Cada encomenda é artesanal, feita por mim com atenção a cada detalhe. Escolho cada ingrediente com cuidado, sigo um rigoroso padrão de higiene e coloco muito amor em tudo o que sai da minha cozinha. E tenho tanta confiança no que faço que, se você não se apaixonar à primeira mordida, devolvo o seu dinheiro sem burocracia.</p>
+    <p class="muted" data-i18n="aboutP3">Esperem pelas surpresas que ainda estão por vir... porque isso é apenas o começo! 🧁 E tem alguém ao meu lado nessa jornada especial — mas calma: em breve vocês descobrem quem é. 🤫✨</p>
+    <p class="muted" data-i18n="aboutP2"><strong class="strong-brown">📍 Curitiba e RMC</strong> · Atendimento on-line · Somente com hora marcada · Encomendas abertas</p>
+    <div class="chips">
+      <a class="chip" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer" data-i18n="chip1">📸 @magiiic_bakery — a confeitaria</a>
+      <a class="chip" href="https://www.instagram.com/niiicky01" target="_blank" rel="noopener noreferrer" data-i18n="chip2">💛 @niiicky01 — a Nicole</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- INSTAGRAM -->
+<section id="instagram" class="sec-alt sec-breathe"><div class="wrap">
+  <p class="kicker reveal" data-i18n="igKicker">Direto do Instagram</p>
+  <h2 class="reveal" data-i18n="igH2">Acompanhe as fornadas</h2>
+  <p class="sub reveal" data-i18n="igSub">Bastidores, novidades e as fornadas saindo do forno — tudo no perfil da confeitaria.</p>
+  <div class="gal">
+    <a class="reveal" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer"><picture><source type="image/avif" srcset="assets/avif/panetone-gotas-pro-480.avif 480w, assets/avif/panetone-gotas-pro-800.avif 800w, assets/avif/panetone-gotas-pro-1100.avif 1100w" sizes="(max-width:680px) 92vw, 380px"/><source type="image/webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 380px"/><img src="assets/webp/panetone-gotas-pro-800.webp" srcset="assets/webp/panetone-gotas-pro-480.webp 480w, assets/webp/panetone-gotas-pro-800.webp 800w, assets/webp/panetone-gotas-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 380px" alt="Panetone trufado com gotas de chocolate da Magic Bakery" data-i18n-alt="gal1Alt" class="blur-up" width="800" height="1000" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBgCdASoYAB4APu1srVEppaQiqAqpMB2JagCdMoR09zKB2Pt5XlQyCwJccSMKlu4QkLKtA+eQM8AA/u/QLOx2BRhTOXRNlp41dsDr3glGSNjy1B7wgvSls7uzYoRP6/LwL4T8/oD9hvR0AAdOanTHD4p/2LmvsyIkpUCzALskgzVI3lOegMvmsShmp5GOs7Gr+QyqiUp5UP/s1MFwAA==') center/cover no-repeat"/></picture><span>📸 @magiiic_bakery</span></a>
+    <a class="reveal" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer"><picture><source type="image/avif" srcset="assets/avif/panetone-cobertura-pro-480.avif 480w, assets/avif/panetone-cobertura-pro-800.avif 800w, assets/avif/panetone-cobertura-pro-1100.avif 1100w" sizes="(max-width:680px) 92vw, 380px"/><source type="image/webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 380px"/><img src="assets/webp/panetone-cobertura-pro-800.webp" srcset="assets/webp/panetone-cobertura-pro-480.webp 480w, assets/webp/panetone-cobertura-pro-800.webp 800w, assets/webp/panetone-cobertura-pro-1100.webp 1100w" sizes="(max-width:680px) 92vw, 380px" alt="Panetone trufado com cobertura de chocolate da Magic Bakery" data-i18n-alt="gal2Alt" class="blur-up" width="800" height="1000" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBQCdASoYAB4APu1ur1IppiQiqAgBMB2JYgCdMsvFABENg47/+pn9PUQkNRU8wiRLu5v4sHKAANuixLDnG16S2sFA/gKzBvZnemYn/+VIqkQEIGwNq9gEKQ6JtebGp2Abo3XaoOx+sxbq/WrraM7O3BnH4F4TWqm575ULF6JOKNZV2hKJ3sm/Sh+iHhHerapgAA==') center/cover no-repeat"/></picture><span>📸 @magiiic_bakery</span></a>
+    <a class="reveal" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer"><picture><source type="image/avif" srcset="assets/avif/panetone-embalado-pro-480.avif 480w, assets/avif/panetone-embalado-pro-800.avif 800w, assets/avif/panetone-embalado-pro-1000.avif 1000w" sizes="(max-width:680px) 92vw, 380px"/><source type="image/webp" srcset="assets/webp/panetone-embalado-pro-480.webp 480w, assets/webp/panetone-embalado-pro-800.webp 800w, assets/webp/panetone-embalado-pro-1000.webp 1000w" sizes="(max-width:680px) 92vw, 380px"/><img src="assets/webp/panetone-embalado-pro-800.webp" srcset="assets/webp/panetone-embalado-pro-480.webp 480w, assets/webp/panetone-embalado-pro-800.webp 800w, assets/webp/panetone-embalado-pro-1000.webp 1000w" sizes="(max-width:680px) 92vw, 380px" alt="Panetones trufados embalados para presente da Magic Bakery" data-i18n-alt="galEmbAlt" class="blur-up" width="800" height="1073" loading="lazy" decoding="async" style="background:url('data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwBQCdASoYACAAPu1eqE6ppKOiMBgMATAdiWQArDLjf1AM/53/guTPmfoO2ZCgPuAhxAIb/XwA/ox7Ck8kjNTbFFNYrP7IqhvJSfw99/x6x4OTOH42cDul+LHwOnICM3Zf7dDQV4fiIY4F+NfYb8YV/HwtK7WBdriYL8/ZClHf1JsOhAYyyMHZ6bXdCZEIzLQv0QAA') center/cover no-repeat"/></picture><span>📸 @magiiic_bakery</span></a>
+  </div>
+</div></section>
+
+<!-- EVENT QUOTE FORM (No backend -> WhatsApp) -->
+<section id="orcamento"><div class="wrap">
+  <p class="kicker reveal" data-i18n="budKicker">Orçamento personalizado</p>
+  <h2 class="reveal" data-i18n="budTitle">Quer um orçamento para evento ou festa?</h2>
+  <p class="sub reveal" data-i18n="budSub">Conte os detalhes do seu evento e receba uma mensagem prontinha para enviar à Nicky no WhatsApp — sem cadastro e sem demora.</p>
+  <form class="budget-card reveal" id="budgetForm" novalidate>
+    <div class="form-grid">
+      <div class="field">
+        <label for="budName" data-i18n="budName">Seu nome *</label>
+        <input id="budName" type="text" required autocomplete="name"/>
+        <span class="field-err" id="errBudName" role="alert"></span>
+      </div>
+      <div class="field">
+        <label for="budDate" data-i18n="budDate">Data do evento *</label>
+        <input id="budDate" type="date" required/>
+        <span class="field-err" id="errBudDate" role="alert"></span>
+      </div>
+      <div class="field">
+        <label for="budType" data-i18n="budType">Tipo de doce *</label>
+        <select id="budType" required></select>
+      </div>
+      <div class="field">
+        <label for="budGuests" data-i18n="budGuests">Nº de convidados *</label>
+        <input id="budGuests" type="number" min="1" max="1000" value="25" required/>
+        <span class="field-err" id="errBudGuests" role="alert"></span>
+      </div>
+    </div>
+    <div class="field">
+      <label for="budMessage" data-i18n="budMessage">Detalhes ou tema desejado</label>
+      <textarea id="budMessage"></textarea>
+    </div>
+    <button type="submit" class="btn btn-wa" style="width:100%">💬 <span data-i18n="budSubmit">Montar orçamento no WhatsApp</span></button>
+    <p class="form-status" id="budStatus" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq" class="sec-alt sec-tight"><div class="wrap">
+  <p class="kicker reveal" data-i18n="faqKicker">Dúvidas frequentes</p>
+  <h2 class="reveal" data-i18n="faqH2">Antes de encomendar</h2>
+  <p class="sub reveal" data-i18n="faqSub">O essencial, sem enrolação — e o restante a Nicky confirma com você no atendimento.</p>
+  <div class="faq">
+    <details class="reveal" open><summary data-i18n="faq1Q">Com quanta antecedência devo encomendar?</summary><p data-i18n="faq1P">A produção é artesanal e as fornadas são limitadas, então vale chamar o quanto antes para garantir a sua data. <a href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20consultar%20a%20agenda%20de%20encomendas%20da%20Magic%20Bakery" target="_blank" rel="noopener noreferrer">Chame no WhatsApp</a> e a Nicky confirma a disponibilidade com você.</p></details>
+    <details class="reveal"><summary data-i18n="faq2Q">Vocês entregam na minha região?</summary><p data-i18n="faq2P">Atendemos Curitiba e RMC. Retirada ou entrega é combinada no atendimento, do jeito que ficar melhor para você.</p></details>
+    <details class="reveal"><summary data-i18n="faq3Q">Como faço o pagamento?</summary><p data-i18n="faq3P">As formas de pagamento são combinadas e confirmadas no atendimento pelo WhatsApp, na hora de fechar a sua encomenda.</p></details>
+    <details class="reveal"><summary data-i18n="faq4Q">Tem pronta entrega ou é só por encomenda?</summary><p data-i18n="faq4P">Tudo é feito sob encomenda, com atendimento on-line e somente com hora marcada — é assim que cada doce sai fresquinho, feito especialmente para você.</p></details>
+    <details class="reveal"><summary data-i18n="faq5Q">O que posso encomendar na Magic Bakery?</summary><p data-i18n="faq5P">Bolos, tortas, doces, chocolates e muitas outras delícias — e, na estação, os panetones trufados artesanais. Tudo sob encomenda: conte a sua ideia no WhatsApp e a Nicky transforma em doce.</p></details>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="sec-tight"><div class="wrap">
+  <div class="final reveal">
+    <p class="script script-final" data-i18n="finalScript">Faça sua encomenda</p>
+    <h2 data-i18n="finalH2">Isso é apenas o começo 🧁</h2>
+    <p data-i18n="finalP">As fornadas são artesanais e limitadas. Chame agora, consulte valores e disponibilidade e encomende seus bolos, tortas, doces ou chocolates — depois é só esperar a magia chegar à sua mesa.</p>
+    <div class="row">
+      <a class="btn btn-wa" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20fazer%20uma%20encomenda%20na%20Magic%20Bakery%20%F0%9F%8E%84" target="_blank" rel="noopener noreferrer" data-i18n="finalBtnWa" data-i18n-href="waGeneric">💬 Pedir pelo WhatsApp</a>
+      <a class="btn btn-cta" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer" data-i18n="finalBtnIg">📸 Pedir pelo Instagram</a>
+      <button type="button" class="btn btn-ghost" id="pwaInstallBtn" style="display:none">📲 <span data-i18n="pwaInstall">Instalar app</span></button>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap fgrid">
+  <div data-i18n="footCol1"><strong class="strong-brown">Magic Bakery</strong> — Confeitaria Mágica por Nicole Müller<br/>Curitiba e RMC · Encomendas abertas · Somente com hora marcada</div>
+  <div>WhatsApp: <a href="https://wa.me/554195930627" target="_blank" rel="noopener noreferrer">+55 41 9593-0627</a><br/><span data-i18n="footEmail">E-mail:</span> <a href="mailto:nicolewm2001@gmail.com">nicolewm2001@gmail.com</a></div>
+  <div><span data-i18n="footAlso">Conheça também:</span><br/><a href="https://www.instagram.com/niiicky01" target="_blank" rel="noopener noreferrer">@niiicky01</a> · @niiickymakeup · @art_by_niiicky</div>
+</div>
+<div class="wrap"><p class="credits"><span data-i18n="creditsBy">Site feito por <strong>Hamilton Junior</strong></span><span class="sep" aria-hidden="true">·</span><a href="https://www.instagram.com/hamiltontrindade" target="_blank" rel="noopener noreferrer">Instagram @hamiltontrindade</a><span class="sep" aria-hidden="true">·</span><a href="https://wa.me/5511993461802" target="_blank" rel="noopener noreferrer">WhatsApp +55 11 99346-1802</a><span class="sep" aria-hidden="true">·</span><span data-i18n="rights">© 2026 Todos os direitos reservados</span></p><p class="greeting" data-i18n="greeting">Feliz Natal e um próspero Ano Novo</p><p class="verse" data-i18n="verse">&ldquo;Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos.&rdquo; — Provérbios 16:3</p></div><canvas id="fw" aria-hidden="true"></canvas></footer>
+
+<!-- Sticky Mobile/Desktop Action Bar -->
+<div class="sticky" role="region" aria-label="Atalhos rápidos">
+  <button class="sticky-music" id="btnMusicSticky" type="button" aria-pressed="false" title="Música de fundo" aria-label="Música de fundo" data-i18n-title="musicTitle" data-i18n-aria="musicTitle">
+    <svg class="ic-note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1.2"/><rect x="14" y="4" width="4" height="16" rx="1.2"/></svg>
+  </button>
+  <a class="btn btn-ghost btn-sm" id="stickyCartLink" href="#pedido" aria-label="0 — Abrir meu pedido">🛍️ <span id="stickyCartCount">0</span></a>
+  <a class="btn btn-wa btn-sm" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Quero%20fazer%20uma%20encomenda%20na%20Magic%20Bakery%20%F0%9F%A7%81" target="_blank" rel="noopener noreferrer" aria-label="Encomendar pelo WhatsApp" data-i18n-href="waSticky" data-i18n-aria="stickyBtnWaAria"><span class="sticky-emoji" aria-hidden="true">💬</span><span data-i18n="stickyBtnWa">WhatsApp</span></a>
+  <a class="btn btn-cta btn-sm" href="https://www.instagram.com/magiiic_bakery" target="_blank" rel="noopener noreferrer" aria-label="Encomendar pelo Instagram" data-i18n-aria="stickyBtnIgAria"><span class="sticky-emoji" aria-hidden="true">📷</span><span>Instagram</span></a>
+</div>
+
+<!-- Conversational Order Guide Widget -->
+<button type="button" class="chat-fab" id="chatFab" aria-expanded="false" aria-controls="chatPanel">🧁 <span data-i18n="openChatBtn">Guia rápido</span></button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-label="Guia Mágico de Encomenda">
+  <div class="chat-head">
+    <div><b data-i18n="chatTitle">Guia Mágico de Encomenda</b><small data-i18n="chatSub">5 perguntas rápidas · direto no WhatsApp</small></div>
+    <button type="button" class="chat-close" id="chatClose" aria-label="Fechar guia" data-i18n-aria="chatClose">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-foot">
+    <input type="text" id="chatInput" placeholder="Digite aqui..." data-i18n-placeholder="chatInputPlaceholder" aria-label="Resposta"/>
+    <button type="button" class="btn btn-cta btn-sm" id="chatSend" data-i18n="chatSend">Enviar</button>
+  </div>
+</div>
+
+<!-- Fullscreen Portfolio Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de foto">
+  <div class="lb-top">
+    <span class="lb-counter" id="lbCounter">1 / 8</span>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Fechar">✕</button>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Foto anterior" data-i18n-aria="folioPrev">‹</button>
+    <img id="lbImg" src="" alt=""/>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Próxima foto" data-i18n-aria="folioNext">›</button>
+  </div>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<!-- Fullscreen Stories Viewer -->
+<div class="story-modal" id="storyModal" role="dialog" aria-modal="true" aria-label="Destaques da Magic Bakery">
+  <div class="story-frame">
+    <div class="story-bars" id="storyBars"></div>
+    <div class="story-head">
+      <span id="storyTitle"></span>
+      <button type="button" class="story-close" id="storyClose" aria-label="Fechar destaque" data-i18n-aria="storyClose">✕</button>
+    </div>
+    <div class="story-media" id="storyMedia"></div>
+    <button type="button" class="story-tap story-tap-prev" id="storyPrevBtn" aria-label="Anterior" data-i18n-aria="storyPrev"></button>
+    <button type="button" class="story-tap story-tap-next" id="storyNextBtn" aria-label="Próximo" data-i18n-aria="storyNext"></button>
+    <div class="story-cap">
+      <p id="storyCapText"></p>
+      <a class="btn btn-wa btn-sm" href="https://wa.me/554195930627?text=Ol%C3%A1%2C%20Nicky!%20Vi%20os%20destaques%20da%20Magic%20Bakery%20e%20quero%20encomendar%20algo%20parecido%20%E2%9C%A8" target="_blank" rel="noopener noreferrer" data-i18n="storyCta">Quero encomendar parecido</a>
+    </div>
+  </div>
+</div>
+
+<!-- Toast & PWA update banner -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="pwa-banner" id="pwaBanner" role="status" aria-live="polite">
+  <span data-i18n="pwaUpdate">Nova versão disponível!</span>
+  <button type="button" class="btn btn-cta btn-sm" id="pwaReloadBtn" data-i18n="pwaReload">Atualizar</button>
+</div>
+
+<!-- Non-blocking Motion Loader (loads Lenis + GSAP + ScrollTrigger + SplitText after paint) -->
+<script>
+(function(){
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  function loadSeq(list,done){var i=0;function next(){if(i>=list.length){if(done)done();return;}var s=document.createElement('script');s.src=list[i++];s.defer=true;s.onload=next;s.onerror=next;document.head.appendChild(s);}next();}
+  window.addEventListener('load',function(){
+    var go=function(){loadSeq(['assets/vendor/lenis.min.js','assets/vendor/gsap.min.js','assets/vendor/CustomEase.min.js','assets/vendor/ScrollTrigger.min.js','assets/vendor/SplitText.min.js'],function(){if(window.__initMotionNow)window.__initMotionNow();});};
+    if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:1200});
+    else setTimeout(go,200);
+  });
+})();
+</script>
+<!-- Minified App Bundle (data.js + i18n-orig.js + app.js) -->
+<script defer src="assets/app.min.js?v=eeedfab2"></script>
+</body>
+</html>
