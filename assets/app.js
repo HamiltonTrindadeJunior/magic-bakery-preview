@@ -227,11 +227,9 @@
       var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(buildLights, 220); }, { passive: true });
     }
 
-    if (prefersReduced) return;
-
-    // Gentle snow canvas (desktop only to keep mobile Lighthouse 90+, pauses when tab hidden)
+    // Gentle snow canvas (desktop only & honors prefers-reduced-motion)
     var snow = document.getElementById('snowCanvas');
-    if (snow && window.innerWidth >= 760) {
+    if (!prefersReduced && snow && window.innerWidth >= 760) {
       var sctx = snow.getContext('2d');
       var sw = 0, sh = 0, flakes = [];
       function sizeSnow() {
@@ -271,7 +269,8 @@
       setTimeout(startSnow, 2500);
     }
 
-    // Footer fireworks (visible bursts, lazy when footer nears screen, honors prefers-reduced-motion)
+    // Footer fireworks (#fw) — EXCEÇÃO deliberada a prefers-reduced-motion (decisão do Hamilton 23/12, igual ao bolo 3D 22/12).
+    // Disparo leve e curto quando o rodapé entra em tela.
     var fw = document.getElementById('fw');
     if (fw && 'IntersectionObserver' in window) {
       var ctx = fw.getContext('2d');

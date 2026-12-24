@@ -28,14 +28,14 @@
 .bulb i{display:block;width:8px;height:11px;margin-top:2px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 8px var(--c);animation:twinkle 1.8s ease-in-out var(--d) infinite alternate}
 @keyframes twinkle{0%{opacity:.52;transform:scale(.92)}100%{opacity:1;transform:scale(1.06)}}
 
-/* Santa hats — full shape, zero clipping in header, hero logo, and About */
+/* Santa hats — seated snugly on the top rim of each circular logo (zero gap, zero clipping) */
 .svg-defs{position:absolute;width:0;height:0;overflow:hidden}
-.santa-hat{position:absolute;pointer-events:none;overflow:visible;filter:drop-shadow(0 3px 6px rgba(0,0,0,.22));z-index:6}
-.hat-logo{width:30px;height:24px;top:-11px;left:22px;transform:rotate(-16deg)}
-.hat-hero{width:48px;height:38px;top:-20px;right:-10px;transform:rotate(18deg)}
-.hat-about{width:54px;height:42px;top:-20px;left:-12px;transform:rotate(-16deg);z-index:5}
+.santa-hat{position:absolute;pointer-events:none;overflow:visible;filter:drop-shadow(0 2px 4px rgba(0,0,0,.20));z-index:8;transform-origin:center bottom}
+.hat-logo{width:30px;height:24px;top:-12px;left:0px;transform:rotate(-24deg)}
+.hat-hero{width:48px;height:38px;top:-16px;right:-2px;transform:rotate(22deg)}
+.hat-about{width:54px;height:42px;top:-18px;left:-6px;transform:rotate(-20deg);z-index:5}
 .logo{overflow:visible}
-.hero-logo-corner{position:absolute;top:24px;right:24px;width:78px;height:78px;border-radius:50%;background:var(--bg);border:3px solid var(--gold2);box-shadow:0 10px 26px rgba(92,51,23,.26);padding:2px;z-index:6;overflow:visible}
+.hero-logo-corner{position:absolute;top:28px;right:24px;width:76px;height:76px;border-radius:50%;background:var(--bg);border:3px solid var(--gold2);box-shadow:0 10px 26px rgba(92,51,23,.26);padding:2px;z-index:6;overflow:visible}
 .hero-logo-corner img{width:100%;height:100%;object-fit:contain;border-radius:50%;display:block}
 
 /* Rotating circular brand seal (sits cleanly inside hero photo corner, never overlaps footer CTA) */
@@ -47,8 +47,8 @@
 .brand-seal-core{position:absolute;inset:0;display:grid;place-items:center;font-size:1.4rem}
 @keyframes sealSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 
-/* Reading progress */
-.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,var(--gold),var(--cta),var(--pink))}
+/* Reading progress (always ABOVE the fixed header!) */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:120;background:linear-gradient(90deg,var(--gold),var(--cta),var(--pink))}
 
 /* Blurred progressive images (blur-up) — crisp transition, zero stuck blur */
 img.blur-up{transition:filter .35s ease}
@@ -439,7 +439,7 @@ footer a{color:var(--brown);font-weight:800;text-underline-offset:3px}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto!important}
   .bulb i{animation:none!important}
-  #snowCanvas,#fw{display:none!important}
+  #snowCanvas{display:none!important}
   .reveal{opacity:1!important;transform:none!important;transition:none!important}
   .card,.step,.folio-thumb,.opt-chip,.btn{transition:none!important}
 }
@@ -548,10 +548,10 @@ section h2{
 [data-theme="dark"] .idx-price{color:var(--gold2)}
 .idx-arrow{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:900;transition:transform .3s var(--ease-bakery-out),background .25s,color .25s}
 .idx-row:hover .idx-arrow{background:var(--cta);color:#fff;border-color:var(--cta);transform:rotate(-45deg)}
-.idx-float-preview{position:fixed;top:0;left:0;width:230px;height:175px;border-radius:18px;overflow:hidden;pointer-events:none;z-index:85;opacity:0;transform:translate(-50%,-50%) scale(.84);box-shadow:0 22px 54px rgba(29,17,8,.38);border:2px solid var(--gold2);transition:opacity .28s var(--ease-bakery-out),transform .28s var(--ease-bakery-out)}
+.idx-float-preview{position:fixed;top:0;left:0;width:240px;height:180px;border-radius:18px;overflow:hidden;pointer-events:none;z-index:150;opacity:0;transform:translate(-50%,-50%) scale(.88);background:var(--surface);box-shadow:0 22px 54px rgba(29,17,8,.42);border:2px solid var(--gold2);transition:opacity .22s ease,transform .22s ease}
 .idx-float-preview.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .idx-float-preview img{width:100%;height:100%;object-fit:cover;display:block}
-@media (hover:none),(pointer:coarse){.idx-float-preview{display:none!important}}
+@media (hover:none){.idx-float-preview{display:none!important}}
 
 /* 19. Ambient Video-Texture Band (live kitchen loop, pauses off-screen) */
 .video-texture-band{position:relative;min-height:360px;display:flex;align-items:center;overflow:hidden;background:#1a0e06;color:#FFF8E7;border-block:1px solid var(--line)}
