@@ -425,6 +425,22 @@
     return deliveryInfo.status === 'ok' ? deliveryInfo.feeBRL : 0;
   }
 
+  function formatProductPriceLine(prod) {
+    var suffix = prod.id === 'doces-chocolates' ? ' · 80 g' : '';
+    if (currentLang === 'pt') return 'A partir de R$ ' + prod.priceBRL + suffix;
+    var prefix = currentLang === 'en' ? 'From ' : 'Desde ';
+    return prefix + fmtMoney(prod.priceBRL) + suffix;
+  }
+
+  function renderProductPrices() {
+    document.querySelectorAll('[data-price-id]').forEach(function (el) {
+      var pid = el.getAttribute('data-price-id');
+      var prod = D.products.find(function (x) { return x.id === pid; });
+      if (!prod) return;
+      el.textContent = formatProductPriceLine(prod);
+    });
+  }
+
   function renderCatalog() {
     var box = document.getElementById('miniCatalog');
     if (!box) return;
@@ -1190,6 +1206,7 @@
       btnLang.setAttribute('title', NEXT[lang].title);
       btnLang.setAttribute('aria-label', CODE[lang] + ' — ' + NEXT[lang].aria);
     }
+    renderProductPrices();
     renderCatalog();
     renderCart();
     renderCalendar();
@@ -1264,7 +1281,7 @@
   function hydrateWidgets() {
     if (hydrateDone) return;
     hydrateDone = true;
-    var tasks = [renderCart, renderStoryRings, renderCatalog, renderCalendar, fillBudgetTypes];
+    var tasks = [renderProductPrices, renderCart, renderStoryRings, renderCatalog, renderCalendar, fillBudgetTypes];
     tasks.forEach(function (fn, idx) {
       setTimeout(function () { try { fn(); } catch (e) {} }, idx * 55);
     });
