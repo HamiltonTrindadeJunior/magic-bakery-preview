@@ -34,33 +34,42 @@
     });
   }
 
-  /* 25. Stripe-style Live Counter ("bolos e doces entregues") */
+  /* 25. Click-based Order Counter (real base = 30, NO timer; +1 on order CTA click, persisted in localStorage) */
   var kpiEl = document.getElementById('kpiLiveCount');
-  if (kpiEl && D.liveCounter) {
-    function calcCount() {
-      var days = Math.max(0, (Date.now() - D.liveCounter.baseYearMs) / 86400000);
-      return Math.floor(D.liveCounter.baseDelivered + days * D.liveCounter.cakesPerDay);
-    }
-    var curVal = calcCount();
-    function paintCount(val, pulse) {
-      var l = lang() === 'en' ? 'en-US' : lang() === 'es' ? 'es-ES' : 'pt-BR';
-      try { kpiEl.textContent = new Intl.NumberFormat(l).format(val) + '+'; }
-      catch (e) { kpiEl.textContent = val + '+'; }
-      if (pulse && !prefersReduced) {
-        kpiEl.classList.remove('tick');
-        void kpiEl.offsetWidth;
-        kpiEl.classList.add('tick');
-      }
-    }
-    paintCount(curVal, false);
-    if (!prefersReduced) {
-      setInterval(function () {
-        if (document.hidden) return;
-        curVal += 1;
-        paintCount(curVal, true);
-      }, D.liveCounter.incrementIntervalMs || 14000);
+  var CLICK_KEY = 'mb-order-clicks-v1';
+  var baseDelivered = (D.liveCounter && D.liveCounter.baseDelivered != null) ? Number(D.liveCounter.baseDelivered) : 30;
+  var storedClicks = 0;
+  try { storedClicks = Math.max(0, parseInt(localStorage.getItem(CLICK_KEY) || '0', 10) || 0); } catch (e) {}
+
+  function paintCount(val, pulse) {
+    if (!kpiEl) return;
+    var l = lang() === 'en' ? 'en-US' : lang() === 'es' ? 'es-ES' : 'pt-BR';
+    try { kpiEl.textContent = new Intl.NumberFormat(l).format(val) + '+'; }
+    catch (e) { kpiEl.textContent = val + '+'; }
+    if (pulse && !prefersReduced) {
+      kpiEl.classList.remove('tick');
+      void kpiEl.offsetWidth;
+      kpiEl.classList.add('tick');
     }
   }
+  function bumpOrderCounter() {
+    storedClicks += 1;
+    try { localStorage.setItem(CLICK_KEY, String(storedClicks)); } catch (e) {}
+    paintCount(baseDelivered + storedClicks, true);
+  }
+  window.__mbBumpOrderCounter = bumpOrderCounter;
+  paintCount(baseDelivered + storedClicks, false);
+
+  // Increment +1 ONLY when visitor clicks an order CTA (never author credits, never timer)
+  var ORDER_CTA_SEL = 'a[href*="wa.me/554195930627"], a[href*="instagram.com/magiiic_bakery"], [data-quick-add], [data-add-prod]';
+  document.addEventListener('click', function (e) {
+    var target = e.target && e.target.closest ? e.target.closest(ORDER_CTA_SEL) : null;
+    if (!target) return;
+    // Double-check against author credit links
+    var href = target.getAttribute('href') || '';
+    if (href.indexOf('5511993461802') !== -1 || href.indexOf('hamiltontrindade') !== -1) return;
+    bumpOrderCounter();
+  }, { passive: true });
 
   /* 22. Velocity-Reactive Marquee (skews proportionally to scroll speed) */
   var marqueeInner = document.getElementById('marqueeInner');
@@ -118,38 +127,25 @@
       c.addEventListener('click', function () { setStep(i); });
     });
 
-    // ScrollTrigger pinned storytelling (Apple-style)
+    // Lightweight native scroll progress driving storytelling layers (zero GSAP payload!)
     function bindST() {
-      if (!window.gsap || !window.ScrollTrigger) {
-        // Light fallback using scroll position
-        window.addEventListener('scroll', function () {
-          var r = sec.getBoundingClientRect();
-          if (r.top < window.innerHeight * 0.85 && r.bottom > 0) {
-            var p = Math.max(0, Math.min(1, (window.innerHeight * 0.7 - r.top) / (r.height * 0.85)));
-            setStep(Math.min(3, Math.floor(p * 4)));
-          }
-        }, { passive: true });
-        return;
-      }
-      registerCustomEasings();
-      window.gsap.registerPlugin(window.ScrollTrigger);
-      window.ScrollTrigger.create({
-        trigger: sec,
-        start: 'top 18%',
-        end: '+=55%',
-        scrub: 0.4,
-        onUpdate: function (self) {
-          var step = Math.min(3, Math.floor(self.progress * 3.99));
+      function onScroll() {
+        var r = sec.getBoundingClientRect();
+        if (r.top < window.innerHeight * 0.9 && r.bottom > 0) {
+          var p = Math.max(0, Math.min(1, (window.innerHeight * 0.72 - r.top) / (r.height * 0.85)));
+          var step = Math.min(3, Math.floor(p * 3.99));
           setStep(step);
           var stack = document.getElementById('stCakeStack');
           if (stack) {
-            var ry = -16 + self.progress * 32;
+            var ry = -14 + p * 28;
             stack.style.transform = 'rotateX(16deg) rotateY(' + ry.toFixed(1) + 'deg)';
           }
         }
-      });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
     }
-    setTimeout(bindST, 900);
+    bindST();
   }
   initStorytelling();
 
@@ -199,11 +195,9 @@
 
     function getCursorText(el) {
       if (!el) return '';
-      if (el.closest('#cfgCanvas')) return u().curDrag;
       if (el.closest('.folio-thumb, .car-slide')) return u().curZoom;
       if (el.closest('.idx-row, .story-ring-btn')) return u().curView;
-      if (el.closest('#configurador .opt-chip, a[href="#configurador"]')) return u().curBuild;
-      if (el.closest('a[href*="wa.me"], #btnSendOrderWa, #cfgOrderBtn, [data-quick-add]')) return u().curOrder;
+      if (el.closest('a[href*="wa.me/554195930627"], #btnSendOrderWa, [data-quick-add], [data-add-prod]')) return u().curOrder;
       return '';
     }
     document.addEventListener('pointerover', function (e) {
@@ -220,37 +214,77 @@
     }, { passive: true });
   }
 
-  /* 21. Obys-style Index Menu List with Floating Tilted Image Preview */
+  /* 21. Obys-style Index Menu List with preloaded Floating Tilted Image Preview (child of <body>) */
   var idxPreview = document.getElementById('idxFloatPreview');
   var idxImg = idxPreview ? idxPreview.querySelector('img') : null;
   var canHover = window.matchMedia && window.matchMedia('(hover: hover)').matches;
   if (canHover && idxPreview && idxImg) {
-    var px = 0, py = 0, ptx = 0, pty = 0, lastPx = 0, idxVisible = false;
-    document.querySelectorAll('.idx-row').forEach(function (row) {
-      row.addEventListener('mouseenter', function () {
-        var src = row.getAttribute('data-preview');
-        if (src) { idxImg.src = src; idxPreview.classList.add('show'); idxVisible = true; }
+    // Ensure preview lives directly under <body>, outside any content-visibility section
+    if (idxPreview.parentElement !== document.body) document.body.appendChild(idxPreview);
+
+    // Preload all row preview images once in background so hover swaps instantaneously without flicker
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.idx-row'));
+    var preloaded = {};
+    function preloadPreviews() {
+      rows.forEach(function (r) {
+        var s = r.getAttribute('data-preview');
+        if (!s || preloaded[s]) return;
+        var im = new Image();
+        im.decoding = 'async';
+        im.src = s;
+        preloaded[s] = im;
+      });
+    }
+    setTimeout(preloadPreviews, 600);
+
+    var px = 0, py = 0, ptx = 0, pty = 0, lastPx = 0, idxVisible = false, activeSrc = '';
+    function swapPreview(src) {
+      if (!src || src === activeSrc) return;
+      activeSrc = src;
+      var cached = preloaded[src];
+      if (cached && cached.complete && cached.naturalWidth > 0) {
+        idxImg.src = src;
+      } else {
+        var loader = cached || new Image();
+        loader.onload = function () { if (activeSrc === src) idxImg.src = src; };
+        if (!loader.src) loader.src = src;
+        preloaded[src] = loader;
+      }
+    }
+
+    rows.forEach(function (row) {
+      row.addEventListener('mouseenter', function (e) {
+        ptx = e.clientX; pty = e.clientY;
+        if (!idxVisible) { px = ptx; py = pty; lastPx = ptx; }
+        idxPreview.style.left = ptx + 'px';
+        idxPreview.style.top = pty + 'px';
+        swapPreview(row.getAttribute('data-preview'));
+        idxPreview.classList.add('show');
+        idxVisible = true;
       });
       row.addEventListener('mouseleave', function () {
-        idxPreview.classList.remove('show'); idxVisible = false;
+        idxPreview.classList.remove('show');
+        idxVisible = false;
       });
     });
+
     window.addEventListener('mousemove', function (e) {
       ptx = e.clientX; pty = e.clientY;
       if (prefersReduced && idxVisible) {
-        idxPreview.style.left = ptx + 'px';
+        idxPreview.style.left = (ptx + 120) + 'px';
         idxPreview.style.top = pty + 'px';
         idxPreview.style.transform = 'translate(-50%,-50%) scale(1)';
       }
     }, { passive: true });
+
     if (!prefersReduced) {
       (function loopIdx() {
         if (idxVisible) {
-          px += (ptx - px) * 0.16;
-          py += (pty - py) * 0.16;
-          var tilt = Math.max(-9, Math.min(9, (px - lastPx) * 0.45));
+          px += (ptx - px) * 0.18;
+          py += (pty - py) * 0.18;
+          var tilt = Math.max(-8, Math.min(8, (px - lastPx) * 0.4));
           lastPx = px;
-          idxPreview.style.left = px.toFixed(1) + 'px';
+          idxPreview.style.left = (px + 135).toFixed(1) + 'px';
           idxPreview.style.top = py.toFixed(1) + 'px';
           idxPreview.style.transform = 'translate(-50%,-50%) rotate(' + tilt.toFixed(2) + 'deg) scale(1)';
         }
@@ -312,10 +346,8 @@
       var txtEl = el.querySelector('.hn-txt');
       if (txtEl && D.handNotes[idx]) txtEl.textContent = loc(D.handNotes[idx]);
     });
-    if (kpiEl && D.liveCounter) {
-      var l = lang() === 'en' ? 'en-US' : lang() === 'es' ? 'es-ES' : 'pt-BR';
-      var raw = parseInt(String(kpiEl.textContent).replace(/\D/g, ''), 10) || D.liveCounter.baseDelivered;
-      try { kpiEl.textContent = new Intl.NumberFormat(l).format(raw) + '+'; } catch (e) {}
+    if (kpiEl) {
+      paintCount(baseDelivered + storedClicks, false);
     }
   }
   syncAdendoLang();

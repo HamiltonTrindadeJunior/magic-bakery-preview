@@ -1,5 +1,5 @@
 /* Magic Bakery — Single Editable Data Store & Config
- * Edite apenas este arquivo para alterar produtos, preços do bolo 3D,
+ * Edite apenas este arquivo para alterar produtos,
  * áreas/taxas de entrega, datas lotadas ou destaques (stories).
  */
 window.MAGIC_DATA = {
@@ -92,45 +92,6 @@ window.MAGIC_DATA = {
     }
   ],
 
-  /* Preços-base editáveis do configurador 3D ("Monte seu Bolo") */
-  cakeConfig: {
-    basePriceBRL: 95,
-    sizes: [
-      { id: 'p', slices: 10, cm: 15, addBRL: 0, label: { pt: 'P · 15 cm (~10 fatias)', en: 'S · 15 cm (~10 slices)', es: 'P · 15 cm (~10 porciones)' } },
-      { id: 'm', slices: 20, cm: 20, addBRL: 65, label: { pt: 'M · 20 cm (~20 fatias)', en: 'M · 20 cm (~20 slices)', es: 'M · 20 cm (~20 porciones)' } },
-      { id: 'g', slices: 35, cm: 25, addBRL: 145, label: { pt: 'G · 25 cm (~35 fatias)', en: 'L · 25 cm (~35 slices)', es: 'G · 25 cm (~35 porciones)' } }
-    ],
-    tiers: [
-      { count: 1, addBRL: 0, label: { pt: '1 andar', en: '1 tier', es: '1 piso' } },
-      { count: 2, addBRL: 110, label: { pt: '2 andares', en: '2 tiers', es: '2 pisos' } },
-      { count: 3, addBRL: 240, label: { pt: '3 andares', en: '3 tiers', es: '3 pisos' } }
-    ],
-    coatings: [
-      { id: 'chocolate', color: '#3B1D0E', glaze: '#241006', drip: true, swatch: '#4B2412', addBRL: 0, label: { pt: 'Chocolate', en: 'Chocolate', es: 'Chocolate' } },
-      { id: 'morango', color: '#F09BB0', glaze: '#D95F81', drip: true, swatch: '#E97797', addBRL: 15, label: { pt: 'Morango', en: 'Strawberry', es: 'Fresa' } },
-      { id: 'baunilha', color: '#FFF3DC', glaze: '#F4DFB6', drip: false, swatch: '#F5E4C3', addBRL: 0, label: { pt: 'Baunilha', en: 'Vanilla', es: 'Vainilla' } },
-      { id: 'redvelvet', color: '#8F1D2C', glaze: '#FFF4E6', drip: true, swatch: '#9E1F30', addBRL: 25, label: { pt: 'Red Velvet', en: 'Red Velvet', es: 'Red Velvet' } }
-    ],
-    batters: [
-      { id: 'chocolate', addBRL: 0, color: '#5C3317', label: { pt: 'Massa de Chocolate', en: 'Chocolate sponge', es: 'Bizcocho de chocolate' } },
-      { id: 'baunilha', addBRL: 0, color: '#D9A14A', label: { pt: 'Massa de Baunilha', en: 'Vanilla sponge', es: 'Bizcocho de vainilla' } },
-      { id: 'redvelvet', addBRL: 20, color: '#8F1D2C', label: { pt: 'Massa Red Velvet', en: 'Red Velvet sponge', es: 'Bizcocho Red Velvet' } },
-      { id: 'cenoura', addBRL: 10, color: '#D97B29', label: { pt: 'Massa de Cenoura', en: 'Carrot sponge', es: 'Bizcocho de zanahoria' } }
-    ],
-    fillings: [
-      { id: 'brigadeiro', addBRL: 0, label: { pt: 'Brigadeiro cremoso', en: 'Creamy brigadeiro', es: 'Brigadeiro cremoso' } },
-      { id: 'ninho-morango', addBRL: 25, label: { pt: 'Ninho com morango', en: 'Milk cream & strawberry', es: 'Crema de leche y fresa' } },
-      { id: 'doce-leite', addBRL: 15, label: { pt: 'Doce de leite artesanal', en: 'Artisanal dulce de leche', es: 'Dulce de leche artesanal' } },
-      { id: 'pistache', addBRL: 45, label: { pt: 'Pistache crocante', en: 'Crunchy pistachio', es: 'Pistacho crujiente' } },
-      { id: 'frutas-vermelhas', addBRL: 30, label: { pt: 'Frutas vermelhas', en: 'Red berries', es: 'Frutos rojos' } }
-    ],
-    toppers: [
-      { id: 'cerejas-ouro', addBRL: 15, label: { pt: 'Cerejas frescas', en: 'Fresh cherries', es: 'Cerezas frescas' } },
-      { id: 'morangos', addBRL: 25, label: { pt: 'Morangos frescos', en: 'Fresh strawberries', es: 'Fresas frescas' } },
-      { id: 'brigadeiros', addBRL: 30, label: { pt: 'Brigadeiros gourmet', en: 'Gourmet brigadeiros', es: 'Brigadeiros gourmet' } }
-    ]
-  },
-
   /* Área de entrega Curitiba e RMC (editável) — taxas estimadas em R$ */
   deliveryZones: {
     defaultCuritibaFeeBRL: 22,
@@ -164,55 +125,34 @@ window.MAGIC_DATA = {
     fewSlotsDates: ['2026-12-26', '2026-12-28', '2026-12-29', '2026-12-30', '2027-01-02']
   },
 
-  /* Destaques verticais (estilo Stories) no topo do portfólio */
+  /* Destaques verticais (estilo Stories) no topo do portfólio — 2 categorias finais */
   stories: [
     {
-      id: 'casamentos',
+      id: 'eventos',
       cover: 'assets/webp/bolo-chocolate-pro-480.webp',
-      title: { pt: 'Casamentos', en: 'Weddings', es: 'Bodas' },
+      title: { pt: 'Eventos comemorativos (festas)', en: 'Celebration events (parties)', es: 'Eventos conmemorativos (fiestas)' },
       slides: [
         { img: 'assets/webp/bolo-chocolate-pro-800.webp', caption: { pt: 'Bolos de celebração sob medida, com acabamento artesanal', en: 'Custom celebration cakes with artisanal finish', es: 'Pasteles de celebración a medida, acabado artesanal' } },
-        { img: 'assets/webp/docinhos-pro-800.webp', caption: { pt: 'Docinhos gourmet que encantam a mesa de doces', en: 'Gourmet sweets that steal the dessert table', es: 'Dulces gourmet que enamoran la mesa dulce' } }
-      ]
-    },
-    {
-      id: 'aniversarios',
-      cover: 'assets/webp/cheesecake-frutas-vermelhas-pro-480.webp',
-      title: { pt: 'Aniversários', en: 'Birthdays', es: 'Cumpleaños' },
-      slides: [
+        { img: 'assets/webp/docinhos-pro-800.webp', caption: { pt: 'Docinhos gourmet que encantam a mesa de doces', en: 'Gourmet sweets that steal the dessert table', es: 'Dulces gourmet que enamoran la mesa dulce' } },
         { img: 'assets/webp/cheesecake-frutas-vermelhas-pro-800.webp', caption: { pt: 'Cheesecake de frutas vermelhas — leve e marcante', en: 'Red berry cheesecake — light and unforgettable', es: 'Cheesecake de frutos rojos — ligero e inolvidable' } },
-        { img: 'assets/webp/bolo-chocolate-pro-800.webp', caption: { pt: 'Bolo de chocolate artesanal para celebrar aniversários', en: 'Artisanal chocolate cake for birthday celebrations', es: 'Pastel de chocolate artesanal para celebrar cumpleaños' } },
         { img: 'assets/webp/cookies-gotas-pro-800.webp', caption: { pt: 'Cookies dourados recheados de gotas de chocolate', en: 'Golden cookies packed with chocolate chips', es: 'Cookies doradas llenas de chispas de chocolate' } }
       ]
     },
     {
-      id: 'chocotones',
+      id: 'sazonais',
       cover: 'assets/webp/panetone-cobertura-pro-480.webp',
-      title: { pt: 'Chocotones', en: 'Panettones', es: 'Panettones' },
+      title: { pt: 'Sazonais', en: 'Seasonal', es: 'De temporada' },
       slides: [
         { img: 'assets/webp/panetone-cobertura-pro-800.webp', caption: { pt: 'Panetone Trufado com Cobertura — o favorito de Natal', en: 'Truffle Panettone with Glaze — Christmas favorite', es: 'Panettone Trufado con Cobertura — favorito de Navidad' } },
         { img: 'assets/webp/panetone-gotas-pro-800.webp', caption: { pt: 'Clássico com gotas de chocolate, massa macia e dourada', en: 'Classic chocolate chip, soft golden dough', es: 'Clásico con chispas de chocolate, masa suave' } },
         { img: 'assets/webp/panetone-embalado-pro-800.webp', caption: { pt: 'Embalagem presenteável pronta para encantar', en: 'Gift-ready packaging made to delight', es: 'Empaque listo para regalar y emocionar' } }
       ]
-    },
-    {
-      id: 'bastidores',
-      cover: 'assets/webp/chocolate-dubai-cortado-pro-480.webp',
-      title: { pt: 'Bastidores', en: 'Behind Scenes', es: 'Detrás' },
-      slides: [
-        { img: 'assets/webp/chocolate-dubai-cortado-pro-800.webp', caption: { pt: 'Por dentro do Chocolate de Dubai: pistache crocante', en: 'Inside Dubai Chocolate: crunchy pistachio filling', es: 'Por dentro del Chocolate de Dubái: pistacho crujiente' } },
-        { img: 'assets/webp/bolacha-chocolate-pro-800.webp', caption: { pt: 'Fornadas fresquinhas saindo da cozinha da Nicky', en: 'Fresh batches straight from Nicky’s kitchen', es: 'Horneadas frescas desde la cocina de Nicky' } },
-        { type: 'video', src: 'assets/video-cozinha.mp4', poster: 'assets/webp/panetone-cobertura-pro-800.webp', caption: { pt: 'Mão na massa: preparo 100% artesanal em Curitiba', en: 'Hands-on: 100% artisanal baking in Curitiba', es: 'Manos a la obra: repostería 100% artesanal' } }
-      ]
     }
   ],
 
-  /* Contador ao vivo estilo Stripe (EDITÁVEL — número-base demonstrativo até Nicole confirmar o total real) */
+  /* Contador de pedidos entregues (base real = 30; sobe +1 por clique em CTA de encomenda, salvo em localStorage) */
   liveCounter: {
-    baseDelivered: 1248,
-    baseYearMs: Date.parse('2026-12-01T00:00:00-03:00'),
-    cakesPerDay: 4.5, // ritmo suave de demonstração (bolos/dia)
-    incrementIntervalMs: 14000, // pulso sutil visual a cada 14s
+    baseDelivered: 30
   },
 
   /* Anotações manuscritas únicas sobre fotos do portfólio (toque humano Awwwards) */
@@ -228,33 +168,14 @@ window.MAGIC_DATA = {
   ui: {
     pt: {
       skipLink: 'Ir para o conteúdo principal',
-      stageHint: 'Arraste para girar · Role ou use +/− para zoom',
-      cakeReset: 'Centralizar',
-      cakeCustomizeCta: 'Personalizar bolo e ver preço ↓',
-      cakeQuickLabel: 'Cobertura:',
       sealText: 'MAGIC BAKERY • CURITIBA • FEITO À MÃO • ',
-      cfgKicker: 'Configurador 3D ao vivo',
-      cfgTitle: 'Monte seu Bolo Mágico',
-      cfgSub: 'Gire em 3D, escolha cada detalhe e veja o valor estimado na hora. Depois, é só enviar direto para o pedido no WhatsApp.',
-      cfgCoating: 'Cobertura',
-      cfgTiers: 'Andares',
-      cfgSize: 'Tamanho',
-      cfgBatter: 'Massa',
-      cfgFilling: 'Recheio',
-      cfgTopper: 'Topo',
-      cfgTotalLabel: 'Valor estimado',
-      cfgOrderBtn: 'Encomendar este bolo',
-      cfgAddCartBtn: 'Adicionar ao carrinho',
-      cfgAddedToast: 'Bolo personalizado adicionado ao pedido!',
-      cfgNote: 'Estimativa base — decoração artística complexa é confirmada pela Nicky no WhatsApp.',
-      fallbackMsg: 'Visualização 3D indisponível neste aparelho — veja nossas fotos reais no portfólio!',
       addToOrder: 'Adicionar ao pedido',
       ordKicker: 'Encomenda sem sair da página',
       ordTitle: 'Monte seu Pedido & Confira a Entrega',
       ordSub: 'Adicione seus doces favoritos, consulte a taxa de entrega pelo CEP, escolha uma data disponível e envie tudo formatado no WhatsApp.',
       ordCatalog: 'Catálogo rápido',
       ordCart: 'Seu pedido',
-      ordEmpty: 'Seu carrinho ainda está vazio. Adicione um doce ou configure seu bolo 3D!',
+      ordEmpty: 'Seu carrinho ainda está vazio. Adicione um doce acima!',
       ordCepTitle: 'Consulta de entrega por CEP',
       ordCepPlaceholder: 'Ex: 80010-000',
       ordCepBtn: 'Consultar',
@@ -321,11 +242,10 @@ window.MAGIC_DATA = {
       pwaReload: 'Atualizar',
       cartBadgeAria: 'Abrir meu pedido',
       openChatBtn: 'Guia rápido',
-      navConfig: 'Monte seu Bolo',
       navOrder: 'Pedido',
-      heroPrimaryCta: 'Montar meu bolo',
+      heroPrimaryCta: 'Fazer minha encomenda',
       heroSecondaryCta: 'Ver os produtos ↓',
-      kpiDelivered: 'bolos e doces entregues',
+      kpiDelivered: 'pedidos entregues',
       kpiHandmade: 'artesanal e fresco',
       kpiRating: 'avaliações de clientes',
       marqueeItems: 'MAGIC BAKERY • CURITIBA & RMC • FEITO À MÃO • CHOCOLATE DE DUBAI • PANETONES TRUFADOS • ',
@@ -348,39 +268,21 @@ window.MAGIC_DATA = {
       vtexCta: 'Conhecer a história da Nicky',
       curView: 'Ver',
       curZoom: 'Ampliar',
-      curBuild: 'Montar',
       curOrder: 'Pedir',
-      curDrag: 'Arrastar'
+      igOpenBtn: 'Abrir no Instagram',
+      igQrAlt: 'QR Code para o Instagram @magiiic_bakery',
+      igQrHint: 'Aponte a câmera do celular para acessar o perfil'
     },
     en: {
       skipLink: 'Skip to main content',
-      stageHint: 'Drag to rotate · Scroll or use +/− to zoom',
-      cakeReset: 'Reset view',
-      cakeCustomizeCta: 'Customize cake & see price ↓',
-      cakeQuickLabel: 'Frosting:',
       sealText: 'MAGIC BAKERY • CURITIBA • HANDMADE • ',
-      cfgKicker: 'Live 3D Configurator',
-      cfgTitle: 'Build Your Magic Cake',
-      cfgSub: 'Spin in 3D, customize every detail, and see the estimated price live. Send your dream cake straight to WhatsApp.',
-      cfgCoating: 'Frosting',
-      cfgTiers: 'Tiers',
-      cfgSize: 'Size',
-      cfgBatter: 'Sponge',
-      cfgFilling: 'Filling',
-      cfgTopper: 'Topper',
-      cfgTotalLabel: 'Estimated price',
-      cfgOrderBtn: 'Order this cake',
-      cfgAddCartBtn: 'Add to cart',
-      cfgAddedToast: 'Custom cake added to your order!',
-      cfgNote: 'Base estimate — intricate artistic decoration is confirmed by Nicky on WhatsApp.',
-      fallbackMsg: '3D view unavailable on this device — explore our real photos in the portfolio!',
       addToOrder: 'Add to order',
       ordKicker: 'Order on this page',
       ordTitle: 'Build Your Order & Check Delivery',
       ordSub: 'Add your favorite treats, check delivery by Brazilian postal code (CEP), pick an available date, and send it formatted to WhatsApp.',
       ordCatalog: 'Quick catalog',
       ordCart: 'Your order',
-      ordEmpty: 'Your cart is empty. Add a sweet treat or customize your 3D cake!',
+      ordEmpty: 'Your cart is empty. Add a sweet treat above!',
       ordCepTitle: 'Delivery check by CEP',
       ordCepPlaceholder: 'e.g. 80010-000',
       ordCepBtn: 'Check',
@@ -447,11 +349,10 @@ window.MAGIC_DATA = {
       pwaReload: 'Update',
       cartBadgeAria: 'Open my order',
       openChatBtn: 'Quick guide',
-      navConfig: 'Build a Cake',
       navOrder: 'Order',
-      heroPrimaryCta: 'Build my cake',
+      heroPrimaryCta: 'Place my order',
       heroSecondaryCta: 'See products ↓',
-      kpiDelivered: 'cakes & sweets delivered',
+      kpiDelivered: 'orders delivered',
       kpiHandmade: 'handmade & fresh',
       kpiRating: 'customer rating',
       marqueeItems: 'MAGIC BAKERY • CURITIBA & RMC • HANDMADE • DUBAI CHOCOLATE • TRUFFLE PANETTONES • ',
@@ -474,39 +375,21 @@ window.MAGIC_DATA = {
       vtexCta: "Read Nicky's story",
       curView: 'View',
       curZoom: 'Zoom',
-      curBuild: 'Build',
       curOrder: 'Order',
-      curDrag: 'Drag'
+      igOpenBtn: 'Open on Instagram',
+      igQrAlt: 'QR Code to Instagram @magiiic_bakery',
+      igQrHint: 'Point your phone camera to open the profile'
     },
     es: {
       skipLink: 'Ir al contenido principal',
-      stageHint: 'Arrastra para girar · Desplaza o usa +/− para zoom',
-      cakeReset: 'Centrar',
-      cakeCustomizeCta: 'Personalizar pastel y ver precio ↓',
-      cakeQuickLabel: 'Cobertura:',
       sealText: 'MAGIC BAKERY • CURITIBA • HECHO A MANO • ',
-      cfgKicker: 'Configurador 3D en vivo',
-      cfgTitle: 'Arma tu Pastel Mágico',
-      cfgSub: 'Gira en 3D, elige cada detalle y mira el precio estimado al instante. Envía tu pastel directo por WhatsApp.',
-      cfgCoating: 'Cobertura',
-      cfgTiers: 'Pisos',
-      cfgSize: 'Tamaño',
-      cfgBatter: 'Bizcocho',
-      cfgFilling: 'Relleno',
-      cfgTopper: 'Decoración',
-      cfgTotalLabel: 'Precio estimado',
-      cfgOrderBtn: 'Encargar este pastel',
-      cfgAddCartBtn: 'Añadir al carrito',
-      cfgAddedToast: '¡Pastel personalizado añadido a tu pedido!',
-      cfgNote: 'Estimación base — la decoración artística compleja la confirma Nicky por WhatsApp.',
-      fallbackMsg: 'Vista 3D no disponible en este dispositivo — ¡mira nuestras fotos reales en el portafolio!',
       addToOrder: 'Añadir al pedido',
       ordKicker: 'Encargo sin salir de la página',
       ordTitle: 'Arma tu Pedido y Consulta la Entrega',
       ordSub: 'Añade tus dulces favoritos, consulta el envío por código postal (CEP), elige una fecha disponible y envíalo formateado por WhatsApp.',
       ordCatalog: 'Catálogo rápido',
       ordCart: 'Tu pedido',
-      ordEmpty: 'Tu carrito está vacío. ¡Añade un dulce o personaliza tu pastel 3D!',
+      ordEmpty: 'Tu carrito está vacío. ¡Añade un dulce arriba!',
       ordCepTitle: 'Consulta de entrega por CEP',
       ordCepPlaceholder: 'Ej: 80010-000',
       ordCepBtn: 'Consultar',
@@ -573,11 +456,10 @@ window.MAGIC_DATA = {
       pwaReload: 'Actualizar',
       cartBadgeAria: 'Abrir mi pedido',
       openChatBtn: 'Guía rápida',
-      navConfig: 'Arma tu Pastel',
       navOrder: 'Pedido',
-      heroPrimaryCta: 'Arma tu pastel',
+      heroPrimaryCta: 'Hacer mi pedido',
       heroSecondaryCta: 'Ver productos ↓',
-      kpiDelivered: 'pasteles y dulces entregados',
+      kpiDelivered: 'pedidos entregados',
       kpiHandmade: 'artesanal y fresco',
       kpiRating: 'valoración de clientes',
       marqueeItems: 'MAGIC BAKERY • CURITIBA & RMC • HECHO A MANO • CHOCOLATE DE DUBÁI • PANETTONES TRUFADOS • ',
@@ -600,9 +482,10 @@ window.MAGIC_DATA = {
       vtexCta: 'Conoce la historia de Nicky',
       curView: 'Ver',
       curZoom: 'Ampliar',
-      curBuild: 'Armar',
       curOrder: 'Pedir',
-      curDrag: 'Arrastrar'
+      igOpenBtn: 'Abrir en Instagram',
+      igQrAlt: 'Código QR al Instagram @magiiic_bakery',
+      igQrHint: 'Apunta la cámara de tu móvil para abrir el perfil'
     }
   }
 };

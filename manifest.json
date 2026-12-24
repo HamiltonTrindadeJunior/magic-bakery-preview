@@ -44,9 +44,9 @@
   ],
   "shortcuts": [
     {
-      "name": "Monte seu Bolo 3D",
-      "short_name": "Configurar",
-      "url": "./#configurador",
+      "name": "Ver Portfólio",
+      "short_name": "Portfólio",
+      "url": "./#portfolio",
       "icons": [{ "src": "assets/icons/icon-96.png", "sizes": "96x96" }]
     },
     {
