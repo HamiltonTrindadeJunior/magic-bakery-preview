@@ -597,9 +597,9 @@
     if (!cart.length) { showToast(ui().ordEmpty); return; }
     var txt = buildOrderMessage();
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(txt).then(function () { showToast(ui().ordCopied); }).catch(function () { showToast(txt.slice(0, 80)); });
+      navigator.clipboard.writeText(txt).then(function () { showToast(ui().ordCopied); }).catch(function () { showToast(ui().ordCopyFail); });
     } else {
-      showToast(ui().ordCopied);
+      showToast(ui().ordCopyFail);
     }
   });
 

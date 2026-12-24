@@ -66,7 +66,7 @@ img.blur-up.is-loaded{filter:none}
 .lang-code{letter-spacing:.04em;display:inline-block;min-width:22px;text-align:center}
 .cart-pill{background:var(--surface2);border:1.5px solid var(--line);font-weight:900;font-size:.86rem;position:relative;box-shadow:0 4px 12px rgba(62,36,16,.10);min-width:68px;width:68px}
 .cart-pill:hover{border-color:var(--gold)}
-.btn.hcta{min-width:118px;text-align:center;flex-shrink:0}
+.btn.hcta{min-width:132px;width:132px;text-align:center;flex-shrink:0}
 .cart-count{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--cta);color:#fff;font-size:.75rem;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
 .music{position:relative}
 .music .ic-pause,.music .ic-muted{display:none}
